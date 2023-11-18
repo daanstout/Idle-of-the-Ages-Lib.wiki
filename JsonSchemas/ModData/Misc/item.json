@@ -1,0 +1,60 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Item",
+    "description": "Represents an item within the game",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "The id of the element.",
+            "type": "string"
+        },
+        "name": {
+            "description": "The name of the element.",
+            "type": "string"
+        },
+        "translation_key": {
+            "description": "The translation key of the element.",
+            "type": "string"
+        },
+        "sorting_order": {
+            "description": "The sorting order for this element.",
+            "$ref": "./../Core/sorting_order.json"
+        },
+        "thumbnail": {
+            "description": "The ID of the thumbnail for the item.",
+            "type": "string"
+        },
+        "description": {
+            "description": "The translation key for the description of the item.",
+            "type": "string"
+        },
+        "sell_price": {
+            "description": "How much the item sells for.",
+            "type": "integer"
+        },
+        "metadata": {
+            "description": "Any metadata for the item, which is global for all instances of it.",
+            "type": "object"
+        },
+        "category": {
+            "description": "The category of the item. This is used for searching. Multiple categories can be provided by seperating them with a space.",
+            "type": "string"
+        },
+        "type": {
+            "description": "The type of the item. This is used for searching. Multiple categories can be provided by seperating them with a space.",
+            "type": "string"
+        },
+        "required_for_completion": {
+            "description": "Whether the item is required to have obtained to complete the game.",
+            "type": "boolean"
+        }
+    },
+    "required": [
+        "id",
+        "name",
+        "translation_key",
+        "sorting_order",
+        "thumbnail",
+        "sell_price"
+    ]
+}
