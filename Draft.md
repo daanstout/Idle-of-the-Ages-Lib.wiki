@@ -22,19 +22,24 @@ Township (name panding)
     - Fletching
 - Treasure Hunter
     - Treasure Hunting
-- Apothecary
-    - Apothecary
 - Alchemist
     - Alchemy
 - Summoner
     - Summoning
 - Enchanter
     - Enchanting
+- Gunsmithing
+    - Gunsmithing
+- Tinkerer's Hut
+    - Tinkering
+- Housing
 
 
-Inventory:
+
+Storage:
 - Armory
     - Stores weapons, tools, and equipment
+    - Stores equipment presets that can be swapped between
 - Storage House
     - Stores resources obtained from Woodcutting, Mining, Fishing etc.
 
@@ -76,7 +81,9 @@ Skills
 - Enchanting
     - Enchant gear
 - Gunsmithing
-    - Gunsmithing
+    - Make guns and ammo
+- Tinkering
+    - Make small tools and utilities
 
 
 Resource Generation
@@ -94,6 +101,7 @@ Resource Processing
 - Flecthing
 - Alchemy
 - Gunsmithing
+- Tinkering
 
 
 Buffs
@@ -110,3 +118,19 @@ Ages
 - Industrial Age
 - Modern Age
 - Cyber Age
+
+
+
+Separation of UI from Logic
+
+System currently:
+Element Class directly uses services and builds the UI
+
+
+Ideal system:
+A service or other type of system is used to manage the UI for elements. These objects use the services and construct a configuration model
+An element class is provided with the configuration model. It builds the UI and delegates information down the chain to sub-elements. Alternatively, factories can be provided to create those as well.
+Events are used through the configuration object to allow the element class to relay events to the source object.
+
+
+Element

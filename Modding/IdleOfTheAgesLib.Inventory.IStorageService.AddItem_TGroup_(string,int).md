@@ -1,0 +1,34 @@
+#### [IdleOfTheAgesLib](index.md 'index')
+### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory.md 'IdleOfTheAgesLib.Inventory').[IStorageService](IdleOfTheAgesLib.Inventory.IStorageService.md 'IdleOfTheAgesLib.Inventory.IStorageService')
+
+## IStorageService.AddItem<TGroup>(string, int) Method
+
+Adds an item to the player's storage.
+
+```csharp
+IdleOfTheAgesLib.Result AddItem<TGroup>(string itemID, int count=1)
+    where TGroup : IdleOfTheAgesLib.Inventory.IStorageGroup;
+```
+#### Type parameters
+
+<a name='IdleOfTheAgesLib.Inventory.IStorageService.AddItem_TGroup_(string,int).TGroup'></a>
+
+`TGroup`
+
+The storage group to add the item to.
+#### Parameters
+
+<a name='IdleOfTheAgesLib.Inventory.IStorageService.AddItem_TGroup_(string,int).itemID'></a>
+
+`itemID` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+
+The item to add to the player's storage.
+
+<a name='IdleOfTheAgesLib.Inventory.IStorageService.AddItem_TGroup_(string,int).count'></a>
+
+`count` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+
+How many items to add.
+
+#### Returns
+[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
