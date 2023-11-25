@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory.md 'IdleOfTheAgesLib.Inventory')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory')
 
 ## IInventoryService Interface
 
@@ -11,5 +11,5 @@ public interface IInventoryService
 
 | Methods | |
 | :--- | :--- |
-| [AddItem(IItemStack)](IdleOfTheAgesLib.Inventory.IInventoryService.AddItem(IdleOfTheAgesLib.Inventory.IItemStack).md 'IdleOfTheAgesLib.Inventory.IInventoryService.AddItem(IdleOfTheAgesLib.Inventory.IItemStack)') | Adds an item to the player's inventory. |
-| [GetItems()](IdleOfTheAgesLib.Inventory.IInventoryService.GetItems().md 'IdleOfTheAgesLib.Inventory.IInventoryService.GetItems()') | Gets all the items in the player's inventory. |
+| [AddItem(IItemStack)](IdleOfTheAgesLib.Inventory.IInventoryService.AddItem(IdleOfTheAgesLib.Inventory.IItemStack) 'IdleOfTheAgesLib.Inventory.IInventoryService.AddItem(IdleOfTheAgesLib.Inventory.IItemStack)') | Adds an item to the player's inventory. |
+| [GetItems()](IdleOfTheAgesLib.Inventory.IInventoryService.GetItems() 'IdleOfTheAgesLib.Inventory.IInventoryService.GetItems()') | Gets all the items in the player's inventory. |

@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService.md 'IdleOfTheAgesLib.Skills.ISkillService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService 'IdleOfTheAgesLib.Skills.ISkillService')
 
 ## ISkillService.CurrentlyShowingSkill Property
 
@@ -10,4 +10,4 @@ IdleOfTheAgesLib.Skills.SkillImplementation CurrentlyShowingSkill { get; }
 ```
 
 #### Property Value
-[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation.md 'IdleOfTheAgesLib.Skills.SkillImplementation')
+[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation')

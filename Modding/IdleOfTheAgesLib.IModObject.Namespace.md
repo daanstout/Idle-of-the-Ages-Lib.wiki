@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IModObject](IdleOfTheAgesLib.IModObject.md 'IdleOfTheAgesLib.IModObject')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IModObject](IdleOfTheAgesLib.IModObject 'IdleOfTheAgesLib.IModObject')
 
 ## IModObject.Namespace Property
 

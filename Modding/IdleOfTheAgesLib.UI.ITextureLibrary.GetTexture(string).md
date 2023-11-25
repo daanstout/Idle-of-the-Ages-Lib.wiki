@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[ITextureLibrary](IdleOfTheAgesLib.UI.ITextureLibrary.md 'IdleOfTheAgesLib.UI.ITextureLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[ITextureLibrary](IdleOfTheAgesLib.UI.ITextureLibrary 'IdleOfTheAgesLib.UI.ITextureLibrary')
 
 ## ITextureLibrary.GetTexture(string) Method
 
@@ -17,5 +17,5 @@ IdleOfTheAgesLib.Result<UnityEngine.Texture2D?> GetTexture(string textureID);
 The texture to obtain.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')[UnityEngine.Texture2D](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.Texture2D 'UnityEngine.Texture2D')[&gt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')  
+[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')[UnityEngine.Texture2D](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.Texture2D 'UnityEngine.Texture2D')[&gt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')  
 The requested texture.

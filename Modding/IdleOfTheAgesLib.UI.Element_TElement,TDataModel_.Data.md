@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[Element&lt;TElement,TDataModel&gt;](IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.md 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[Element&lt;TElement,TDataModel&gt;](IdleOfTheAgesLib.UI.Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>')
 
 ## Element<TElement,TDataModel>.Data Property
 
@@ -10,4 +10,4 @@ protected TDataModel Data { get; }
 ```
 
 #### Property Value
-[TDataModel](IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.md#IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.TDataModel 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>.TDataModel')
+[TDataModel](IdleOfTheAgesLib.UI.Element_TElement,TDataModel_#IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.TDataModel 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>.TDataModel')

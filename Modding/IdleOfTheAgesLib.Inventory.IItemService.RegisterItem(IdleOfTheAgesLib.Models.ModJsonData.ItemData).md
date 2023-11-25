@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory.md 'IdleOfTheAgesLib.Inventory').[IItemService](IdleOfTheAgesLib.Inventory.IItemService.md 'IdleOfTheAgesLib.Inventory.IItemService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory').[IItemService](IdleOfTheAgesLib.Inventory.IItemService 'IdleOfTheAgesLib.Inventory.IItemService')
 
 ## IItemService.RegisterItem(ItemData) Method
 
@@ -12,9 +12,9 @@ IdleOfTheAgesLib.Result RegisterItem(IdleOfTheAgesLib.Models.ModJsonData.ItemDat
 
 <a name='IdleOfTheAgesLib.Inventory.IItemService.RegisterItem(IdleOfTheAgesLib.Models.ModJsonData.ItemData).item'></a>
 
-`item` [ItemData](IdleOfTheAgesLib.Models.ModJsonData.ItemData.md 'IdleOfTheAgesLib.Models.ModJsonData.ItemData')
+`item` [ItemData](IdleOfTheAgesLib.Models.ModJsonData.ItemData 'IdleOfTheAgesLib.Models.ModJsonData.ItemData')
 
 The item to register.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

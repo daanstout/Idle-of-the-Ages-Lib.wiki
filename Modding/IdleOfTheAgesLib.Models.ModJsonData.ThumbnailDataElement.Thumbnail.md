@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData.md 'IdleOfTheAgesLib.Models.ModJsonData').[ThumbnailDataElement](IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement.md 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[ThumbnailDataElement](IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement')
 
 ## ThumbnailDataElement.Thumbnail Property
 

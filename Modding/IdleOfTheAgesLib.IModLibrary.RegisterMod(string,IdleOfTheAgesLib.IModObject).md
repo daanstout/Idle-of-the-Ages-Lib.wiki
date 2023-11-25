@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IModLibrary](IdleOfTheAgesLib.IModLibrary.md 'IdleOfTheAgesLib.IModLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IModLibrary](IdleOfTheAgesLib.IModLibrary 'IdleOfTheAgesLib.IModLibrary')
 
 ## IModLibrary.RegisterMod(string, IModObject) Method
 
@@ -18,9 +18,9 @@ The namespace of the mod.
 
 <a name='IdleOfTheAgesLib.IModLibrary.RegisterMod(string,IdleOfTheAgesLib.IModObject).modObject'></a>
 
-`modObject` [IModObject](IdleOfTheAgesLib.IModObject.md 'IdleOfTheAgesLib.IModObject')
+`modObject` [IModObject](IdleOfTheAgesLib.IModObject 'IdleOfTheAgesLib.IModObject')
 
 The mod object.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

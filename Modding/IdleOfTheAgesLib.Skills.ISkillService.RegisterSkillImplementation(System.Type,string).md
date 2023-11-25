@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService.md 'IdleOfTheAgesLib.Skills.ISkillService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService 'IdleOfTheAgesLib.Skills.ISkillService')
 
 ## ISkillService.RegisterSkillImplementation(Type, string) Method
 
@@ -23,4 +23,4 @@ The type of the skill to register.
 The ID of the skill.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

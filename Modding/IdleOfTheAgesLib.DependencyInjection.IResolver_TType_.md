@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection.md 'IdleOfTheAgesLib.DependencyInjection')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection')
 
 ## IResolver<TType> Interface
 
@@ -16,8 +16,8 @@ IdleOfTheAgesLib.DependencyInjection.IResolver
 
 `TType`
 
-Implements [IResolver](IdleOfTheAgesLib.DependencyInjection.IResolver.md 'IdleOfTheAgesLib.DependencyInjection.IResolver')
+Implements [IResolver](IdleOfTheAgesLib.DependencyInjection.IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolver')
 
 | Methods | |
 | :--- | :--- |
-| [Resolve(IServiceLibrary)](IdleOfTheAgesLib.DependencyInjection.IResolver_TType_.Resolve(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary).md 'IdleOfTheAgesLib.DependencyInjection.IResolver<TType>.Resolve(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary)') | Resolves the dependency to the instance, creating a new one if one doesn't exist yet. |
+| [Resolve(IServiceLibrary)](IdleOfTheAgesLib.DependencyInjection.IResolver_TType_.Resolve(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary) 'IdleOfTheAgesLib.DependencyInjection.IResolver<TType>.Resolve(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary)') | Resolves the dependency to the instance, creating a new one if one doesn't exist yet. |

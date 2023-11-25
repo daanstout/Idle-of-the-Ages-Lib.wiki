@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection.md 'IdleOfTheAgesLib.DependencyInjection').[CyclicalDependencyException](IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException.md 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[CyclicalDependencyException](IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException')
 
 ## CyclicalDependencyException(SerializationInfo, StreamingContext) Constructor
 
-Initializes a new instance of the [CyclicalDependencyException](IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException.md 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException') class with serialized data.
+Initializes a new instance of the [CyclicalDependencyException](IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException') class with serialized data.
 
 ```csharp
 protected CyclicalDependencyException(System.Runtime.Serialization.SerializationInfo info, System.Runtime.Serialization.StreamingContext context);

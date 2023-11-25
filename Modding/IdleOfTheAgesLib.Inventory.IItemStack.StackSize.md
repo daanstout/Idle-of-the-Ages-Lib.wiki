@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory.md 'IdleOfTheAgesLib.Inventory').[IItemStack](IdleOfTheAgesLib.Inventory.IItemStack.md 'IdleOfTheAgesLib.Inventory.IItemStack')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory').[IItemStack](IdleOfTheAgesLib.Inventory.IItemStack 'IdleOfTheAgesLib.Inventory.IItemStack')
 
 ## IItemStack.StackSize Property
 

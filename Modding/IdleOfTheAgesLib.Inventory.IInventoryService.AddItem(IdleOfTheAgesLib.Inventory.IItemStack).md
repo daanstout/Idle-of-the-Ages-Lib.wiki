@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory.md 'IdleOfTheAgesLib.Inventory').[IInventoryService](IdleOfTheAgesLib.Inventory.IInventoryService.md 'IdleOfTheAgesLib.Inventory.IInventoryService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory').[IInventoryService](IdleOfTheAgesLib.Inventory.IInventoryService 'IdleOfTheAgesLib.Inventory.IInventoryService')
 
 ## IInventoryService.AddItem(IItemStack) Method
 
@@ -12,9 +12,9 @@ IdleOfTheAgesLib.Result AddItem(IdleOfTheAgesLib.Inventory.IItemStack item);
 
 <a name='IdleOfTheAgesLib.Inventory.IInventoryService.AddItem(IdleOfTheAgesLib.Inventory.IItemStack).item'></a>
 
-`item` [IItemStack](IdleOfTheAgesLib.Inventory.IItemStack.md 'IdleOfTheAgesLib.Inventory.IItemStack')
+`item` [IItemStack](IdleOfTheAgesLib.Inventory.IItemStack 'IdleOfTheAgesLib.Inventory.IItemStack')
 
 The item to add to the player's inventory.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

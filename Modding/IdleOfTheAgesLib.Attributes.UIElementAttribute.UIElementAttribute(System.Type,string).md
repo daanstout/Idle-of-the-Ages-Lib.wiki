@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Attributes](IdleOfTheAgesLib.Attributes.md 'IdleOfTheAgesLib.Attributes').[UIElementAttribute](IdleOfTheAgesLib.Attributes.UIElementAttribute.md 'IdleOfTheAgesLib.Attributes.UIElementAttribute')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Attributes](IdleOfTheAgesLib.Attributes 'IdleOfTheAgesLib.Attributes').[UIElementAttribute](IdleOfTheAgesLib.Attributes.UIElementAttribute 'IdleOfTheAgesLib.Attributes.UIElementAttribute')
 
 ## UIElementAttribute(Type, string) Constructor
 
-Instantiates a new [UIElementAttribute](IdleOfTheAgesLib.Attributes.UIElementAttribute.md 'IdleOfTheAgesLib.Attributes.UIElementAttribute').
+Instantiates a new [UIElementAttribute](IdleOfTheAgesLib.Attributes.UIElementAttribute 'IdleOfTheAgesLib.Attributes.UIElementAttribute').
 
 ```csharp
 public UIElementAttribute(System.Type elementInterface, string? key=null);

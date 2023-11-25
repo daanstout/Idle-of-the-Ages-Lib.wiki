@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[IElementLibrary](IdleOfTheAgesLib.UI.IElementLibrary.md 'IdleOfTheAgesLib.UI.IElementLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IElementLibrary](IdleOfTheAgesLib.UI.IElementLibrary 'IdleOfTheAgesLib.UI.IElementLibrary')
 
 ## IElementLibrary.GetElement<TElement>(string) Method
 
@@ -25,5 +25,5 @@ The interface to get the element for.
 The key the element is stored under.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')[TElement](IdleOfTheAgesLib.UI.IElementLibrary.GetElement_TElement_(string).md#IdleOfTheAgesLib.UI.IElementLibrary.GetElement_TElement_(string).TElement 'IdleOfTheAgesLib.UI.IElementLibrary.GetElement<TElement>(string).TElement')[&gt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')  
+[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')[TElement](IdleOfTheAgesLib.UI.IElementLibrary.GetElement_TElement_(string)#IdleOfTheAgesLib.UI.IElementLibrary.GetElement_TElement_(string).TElement 'IdleOfTheAgesLib.UI.IElementLibrary.GetElement<TElement>(string).TElement')[&gt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')  
 The requested element.

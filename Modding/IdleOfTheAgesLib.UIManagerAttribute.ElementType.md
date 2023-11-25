@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[UIManagerAttribute](IdleOfTheAgesLib.UIManagerAttribute.md 'IdleOfTheAgesLib.UIManagerAttribute')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[UIManagerAttribute](IdleOfTheAgesLib.UIManagerAttribute 'IdleOfTheAgesLib.UIManagerAttribute')
 
 ## UIManagerAttribute.ElementType Property
 

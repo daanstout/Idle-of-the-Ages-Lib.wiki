@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService.md 'IdleOfTheAgesLib.Skills.ISkillService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService 'IdleOfTheAgesLib.Skills.ISkillService')
 
 ## ISkillService.ChangeShowingSkill(string) Method
 
@@ -17,4 +17,4 @@ IdleOfTheAgesLib.Result ChangeShowingSkill(string skillID);
 The ID of the skill that should be shown.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

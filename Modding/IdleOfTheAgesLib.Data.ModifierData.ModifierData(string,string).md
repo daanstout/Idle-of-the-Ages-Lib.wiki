@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data.md 'IdleOfTheAgesLib.Data').[ModifierData](IdleOfTheAgesLib.Data.ModifierData.md 'IdleOfTheAgesLib.Data.ModifierData')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data 'IdleOfTheAgesLib.Data').[ModifierData](IdleOfTheAgesLib.Data.ModifierData 'IdleOfTheAgesLib.Data.ModifierData')
 
 ## ModifierData(string, string) Constructor
 

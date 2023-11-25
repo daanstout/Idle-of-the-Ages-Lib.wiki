@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements.md 'IdleOfTheAgesLib.UI.Elements')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements')
 
 ## IGameViewElement Interface
 
@@ -11,4 +11,4 @@ IdleOfTheAgesLib.UI.IElement<IdleOfTheAgesLib.UI.Models.GameViewModel>,
 IdleOfTheAgesLib.UI.IElement
 ```
 
-Implements [IdleOfTheAgesLib.UI.IElement&lt;](IdleOfTheAgesLib.UI.IElement_TDataModel_.md 'IdleOfTheAgesLib.UI.IElement<TDataModel>')[GameViewModel](IdleOfTheAgesLib.UI.Models.GameViewModel.md 'IdleOfTheAgesLib.UI.Models.GameViewModel')[&gt;](IdleOfTheAgesLib.UI.IElement_TDataModel_.md 'IdleOfTheAgesLib.UI.IElement<TDataModel>'), [IElement](IdleOfTheAgesLib.UI.IElement.md 'IdleOfTheAgesLib.UI.IElement')
+Implements [IdleOfTheAgesLib.UI.IElement&lt;](IdleOfTheAgesLib.UI.IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>')[GameViewModel](IdleOfTheAgesLib.UI.Models.GameViewModel 'IdleOfTheAgesLib.UI.Models.GameViewModel')[&gt;](IdleOfTheAgesLib.UI.IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>'), [IElement](IdleOfTheAgesLib.UI.IElement 'IdleOfTheAgesLib.UI.IElement')

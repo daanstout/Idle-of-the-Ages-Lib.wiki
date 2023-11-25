@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[ElementInteracter&lt;T&gt;](IdleOfTheAgesLib.UI.ElementInteracter_T_.md 'IdleOfTheAgesLib.UI.ElementInteracter<T>')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[ElementInteracter&lt;T&gt;](IdleOfTheAgesLib.UI.ElementInteracter_T_ 'IdleOfTheAgesLib.UI.ElementInteracter<T>')
 
 ## ElementInteracter<T>.PointerPreviousPosition Property
 

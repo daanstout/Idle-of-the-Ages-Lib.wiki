@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Translation](IdleOfTheAgesLib.Translation.md 'IdleOfTheAgesLib.Translation').[ITranslationService](IdleOfTheAgesLib.Translation.ITranslationService.md 'IdleOfTheAgesLib.Translation.ITranslationService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Translation](IdleOfTheAgesLib.Translation 'IdleOfTheAgesLib.Translation').[ITranslationService](IdleOfTheAgesLib.Translation.ITranslationService 'IdleOfTheAgesLib.Translation.ITranslationService')
 
 ## ITranslationService.LoadLanguagePath(Language, string) Method
 
@@ -12,7 +12,7 @@ IdleOfTheAgesLib.Result LoadLanguagePath(IdleOfTheAgesLib.Translation.Language l
 
 <a name='IdleOfTheAgesLib.Translation.ITranslationService.LoadLanguagePath(IdleOfTheAgesLib.Translation.Language,string).language'></a>
 
-`language` [Language](IdleOfTheAgesLib.Translation.Language.md 'IdleOfTheAgesLib.Translation.Language')
+`language` [Language](IdleOfTheAgesLib.Translation.Language 'IdleOfTheAgesLib.Translation.Language')
 
 The language the file is for.
 
@@ -23,4 +23,4 @@ The language the file is for.
 The path to the file.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

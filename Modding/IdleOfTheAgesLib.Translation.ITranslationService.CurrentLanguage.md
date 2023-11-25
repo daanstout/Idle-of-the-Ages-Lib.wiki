@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Translation](IdleOfTheAgesLib.Translation.md 'IdleOfTheAgesLib.Translation').[ITranslationService](IdleOfTheAgesLib.Translation.ITranslationService.md 'IdleOfTheAgesLib.Translation.ITranslationService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Translation](IdleOfTheAgesLib.Translation 'IdleOfTheAgesLib.Translation').[ITranslationService](IdleOfTheAgesLib.Translation.ITranslationService 'IdleOfTheAgesLib.Translation.ITranslationService')
 
 ## ITranslationService.CurrentLanguage Property
 
@@ -10,4 +10,4 @@ IdleOfTheAgesLib.Translation.Language CurrentLanguage { get; }
 ```
 
 #### Property Value
-[Language](IdleOfTheAgesLib.Translation.Language.md 'IdleOfTheAgesLib.Translation.Language')
+[Language](IdleOfTheAgesLib.Translation.Language 'IdleOfTheAgesLib.Translation.Language')

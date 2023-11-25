@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[IUIService](IdleOfTheAgesLib.UI.IUIService.md 'IdleOfTheAgesLib.UI.IUIService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IUIService](IdleOfTheAgesLib.UI.IUIService 'IdleOfTheAgesLib.UI.IUIService')
 
 ## IUIService.GetElement(string) Method
 
@@ -17,5 +17,5 @@ IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.Element> GetElement(string identifie
 The unique identifier of the element.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')[Element](IdleOfTheAgesLib.UI.Element.md 'IdleOfTheAgesLib.UI.Element')[&gt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')  
+[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')[Element](IdleOfTheAgesLib.UI.Element 'IdleOfTheAgesLib.UI.Element')[&gt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')  
 The requested element.

@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[ITextureLibrary](IdleOfTheAgesLib.UI.ITextureLibrary.md 'IdleOfTheAgesLib.UI.ITextureLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[ITextureLibrary](IdleOfTheAgesLib.UI.ITextureLibrary 'IdleOfTheAgesLib.UI.ITextureLibrary')
 
 ## ITextureLibrary.RegisterTextures(string, string) Method
 
@@ -23,4 +23,4 @@ The namespaced ID of the texture.
 The path to the texture.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

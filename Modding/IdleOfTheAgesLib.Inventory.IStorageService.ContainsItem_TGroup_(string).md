@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory.md 'IdleOfTheAgesLib.Inventory').[IStorageService](IdleOfTheAgesLib.Inventory.IStorageService.md 'IdleOfTheAgesLib.Inventory.IStorageService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory').[IStorageService](IdleOfTheAgesLib.Inventory.IStorageService 'IdleOfTheAgesLib.Inventory.IStorageService')
 
 ## IStorageService.ContainsItem<TGroup>(string) Method
 
@@ -25,5 +25,5 @@ The storage group to look in.
 The ID of the item to obtain.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')  
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')  
 [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the item exists, and [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if not.

@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation.md 'IdleOfTheAgesLib.Skills.SkillImplementation')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation')
 
 ## SkillImplementation.SkillUI Property
 
-The type of this class's skill UI [Element](IdleOfTheAgesLib.UI.Element.md 'IdleOfTheAgesLib.UI.Element').
+The type of this class's skill UI [Element](IdleOfTheAgesLib.UI.Element 'IdleOfTheAgesLib.UI.Element').
 
 ```csharp
 public abstract System.Type SkillUI { get; }

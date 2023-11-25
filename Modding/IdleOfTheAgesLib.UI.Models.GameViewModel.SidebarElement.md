@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI.Models](IdleOfTheAgesLib.UI.Models.md 'IdleOfTheAgesLib.UI.Models').[GameViewModel](IdleOfTheAgesLib.UI.Models.GameViewModel.md 'IdleOfTheAgesLib.UI.Models.GameViewModel')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI.Models](IdleOfTheAgesLib.UI.Models 'IdleOfTheAgesLib.UI.Models').[GameViewModel](IdleOfTheAgesLib.UI.Models.GameViewModel 'IdleOfTheAgesLib.UI.Models.GameViewModel')
 
 ## GameViewModel.SidebarElement Property
 
@@ -10,4 +10,4 @@ public IdleOfTheAgesLib.UI.Elements.ISidebarElement SidebarElement { get; set; }
 ```
 
 #### Property Value
-[ISidebarElement](IdleOfTheAgesLib.UI.Elements.ISidebarElement.md 'IdleOfTheAgesLib.UI.Elements.ISidebarElement')
+[ISidebarElement](IdleOfTheAgesLib.UI.Elements.ISidebarElement 'IdleOfTheAgesLib.UI.Elements.ISidebarElement')

@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection.md 'IdleOfTheAgesLib.DependencyInjection').[CyclicalDependencyException](IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException.md 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[CyclicalDependencyException](IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException')
 
 ## CyclicalDependencyException(string, Exception) Constructor
 
-Initializes a new instance of the [CyclicalDependencyException](IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException.md 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException') class with a specified error   
+Initializes a new instance of the [CyclicalDependencyException](IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException') class with a specified error   
 message and a reference to the inner exception that is the cause of this exception.
 
 ```csharp

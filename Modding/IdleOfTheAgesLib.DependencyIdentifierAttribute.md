@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib')
 
 ## DependencyIdentifierAttribute Class
 
@@ -13,8 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [DependencyIdentifierAttribute(string)](IdleOfTheAgesLib.DependencyIdentifierAttribute.DependencyIdentifierAttribute(string).md 'IdleOfTheAgesLib.DependencyIdentifierAttribute.DependencyIdentifierAttribute(string)') | Instantiates a new instance of the [DependencyIdentifierAttribute](IdleOfTheAgesLib.DependencyIdentifierAttribute.md 'IdleOfTheAgesLib.DependencyIdentifierAttribute'). |
+| [DependencyIdentifierAttribute(string)](IdleOfTheAgesLib.DependencyIdentifierAttribute.DependencyIdentifierAttribute(string) 'IdleOfTheAgesLib.DependencyIdentifierAttribute.DependencyIdentifierAttribute(string)') | Instantiates a new instance of the [DependencyIdentifierAttribute](IdleOfTheAgesLib.DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute'). |
 
 | Properties | |
 | :--- | :--- |
-| [Key](IdleOfTheAgesLib.DependencyIdentifierAttribute.Key.md 'IdleOfTheAgesLib.DependencyIdentifierAttribute.Key') | The key of the dependency instance to obtain. |
+| [Key](IdleOfTheAgesLib.DependencyIdentifierAttribute.Key 'IdleOfTheAgesLib.DependencyIdentifierAttribute.Key') | The key of the dependency instance to obtain. |

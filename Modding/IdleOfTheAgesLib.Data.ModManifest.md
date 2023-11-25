@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data.md 'IdleOfTheAgesLib.Data')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data 'IdleOfTheAgesLib.Data')
 
 ## ModManifest Class
 
@@ -13,6 +13,6 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Properties | |
 | :--- | :--- |
-| [ModClass](IdleOfTheAgesLib.Data.ModManifest.ModClass.md 'IdleOfTheAgesLib.Data.ModManifest.ModClass') | The name of the mod class. |
-| [Namespace](IdleOfTheAgesLib.Data.ModManifest.Namespace.md 'IdleOfTheAgesLib.Data.ModManifest.Namespace') | The namespace of a mod. |
-| [Thumbnail](IdleOfTheAgesLib.Data.ModManifest.Thumbnail.md 'IdleOfTheAgesLib.Data.ModManifest.Thumbnail') | The path to the mod's thumbnail. |
+| [ModClass](IdleOfTheAgesLib.Data.ModManifest.ModClass 'IdleOfTheAgesLib.Data.ModManifest.ModClass') | The name of the mod class. |
+| [Namespace](IdleOfTheAgesLib.Data.ModManifest.Namespace 'IdleOfTheAgesLib.Data.ModManifest.Namespace') | The namespace of a mod. |
+| [Thumbnail](IdleOfTheAgesLib.Data.ModManifest.Thumbnail 'IdleOfTheAgesLib.Data.ModManifest.Thumbnail') | The path to the mod's thumbnail. |

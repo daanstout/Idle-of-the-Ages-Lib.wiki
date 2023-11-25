@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data.md 'IdleOfTheAgesLib.Data').[ModManifest](IdleOfTheAgesLib.Data.ModManifest.md 'IdleOfTheAgesLib.Data.ModManifest')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data 'IdleOfTheAgesLib.Data').[ModManifest](IdleOfTheAgesLib.Data.ModManifest 'IdleOfTheAgesLib.Data.ModManifest')
 
 ## ModManifest.Thumbnail Property
 

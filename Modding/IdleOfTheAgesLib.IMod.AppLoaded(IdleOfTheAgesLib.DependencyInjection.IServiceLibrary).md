@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IMod](IdleOfTheAgesLib.IMod.md 'IdleOfTheAgesLib.IMod')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IMod](IdleOfTheAgesLib.IMod 'IdleOfTheAgesLib.IMod')
 
 ## IMod.AppLoaded(IServiceLibrary) Method
 
@@ -12,6 +12,6 @@ void AppLoaded(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibra
 
 <a name='IdleOfTheAgesLib.IMod.AppLoaded(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary).serviceLibrary'></a>
 
-`serviceLibrary` [IServiceLibrary](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.md 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+`serviceLibrary` [IServiceLibrary](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
 
 The service library for this mod.

@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[IStyleService](IdleOfTheAgesLib.UI.IStyleService.md 'IdleOfTheAgesLib.UI.IStyleService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IStyleService](IdleOfTheAgesLib.UI.IStyleService 'IdleOfTheAgesLib.UI.IStyleService')
 
 ## IStyleService.AddStyle(string, string) Method
 
@@ -23,4 +23,4 @@ The identifier of the style.
 The style in json format.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements.md 'IdleOfTheAgesLib.UI.Elements').[ISkillSidebarElement](IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement.md 'IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[ISkillSidebarElement](IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement 'IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement')
 
 ## ISkillSidebarElement.SkillClickedEvent Event
 

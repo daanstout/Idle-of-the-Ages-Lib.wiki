@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IDataLoader](IdleOfTheAgesLib.IDataLoader.md 'IdleOfTheAgesLib.IDataLoader')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IDataLoader](IdleOfTheAgesLib.IDataLoader 'IdleOfTheAgesLib.IDataLoader')
 
 ## IDataLoader.RegisterTextures(string[]) Method
 
@@ -17,4 +17,4 @@ IdleOfTheAgesLib.Result RegisterTextures(params string[] pathSegments);
 The root path.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

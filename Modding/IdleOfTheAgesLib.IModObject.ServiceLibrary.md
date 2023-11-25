@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IModObject](IdleOfTheAgesLib.IModObject.md 'IdleOfTheAgesLib.IModObject')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IModObject](IdleOfTheAgesLib.IModObject 'IdleOfTheAgesLib.IModObject')
 
 ## IModObject.ServiceLibrary Property
 
@@ -10,4 +10,4 @@ IdleOfTheAgesLib.DependencyInjection.IServiceLibrary ServiceLibrary { get; }
 ```
 
 #### Property Value
-[IServiceLibrary](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.md 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+[IServiceLibrary](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')

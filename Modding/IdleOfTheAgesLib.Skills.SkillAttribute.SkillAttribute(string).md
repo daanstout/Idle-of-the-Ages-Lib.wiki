@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[SkillAttribute](IdleOfTheAgesLib.Skills.SkillAttribute.md 'IdleOfTheAgesLib.Skills.SkillAttribute')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[SkillAttribute](IdleOfTheAgesLib.Skills.SkillAttribute 'IdleOfTheAgesLib.Skills.SkillAttribute')
 
 ## SkillAttribute(string) Constructor
 

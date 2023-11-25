@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI.Styles](IdleOfTheAgesLib.UI.Styles.md 'IdleOfTheAgesLib.UI.Styles').[IStyleEntry](IdleOfTheAgesLib.UI.Styles.IStyleEntry.md 'IdleOfTheAgesLib.UI.Styles.IStyleEntry')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI.Styles](IdleOfTheAgesLib.UI.Styles 'IdleOfTheAgesLib.UI.Styles').[IStyleEntry](IdleOfTheAgesLib.UI.Styles.IStyleEntry 'IdleOfTheAgesLib.UI.Styles.IStyleEntry')
 
 ## IStyleEntry.ApplyToStyle(IStyle) Method
 
-Applies the entries's styles to the [style](IdleOfTheAgesLib.UI.Styles.IStyleEntry.ApplyToStyle(UnityEngine.UIElements.IStyle).md#IdleOfTheAgesLib.UI.Styles.IStyleEntry.ApplyToStyle(UnityEngine.UIElements.IStyle).style 'IdleOfTheAgesLib.UI.Styles.IStyleEntry.ApplyToStyle(UnityEngine.UIElements.IStyle).style').
+Applies the entries's styles to the [style](IdleOfTheAgesLib.UI.Styles.IStyleEntry.ApplyToStyle(UnityEngine.UIElements.IStyle)#IdleOfTheAgesLib.UI.Styles.IStyleEntry.ApplyToStyle(UnityEngine.UIElements.IStyle).style 'IdleOfTheAgesLib.UI.Styles.IStyleEntry.ApplyToStyle(UnityEngine.UIElements.IStyle).style').
 
 ```csharp
 void ApplyToStyle(UnityEngine.UIElements.IStyle style);

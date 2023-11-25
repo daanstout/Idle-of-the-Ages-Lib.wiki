@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[IUIService](IdleOfTheAgesLib.UI.IUIService.md 'IdleOfTheAgesLib.UI.IUIService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IUIService](IdleOfTheAgesLib.UI.IUIService 'IdleOfTheAgesLib.UI.IUIService')
 
 ## IUIService.AddElement(Element, string) Method
 
@@ -12,7 +12,7 @@ IdleOfTheAgesLib.Result AddElement(IdleOfTheAgesLib.UI.Element element, string i
 
 <a name='IdleOfTheAgesLib.UI.IUIService.AddElement(IdleOfTheAgesLib.UI.Element,string).element'></a>
 
-`element` [Element](IdleOfTheAgesLib.UI.Element.md 'IdleOfTheAgesLib.UI.Element')
+`element` [Element](IdleOfTheAgesLib.UI.Element 'IdleOfTheAgesLib.UI.Element')
 
 The element that was added.
 
@@ -23,4 +23,4 @@ The element that was added.
 The unique identifier of the element.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection.md 'IdleOfTheAgesLib.DependencyInjection').[IServiceLibrary](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.md 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[IServiceLibrary](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
 
 ## IServiceLibrary.Get<TType>(string) Method
 
-Gets the instance for the requested [TType](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get_TType_(string).md#IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get_TType_(string).TType 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get<TType>(string).TType').
+Gets the instance for the requested [TType](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get_TType_(string)#IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get_TType_(string).TType 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get<TType>(string).TType').
 
 ```csharp
 TType Get<TType>(string? key=null)
@@ -25,5 +25,5 @@ The type to get the instance for.
 The key to the specific instance.
 
 #### Returns
-[TType](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get_TType_(string).md#IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get_TType_(string).TType 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get<TType>(string).TType')  
+[TType](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get_TType_(string)#IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get_TType_(string).TType 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get<TType>(string).TType')  
 The requested instance.

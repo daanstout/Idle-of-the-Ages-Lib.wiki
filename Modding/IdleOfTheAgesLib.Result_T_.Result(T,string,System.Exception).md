@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[Result&lt;T&gt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[Result&lt;T&gt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')
 
 ## Result(T, string, Exception) Constructor
 
@@ -12,7 +12,7 @@ public Result(T value, string? errorReason=null, System.Exception? exception=nul
 
 <a name='IdleOfTheAgesLib.Result_T_.Result(T,string,System.Exception).value'></a>
 
-`value` [T](IdleOfTheAgesLib.Result_T_.md#IdleOfTheAgesLib.Result_T_.T 'IdleOfTheAgesLib.Result<T>.T')
+`value` [T](IdleOfTheAgesLib.Result_T_#IdleOfTheAgesLib.Result_T_.T 'IdleOfTheAgesLib.Result<T>.T')
 
 The target object.
 

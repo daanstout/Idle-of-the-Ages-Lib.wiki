@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[IElement&lt;TDataModel&gt;](IdleOfTheAgesLib.UI.IElement_TDataModel_.md 'IdleOfTheAgesLib.UI.IElement<TDataModel>')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IElement&lt;TDataModel&gt;](IdleOfTheAgesLib.UI.IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>')
 
 ## IElement<TDataModel>.Initialize(TDataModel) Method
 
@@ -12,6 +12,6 @@ void Initialize(TDataModel data);
 
 <a name='IdleOfTheAgesLib.UI.IElement_TDataModel_.Initialize(TDataModel).data'></a>
 
-`data` [TDataModel](IdleOfTheAgesLib.UI.IElement_TDataModel_.md#IdleOfTheAgesLib.UI.IElement_TDataModel_.TDataModel 'IdleOfTheAgesLib.UI.IElement<TDataModel>.TDataModel')
+`data` [TDataModel](IdleOfTheAgesLib.UI.IElement_TDataModel_#IdleOfTheAgesLib.UI.IElement_TDataModel_.TDataModel 'IdleOfTheAgesLib.UI.IElement<TDataModel>.TDataModel')
 
 The data the model needs to initialize itself.

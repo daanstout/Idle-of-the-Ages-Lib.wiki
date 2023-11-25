@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData.md 'IdleOfTheAgesLib.Models.ModJsonData').[SkillData](IdleOfTheAgesLib.Models.ModJsonData.SkillData.md 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[SkillData](IdleOfTheAgesLib.Models.ModJsonData.SkillData 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
 
 ## SkillData.UnlockAge Property
 

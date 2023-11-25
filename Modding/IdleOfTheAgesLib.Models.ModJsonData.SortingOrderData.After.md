@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData.md 'IdleOfTheAgesLib.Models.ModJsonData').[SortingOrderData](IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData.md 'IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[SortingOrderData](IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData 'IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData')
 
 ## SortingOrderData.After Property
 

@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[ServiceAttribute](IdleOfTheAgesLib.ServiceAttribute.md 'IdleOfTheAgesLib.ServiceAttribute')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[ServiceAttribute](IdleOfTheAgesLib.ServiceAttribute 'IdleOfTheAgesLib.ServiceAttribute')
 
 ## ServiceAttribute.ServiceLevelEnum Enum
 

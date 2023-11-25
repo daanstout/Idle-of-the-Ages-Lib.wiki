@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Attributes](IdleOfTheAgesLib.Attributes.md 'IdleOfTheAgesLib.Attributes')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Attributes](IdleOfTheAgesLib.Attributes 'IdleOfTheAgesLib.Attributes')
 
 ## UIElementAttribute Class
 
-Indicates that the class creates [Element](IdleOfTheAgesLib.UI.Element.md 'IdleOfTheAgesLib.UI.Element')s.
+Indicates that the class creates [Element](IdleOfTheAgesLib.UI.Element 'IdleOfTheAgesLib.UI.Element')s.
 
 ```csharp
 public class UIElementAttribute : System.Attribute
@@ -13,9 +13,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [UIElementAttribute(Type, string)](IdleOfTheAgesLib.Attributes.UIElementAttribute.UIElementAttribute(System.Type,string).md 'IdleOfTheAgesLib.Attributes.UIElementAttribute.UIElementAttribute(System.Type, string)') | Instantiates a new [UIElementAttribute](IdleOfTheAgesLib.Attributes.UIElementAttribute.md 'IdleOfTheAgesLib.Attributes.UIElementAttribute'). |
+| [UIElementAttribute(Type, string)](IdleOfTheAgesLib.Attributes.UIElementAttribute.UIElementAttribute(System.Type,string) 'IdleOfTheAgesLib.Attributes.UIElementAttribute.UIElementAttribute(System.Type, string)') | Instantiates a new [UIElementAttribute](IdleOfTheAgesLib.Attributes.UIElementAttribute 'IdleOfTheAgesLib.Attributes.UIElementAttribute'). |
 
 | Properties | |
 | :--- | :--- |
-| [ElementInterface](IdleOfTheAgesLib.Attributes.UIElementAttribute.ElementInterface.md 'IdleOfTheAgesLib.Attributes.UIElementAttribute.ElementInterface') | The type of the interface this element implements. |
-| [Key](IdleOfTheAgesLib.Attributes.UIElementAttribute.Key.md 'IdleOfTheAgesLib.Attributes.UIElementAttribute.Key') | The key to identify this class implementation. |
+| [ElementInterface](IdleOfTheAgesLib.Attributes.UIElementAttribute.ElementInterface 'IdleOfTheAgesLib.Attributes.UIElementAttribute.ElementInterface') | The type of the interface this element implements. |
+| [Key](IdleOfTheAgesLib.Attributes.UIElementAttribute.Key 'IdleOfTheAgesLib.Attributes.UIElementAttribute.Key') | The key to identify this class implementation. |

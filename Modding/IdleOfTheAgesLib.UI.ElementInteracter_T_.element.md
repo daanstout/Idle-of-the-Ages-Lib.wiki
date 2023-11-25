@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[ElementInteracter&lt;T&gt;](IdleOfTheAgesLib.UI.ElementInteracter_T_.md 'IdleOfTheAgesLib.UI.ElementInteracter<T>')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[ElementInteracter&lt;T&gt;](IdleOfTheAgesLib.UI.ElementInteracter_T_ 'IdleOfTheAgesLib.UI.ElementInteracter<T>')
 
 ## ElementInteracter<T>.element Field
 
@@ -10,4 +10,4 @@ protected readonly T element;
 ```
 
 #### Field Value
-[T](IdleOfTheAgesLib.UI.ElementInteracter_T_.md#IdleOfTheAgesLib.UI.ElementInteracter_T_.T 'IdleOfTheAgesLib.UI.ElementInteracter<T>.T')
+[T](IdleOfTheAgesLib.UI.ElementInteracter_T_#IdleOfTheAgesLib.UI.ElementInteracter_T_.T 'IdleOfTheAgesLib.UI.ElementInteracter<T>.T')

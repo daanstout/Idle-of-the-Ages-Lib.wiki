@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI')
 
 ## ISkillView Interface
 
@@ -10,4 +10,4 @@ public interface ISkillView :
 IdleOfTheAgesLib.UI.IElement
 ```
 
-Implements [IElement](IdleOfTheAgesLib.UI.IElement.md 'IdleOfTheAgesLib.UI.IElement')
+Implements [IElement](IdleOfTheAgesLib.UI.IElement 'IdleOfTheAgesLib.UI.IElement')

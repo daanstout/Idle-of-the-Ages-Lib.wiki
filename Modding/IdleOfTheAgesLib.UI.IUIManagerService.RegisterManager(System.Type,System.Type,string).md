@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[IUIManagerService](IdleOfTheAgesLib.UI.IUIManagerService.md 'IdleOfTheAgesLib.UI.IUIManagerService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IUIManagerService](IdleOfTheAgesLib.UI.IUIManagerService 'IdleOfTheAgesLib.UI.IUIManagerService')
 
 ## IUIManagerService.RegisterManager(Type, Type, string) Method
 
-Registers a [IUIManager](IdleOfTheAgesLib.UI.IUIManager.md 'IdleOfTheAgesLib.UI.IUIManager').
+Registers a [IUIManager](IdleOfTheAgesLib.UI.IUIManager 'IdleOfTheAgesLib.UI.IUIManager').
 
 ```csharp
 IdleOfTheAgesLib.Result RegisterManager(System.Type factoryType, System.Type elementInterface, string? key=null);
@@ -29,4 +29,4 @@ The interface the manager manages instances for.
 The key to get the specific manager.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

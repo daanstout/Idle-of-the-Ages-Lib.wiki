@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI.Models](IdleOfTheAgesLib.UI.Models.md 'IdleOfTheAgesLib.UI.Models').[SkillSidebarModel](IdleOfTheAgesLib.UI.Models.SkillSidebarModel.md 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI.Models](IdleOfTheAgesLib.UI.Models 'IdleOfTheAgesLib.UI.Models').[SkillSidebarModel](IdleOfTheAgesLib.UI.Models.SkillSidebarModel 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel')
 
 ## SkillSidebarModel.SkillDisplayText Property
 

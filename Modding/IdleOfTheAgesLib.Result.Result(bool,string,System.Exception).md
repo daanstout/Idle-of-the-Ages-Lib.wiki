@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')
 
 ## Result(bool, string, Exception) Constructor
 

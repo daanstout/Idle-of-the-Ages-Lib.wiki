@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService.md 'IdleOfTheAgesLib.Skills.ISkillService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService 'IdleOfTheAgesLib.Skills.ISkillService')
 
 ## ISkillService.RegisterSkillData(SkillData) Method
 
@@ -12,9 +12,9 @@ IdleOfTheAgesLib.Result RegisterSkillData(IdleOfTheAgesLib.Models.ModJsonData.Sk
 
 <a name='IdleOfTheAgesLib.Skills.ISkillService.RegisterSkillData(IdleOfTheAgesLib.Models.ModJsonData.SkillData).skillData'></a>
 
-`skillData` [SkillData](IdleOfTheAgesLib.Models.ModJsonData.SkillData.md 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
+`skillData` [SkillData](IdleOfTheAgesLib.Models.ModJsonData.SkillData 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
 
 The skill data to register.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

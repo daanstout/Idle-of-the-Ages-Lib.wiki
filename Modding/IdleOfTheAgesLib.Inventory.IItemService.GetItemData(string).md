@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory.md 'IdleOfTheAgesLib.Inventory').[IItemService](IdleOfTheAgesLib.Inventory.IItemService.md 'IdleOfTheAgesLib.Inventory.IItemService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory').[IItemService](IdleOfTheAgesLib.Inventory.IItemService 'IdleOfTheAgesLib.Inventory.IItemService')
 
 ## IItemService.GetItemData(string) Method
 
@@ -17,5 +17,5 @@ IdleOfTheAgesLib.Result<IdleOfTheAgesLib.Models.ModJsonData.ItemData> GetItemDat
 The item ID to obtain the item data for.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')[ItemData](IdleOfTheAgesLib.Models.ModJsonData.ItemData.md 'IdleOfTheAgesLib.Models.ModJsonData.ItemData')[&gt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')  
+[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')[ItemData](IdleOfTheAgesLib.Models.ModJsonData.ItemData 'IdleOfTheAgesLib.Models.ModJsonData.ItemData')[&gt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')  
 The item data for the item.

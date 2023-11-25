@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[DependencyIdentifierAttribute](IdleOfTheAgesLib.DependencyIdentifierAttribute.md 'IdleOfTheAgesLib.DependencyIdentifierAttribute')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[DependencyIdentifierAttribute](IdleOfTheAgesLib.DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute')
 
 ## DependencyIdentifierAttribute.Key Property
 

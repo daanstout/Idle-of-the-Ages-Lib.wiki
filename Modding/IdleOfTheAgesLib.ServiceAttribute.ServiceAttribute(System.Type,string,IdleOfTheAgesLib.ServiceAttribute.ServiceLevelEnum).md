@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[ServiceAttribute](IdleOfTheAgesLib.ServiceAttribute.md 'IdleOfTheAgesLib.ServiceAttribute')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[ServiceAttribute](IdleOfTheAgesLib.ServiceAttribute 'IdleOfTheAgesLib.ServiceAttribute')
 
 ## ServiceAttribute(Type, string, ServiceLevelEnum) Constructor
 
@@ -24,6 +24,6 @@ The key for identifying the service.
 
 <a name='IdleOfTheAgesLib.ServiceAttribute.ServiceAttribute(System.Type,string,IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum).serviceLevel'></a>
 
-`serviceLevel` [ServiceLevelEnum](IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum.md 'IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum')
+`serviceLevel` [ServiceLevelEnum](IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum 'IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum')
 
 Whether the service is public or private.

@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')
 
 ## Result.implicit operator Result(bool) Operator
 
-Implicitly casts a [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean') value to a [Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result').
+Implicitly casts a [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean') value to a [Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result').
 
 ```csharp
 public static IdleOfTheAgesLib.Result implicit operator Result(bool value);
@@ -17,4 +17,4 @@ public static IdleOfTheAgesLib.Result implicit operator Result(bool value);
 The bool value to cast.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

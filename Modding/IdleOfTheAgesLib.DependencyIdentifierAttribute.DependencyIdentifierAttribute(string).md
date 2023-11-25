@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[DependencyIdentifierAttribute](IdleOfTheAgesLib.DependencyIdentifierAttribute.md 'IdleOfTheAgesLib.DependencyIdentifierAttribute')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[DependencyIdentifierAttribute](IdleOfTheAgesLib.DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute')
 
 ## DependencyIdentifierAttribute(string) Constructor
 
-Instantiates a new instance of the [DependencyIdentifierAttribute](IdleOfTheAgesLib.DependencyIdentifierAttribute.md 'IdleOfTheAgesLib.DependencyIdentifierAttribute').
+Instantiates a new instance of the [DependencyIdentifierAttribute](IdleOfTheAgesLib.DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute').
 
 ```csharp
 public DependencyIdentifierAttribute(string key);

@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[IElementLibrary](IdleOfTheAgesLib.UI.IElementLibrary.md 'IdleOfTheAgesLib.UI.IElementLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IElementLibrary](IdleOfTheAgesLib.UI.IElementLibrary 'IdleOfTheAgesLib.UI.IElementLibrary')
 
 ## IElementLibrary.RegisterElement<TInterface,TElement>(string) Method
 
@@ -32,4 +32,4 @@ The type of the element to register.
 The key of the element.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

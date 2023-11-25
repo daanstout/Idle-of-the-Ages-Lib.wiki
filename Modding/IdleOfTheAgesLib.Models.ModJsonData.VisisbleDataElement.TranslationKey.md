@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData.md 'IdleOfTheAgesLib.Models.ModJsonData').[VisisbleDataElement](IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement.md 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[VisisbleDataElement](IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement')
 
 ## VisisbleDataElement.TranslationKey Property
 

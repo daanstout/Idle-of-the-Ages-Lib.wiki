@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IDataLoader](IdleOfTheAgesLib.IDataLoader.md 'IdleOfTheAgesLib.IDataLoader')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IDataLoader](IdleOfTheAgesLib.IDataLoader 'IdleOfTheAgesLib.IDataLoader')
 
 ## IDataLoader.LoadData(string[]) Method
 
-Loads in a [ModData](IdleOfTheAgesLib.Models.ModJsonData.ModData.md 'IdleOfTheAgesLib.Models.ModJsonData.ModData') object from the mod folder.
+Loads in a [ModData](IdleOfTheAgesLib.Models.ModJsonData.ModData 'IdleOfTheAgesLib.Models.ModJsonData.ModData') object from the mod folder.
 
 ```csharp
 IdleOfTheAgesLib.Result LoadData(params string[] pathSegments);
@@ -17,4 +17,4 @@ IdleOfTheAgesLib.Result LoadData(params string[] pathSegments);
 The path to the json file.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

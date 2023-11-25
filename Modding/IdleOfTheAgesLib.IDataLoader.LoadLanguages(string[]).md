@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IDataLoader](IdleOfTheAgesLib.IDataLoader.md 'IdleOfTheAgesLib.IDataLoader')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IDataLoader](IdleOfTheAgesLib.IDataLoader 'IdleOfTheAgesLib.IDataLoader')
 
 ## IDataLoader.LoadLanguages(string[]) Method
 
@@ -17,4 +17,4 @@ IdleOfTheAgesLib.Result LoadLanguages(params string[] pathSegments);
 The path the language files are located at.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

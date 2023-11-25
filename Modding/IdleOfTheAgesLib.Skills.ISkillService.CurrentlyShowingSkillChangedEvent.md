@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService.md 'IdleOfTheAgesLib.Skills.ISkillService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[ISkillService](IdleOfTheAgesLib.Skills.ISkillService 'IdleOfTheAgesLib.Skills.ISkillService')
 
 ## ISkillService.CurrentlyShowingSkillChangedEvent Event
 
@@ -10,4 +10,4 @@ event Action<SkillImplementation> CurrentlyShowingSkillChangedEvent;
 ```
 
 #### Event Type
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation.md 'IdleOfTheAgesLib.Skills.SkillImplementation')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')

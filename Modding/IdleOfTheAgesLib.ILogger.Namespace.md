@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[ILogger](IdleOfTheAgesLib.ILogger.md 'IdleOfTheAgesLib.ILogger')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[ILogger](IdleOfTheAgesLib.ILogger 'IdleOfTheAgesLib.ILogger')
 
 ## ILogger.Namespace Property
 

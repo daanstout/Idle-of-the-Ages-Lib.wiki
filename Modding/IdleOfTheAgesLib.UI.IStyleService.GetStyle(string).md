@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[IStyleService](IdleOfTheAgesLib.UI.IStyleService.md 'IdleOfTheAgesLib.UI.IStyleService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IStyleService](IdleOfTheAgesLib.UI.IStyleService 'IdleOfTheAgesLib.UI.IStyleService')
 
 ## IStyleService.GetStyle(string) Method
 
@@ -17,5 +17,5 @@ IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.Styles.IStyleEntry> GetStyle(string 
 The style to request.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')[IStyleEntry](IdleOfTheAgesLib.UI.Styles.IStyleEntry.md 'IdleOfTheAgesLib.UI.Styles.IStyleEntry')[&gt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')  
+[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')[IStyleEntry](IdleOfTheAgesLib.UI.Styles.IStyleEntry 'IdleOfTheAgesLib.UI.Styles.IStyleEntry')[&gt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')  
 The requested style.

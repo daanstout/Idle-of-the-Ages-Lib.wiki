@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[IAgeService](IdleOfTheAgesLib.Skills.IAgeService.md 'IdleOfTheAgesLib.Skills.IAgeService')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[IAgeService](IdleOfTheAgesLib.Skills.IAgeService 'IdleOfTheAgesLib.Skills.IAgeService')
 
 ## IAgeService.RegisterAge(AgeData) Method
 
@@ -16,9 +16,9 @@ IdleOfTheAgesLib.Result RegisterAge(IdleOfTheAgesLib.Models.ModJsonData.AgeData 
 
 <a name='IdleOfTheAgesLib.Skills.IAgeService.RegisterAge(IdleOfTheAgesLib.Models.ModJsonData.AgeData).age'></a>
 
-`age` [AgeData](IdleOfTheAgesLib.Models.ModJsonData.AgeData.md 'IdleOfTheAgesLib.Models.ModJsonData.AgeData')
+`age` [AgeData](IdleOfTheAgesLib.Models.ModJsonData.AgeData 'IdleOfTheAgesLib.Models.ModJsonData.AgeData')
 
 The age to register.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')

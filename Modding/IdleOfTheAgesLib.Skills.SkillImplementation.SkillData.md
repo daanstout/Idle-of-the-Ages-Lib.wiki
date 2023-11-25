@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation.md 'IdleOfTheAgesLib.Skills.SkillImplementation')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation')
 
 ## SkillImplementation.SkillData Property
 
@@ -10,4 +10,4 @@ public IdleOfTheAgesLib.Models.ModJsonData.SkillData SkillData { get; }
 ```
 
 #### Property Value
-[SkillData](IdleOfTheAgesLib.Models.ModJsonData.SkillData.md 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
+[SkillData](IdleOfTheAgesLib.Models.ModJsonData.SkillData 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')

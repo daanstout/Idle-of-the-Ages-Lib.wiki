@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection.md 'IdleOfTheAgesLib.DependencyInjection').[IServiceLibrary](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.md 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[IServiceLibrary](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
 
 ## IServiceLibrary.Get(Type, string) Method
 
-Gets the instance for the requested [type](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get(System.Type,string).md#IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get(System.Type,string).type 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get(System.Type, string).type').
+Gets the instance for the requested [type](IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get(System.Type,string)#IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get(System.Type,string).type 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary.Get(System.Type, string).type').
 
 ```csharp
 object Get(System.Type type, string? key=null);

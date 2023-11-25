@@ -1,9 +1,9 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IModLibrary](IdleOfTheAgesLib.IModLibrary.md 'IdleOfTheAgesLib.IModLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IModLibrary](IdleOfTheAgesLib.IModLibrary 'IdleOfTheAgesLib.IModLibrary')
 
 ## IModLibrary.ModExists(string) Method
 
-Checks whether a mod with the specified [namespace](IdleOfTheAgesLib.IModLibrary.ModExists(string).md#IdleOfTheAgesLib.IModLibrary.ModExists(string).namespace 'IdleOfTheAgesLib.IModLibrary.ModExists(string).namespace') exists.
+Checks whether a mod with the specified [namespace](IdleOfTheAgesLib.IModLibrary.ModExists(string)#IdleOfTheAgesLib.IModLibrary.ModExists(string).namespace 'IdleOfTheAgesLib.IModLibrary.ModExists(string).namespace') exists.
 
 ```csharp
 IdleOfTheAgesLib.Result ModExists(string @namespace);
@@ -17,5 +17,5 @@ IdleOfTheAgesLib.Result ModExists(string @namespace);
 The namespace to check for.
 
 #### Returns
-[Result](IdleOfTheAgesLib.Result.md 'IdleOfTheAgesLib.Result')  
+[Result](IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')  
 [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the mod exists.

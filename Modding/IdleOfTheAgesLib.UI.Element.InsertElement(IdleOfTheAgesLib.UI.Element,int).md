@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI').[Element](IdleOfTheAgesLib.UI.Element.md 'IdleOfTheAgesLib.UI.Element')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[Element](IdleOfTheAgesLib.UI.Element 'IdleOfTheAgesLib.UI.Element')
 
 ## Element.InsertElement(Element, int) Method
 
@@ -12,7 +12,7 @@ public void InsertElement(IdleOfTheAgesLib.UI.Element element, int index);
 
 <a name='IdleOfTheAgesLib.UI.Element.InsertElement(IdleOfTheAgesLib.UI.Element,int).element'></a>
 
-`element` [Element](IdleOfTheAgesLib.UI.Element.md 'IdleOfTheAgesLib.UI.Element')
+`element` [Element](IdleOfTheAgesLib.UI.Element 'IdleOfTheAgesLib.UI.Element')
 
 The element to add.
 

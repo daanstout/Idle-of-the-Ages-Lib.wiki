@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI.md 'IdleOfTheAgesLib.UI')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI')
 
 ## IUIManager<TElement> Interface
 
@@ -16,8 +16,8 @@ IdleOfTheAgesLib.UI.IUIManager
 
 `TElement`
 
-Implements [IUIManager](IdleOfTheAgesLib.UI.IUIManager.md 'IdleOfTheAgesLib.UI.IUIManager')
+Implements [IUIManager](IdleOfTheAgesLib.UI.IUIManager 'IdleOfTheAgesLib.UI.IUIManager')
 
 | Methods | |
 | :--- | :--- |
-| [GetElement()](IdleOfTheAgesLib.UI.IUIManager_TElement_.GetElement().md 'IdleOfTheAgesLib.UI.IUIManager<TElement>.GetElement()') | Gets the UI Element this manager is managing. |
+| [GetElement()](IdleOfTheAgesLib.UI.IUIManager_TElement_.GetElement() 'IdleOfTheAgesLib.UI.IUIManager<TElement>.GetElement()') | Gets the UI Element this manager is managing. |

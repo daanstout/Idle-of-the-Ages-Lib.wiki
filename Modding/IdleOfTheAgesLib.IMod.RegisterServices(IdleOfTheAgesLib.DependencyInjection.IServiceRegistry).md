@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IMod](IdleOfTheAgesLib.IMod.md 'IdleOfTheAgesLib.IMod')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IMod](IdleOfTheAgesLib.IMod 'IdleOfTheAgesLib.IMod')
 
 ## IMod.RegisterServices(IServiceRegistry) Method
 
@@ -14,6 +14,6 @@ void RegisterServices(IdleOfTheAgesLib.DependencyInjection.IServiceRegistry serv
 
 <a name='IdleOfTheAgesLib.IMod.RegisterServices(IdleOfTheAgesLib.DependencyInjection.IServiceRegistry).serviceRegistry'></a>
 
-`serviceRegistry` [IServiceRegistry](IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.md 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry')
+`serviceRegistry` [IServiceRegistry](IdleOfTheAgesLib.DependencyInjection.IServiceRegistry 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry')
 
 The service registry to register services to.

@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills.md 'IdleOfTheAgesLib.Skills').[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation.md 'IdleOfTheAgesLib.Skills.SkillImplementation')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[SkillImplementation](IdleOfTheAgesLib.Skills.SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation')
 
 ## SkillImplementation(SkillData) Constructor
 
@@ -12,6 +12,6 @@ protected SkillImplementation(IdleOfTheAgesLib.Models.ModJsonData.SkillData skil
 
 <a name='IdleOfTheAgesLib.Skills.SkillImplementation.SkillImplementation(IdleOfTheAgesLib.Models.ModJsonData.SkillData).skillData'></a>
 
-`skillData` [SkillData](IdleOfTheAgesLib.Models.ModJsonData.SkillData.md 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
+`skillData` [SkillData](IdleOfTheAgesLib.Models.ModJsonData.SkillData 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
 
 The json data for the skill.

@@ -1,5 +1,5 @@
-#### [IdleOfTheAgesLib](index.md 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib.md 'IdleOfTheAgesLib').[IModLibrary](IdleOfTheAgesLib.IModLibrary.md 'IdleOfTheAgesLib.IModLibrary')
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IModLibrary](IdleOfTheAgesLib.IModLibrary 'IdleOfTheAgesLib.IModLibrary')
 
 ## IModLibrary.GetModObject(string) Method
 
@@ -17,5 +17,5 @@ IdleOfTheAgesLib.Result<IdleOfTheAgesLib.IModObject> GetModObject(string @namesp
 The namespace of the mod to get the mod object for.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')[IModObject](IdleOfTheAgesLib.IModObject.md 'IdleOfTheAgesLib.IModObject')[&gt;](IdleOfTheAgesLib.Result_T_.md 'IdleOfTheAgesLib.Result<T>')  
+[IdleOfTheAgesLib.Result&lt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')[IModObject](IdleOfTheAgesLib.IModObject 'IdleOfTheAgesLib.IModObject')[&gt;](IdleOfTheAgesLib.Result_T_ 'IdleOfTheAgesLib.Result<T>')  
 The requested mod object.
