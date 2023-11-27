@@ -1,0 +1,18 @@
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[CyclicalDependencyException](CyclicalDependencyException 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException')
+
+## CyclicalDependencyException(string) Constructor
+
+Initializes a new instance of the [CyclicalDependencyException](CyclicalDependencyException 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException') class   
+with a specified error message.
+
+```csharp
+public CyclicalDependencyException(string message);
+```
+#### Parameters
+
+<a name='IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException.CyclicalDependencyException(string).message'></a>
+
+`message` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+
+The message that describes the error.

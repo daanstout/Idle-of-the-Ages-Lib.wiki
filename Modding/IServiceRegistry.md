@@ -1,0 +1,24 @@
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection')
+
+## IServiceRegistry Interface
+
+A registry where services can be registered to, which can then be obtained through the [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary').
+
+```csharp
+public interface IServiceRegistry
+```
+
+Derived  
+&#8627; [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+
+| Methods | |
+| :--- | :--- |
+| [Bind(Type, string)](IServiceRegistry.Bind(Type,string) 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type, string)') | Obtains the [IResolver](IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolver') for the provided [type](IServiceRegistry.Bind(Type,string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type,string).type 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type, string).type') and [key](IServiceRegistry.Bind(Type,string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type,string).key 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type, string).key') combination.<br/><br/><br/>If no resolver exists, a new one will be created.<br/><br/>Note that if no resolver exists and [type](IServiceRegistry.Bind(Type,string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type,string).type 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type, string).type') is either an interface or an abstract class, a factory should be provided as otherwise the resolver will throw an error when resolving! |
+| [Bind&lt;TType&gt;(string)](IServiceRegistry.Bind_TType_(string) 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind<TType>(string)') | Obtains the [IResolver&lt;TType&gt;](IResolver_TType_ 'IdleOfTheAgesLib.DependencyInjection.IResolver<TType>') for the provided [TType](IServiceRegistry.Bind_TType_(string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind_TType_(string).TType 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind<TType>(string).TType') and [key](IServiceRegistry.Bind_TType_(string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind_TType_(string).key 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind<TType>(string).key') combination.<br/><br/><br/>If no resolver exists, a new one will be created.<br/><br/>Note that if no resolver exists and [TType](IServiceRegistry.Bind_TType_(string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind_TType_(string).TType 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind<TType>(string).TType') is either an interface or an abstract class, a factory should be provided as otherwise the resolver will throw an error when resolving! |
+| [RegisterService(Type, Func&lt;IServiceLibrary,object&gt;, string)](IServiceRegistry.RegisterService(Type,Func_IServiceLibrary,object_,string) 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService(System.Type, System.Func<IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,object>, string)') | Registers a service to the library. |
+| [RegisterService(Type, Type, string)](IServiceRegistry.RegisterService(Type,Type,string) 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService(System.Type, System.Type, string)') | Registers a service to the library. |
+| [RegisterService(Type, Type, Func&lt;IServiceLibrary,object&gt;, string)](IServiceRegistry.RegisterService(Type,Type,Func_IServiceLibrary,object_,string) 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService(System.Type, System.Type, System.Func<IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,object>, string)') | Registers a service to the library. |
+| [RegisterService&lt;TInterface,TImplementation&gt;(string)](IServiceRegistry.RegisterService_TInterface,TImplementation_(string) 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService<TInterface,TImplementation>(string)') | Registers a service to the library. |
+| [RegisterService&lt;TInterface,TImplementation&gt;(Func&lt;IServiceLibrary,TInterface&gt;, string)](IServiceRegistry.RegisterService_TInterface,TImplementation_(Func_IServiceLibrary,TInterface_,string) 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService<TInterface,TImplementation>(System.Func<IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface>, string)') | Registers a service to the library. |
+| [RegisterService&lt;TInterface&gt;(Func&lt;IServiceLibrary,TInterface&gt;, string)](IServiceRegistry.RegisterService_TInterface_(Func_IServiceLibrary,TInterface_,string) 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService<TInterface>(System.Func<IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface>, string)') | Registers a service to the library. |

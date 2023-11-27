@@ -29,3 +29,8 @@ these chunks can:
     - This can simplify the storage solution, as we can use the metadata field to indicate how many of each purity we have. We can also expand the Item class with a Quality field, which can be used by other stuff as well.
 - Giving bars different stats based on the purity of the ore (and maybe some other stuff), we can give another level to min-max the weapons.
 - Ore purity can be improved before smelting it by combining multiple ores of the same purity to create an ore of the next purity. An example of requiring 5 ore to go to the nest level requires 625 poor ore for 1 perfect ore. This value can be tweaked.
+
+
+## Raiding (combat skill)
+
+- Raid other npc townships and get raided by them.

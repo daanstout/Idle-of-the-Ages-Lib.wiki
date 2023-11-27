@@ -4,6 +4,6 @@
 
 | Interfaces | |
 | :--- | :--- |
-| [IGameViewElement](IdleOfTheAgesLib.UI.Elements.IGameViewElement 'IdleOfTheAgesLib.UI.Elements.IGameViewElement') | The element for the main game view. |
-| [ISidebarElement](IdleOfTheAgesLib.UI.Elements.ISidebarElement 'IdleOfTheAgesLib.UI.Elements.ISidebarElement') | The sidebar element of the game. |
-| [ISkillSidebarElement](IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement 'IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement') | Represents a skill element in the sidebar menu. |
+| [IGameViewElement](IGameViewElement 'IdleOfTheAgesLib.UI.Elements.IGameViewElement') | The element for the main game view. |
+| [ISidebarElement](ISidebarElement 'IdleOfTheAgesLib.UI.Elements.ISidebarElement') | The sidebar element of the game. |
+| [ISkillSidebarElement](ISkillSidebarElement 'IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement') | Represents a skill element in the sidebar menu. |

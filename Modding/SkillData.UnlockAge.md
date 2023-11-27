@@ -1,0 +1,13 @@
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[SkillData](SkillData 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
+
+## SkillData.UnlockAge Property
+
+The age in which this skill is unlocked.
+
+```csharp
+public string UnlockAge { get; set; }
+```
+
+#### Property Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')

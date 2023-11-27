@@ -1,0 +1,22 @@
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[Result&lt;T&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')
+
+## Result<T>.implicit operator bool(Result<T>) Operator
+
+Implicitly casts a [Result&lt;T&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>') object to a bool.  
+  
+This returns [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the call was successful, and [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if something went wrong.
+
+```csharp
+public static bool implicit operator bool(IdleOfTheAgesLib.Result<T> result);
+```
+#### Parameters
+
+<a name='IdleOfTheAgesLib.Result_T_.op_Implicitbool(IdleOfTheAgesLib.Result_T_).result'></a>
+
+`result` [IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[T](Result_T_#IdleOfTheAgesLib.Result_T_.T 'IdleOfTheAgesLib.Result<T>.T')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')
+
+The result object to cast.
+
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')

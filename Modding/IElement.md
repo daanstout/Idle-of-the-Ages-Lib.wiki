@@ -1,0 +1,23 @@
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI')
+
+## IElement Interface
+
+Base class for building a visual element container.
+
+```csharp
+public interface IElement
+```
+
+Derived  
+&#8627; [Element](Element 'IdleOfTheAgesLib.UI.Element')  
+&#8627; [Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>')  
+&#8627; [IGameViewElement](IGameViewElement 'IdleOfTheAgesLib.UI.Elements.IGameViewElement')  
+&#8627; [ISidebarElement](ISidebarElement 'IdleOfTheAgesLib.UI.Elements.ISidebarElement')  
+&#8627; [ISkillSidebarElement](ISkillSidebarElement 'IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement')  
+&#8627; [IElement&lt;TDataModel&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>')  
+&#8627; [ISkillView](ISkillView 'IdleOfTheAgesLib.UI.ISkillView')
+
+| Methods | |
+| :--- | :--- |
+| [GetVisualElement()](IElement.GetVisualElement() 'IdleOfTheAgesLib.UI.IElement.GetVisualElement()') | Rebuilds the element and its child elements.<br/><br/><br/>This function breaks down and rebuilds from the ground up when called. |
