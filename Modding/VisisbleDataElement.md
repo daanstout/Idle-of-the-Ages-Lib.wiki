@@ -12,6 +12,7 @@ public abstract class VisisbleDataElement : IdleOfTheAgesLib.Models.ModJsonData.
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [BaseDataElement](BaseDataElement 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement') &#129106; VisisbleDataElement
 
 Derived  
+&#8627; [PageGroupData](PageGroupData 'IdleOfTheAgesLib.Models.ModJsonData.PageGroupData')  
 &#8627; [ThumbnailDataElement](ThumbnailDataElement 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement')
 
 | Properties | |

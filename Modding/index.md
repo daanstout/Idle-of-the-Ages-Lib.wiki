@@ -11,6 +11,7 @@
 | [IdleOfTheAgesLib.Extensions.ServiceLibrary](IdleOfTheAgesLib.Extensions.ServiceLibrary 'IdleOfTheAgesLib.Extensions.ServiceLibrary') | |
 | [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory') | |
 | [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData') | |
+| [IdleOfTheAgesLib.Services](IdleOfTheAgesLib.Services 'IdleOfTheAgesLib.Services') | |
 | [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills') | |
 | [IdleOfTheAgesLib.Translation](IdleOfTheAgesLib.Translation 'IdleOfTheAgesLib.Translation') | |
 | [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI') | |

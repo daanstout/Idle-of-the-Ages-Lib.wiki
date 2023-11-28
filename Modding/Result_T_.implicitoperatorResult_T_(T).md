@@ -3,7 +3,7 @@
 
 ## Result<T>.implicit operator Result<T>(T) Operator
 
-Implicitly casts a [T](Result_T_#IdleOfTheAgesLib.Result_T_.T 'IdleOfTheAgesLib.Result<T>.T') value to a [Result](Result 'IdleOfTheAgesLib.Result').
+Implicitly casts a [T](Result_T_#IdleOfTheAgesLib.Result_T_.T 'IdleOfTheAgesLib.Result<T>.T') value to a [Result&lt;T&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>').
 
 ```csharp
 public static IdleOfTheAgesLib.Result<T> implicit operator Result<T>(T value);

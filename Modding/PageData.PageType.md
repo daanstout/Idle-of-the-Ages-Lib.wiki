@@ -1,0 +1,13 @@
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[PageData](PageData 'IdleOfTheAgesLib.Models.ModJsonData.PageData')
+
+## PageData.PageType Property
+
+The type of page this is.
+
+```csharp
+public IdleOfTheAgesLib.Models.ModJsonData.PageData.PageTypeValues PageType { get; set; }
+```
+
+#### Property Value
+[PageTypeValues](PageData.PageTypeValues 'IdleOfTheAgesLib.Models.ModJsonData.PageData.PageTypeValues')

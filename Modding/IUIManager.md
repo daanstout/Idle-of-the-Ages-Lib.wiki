@@ -12,6 +12,8 @@ public interface IUIManager
 Derived  
 &#8627; [IUIManager&lt;TElement&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>')  
 &#8627; [IGameViewManager](IGameViewManager 'IdleOfTheAgesLib.UI.Managers.IGameViewManager')  
+&#8627; [IPageItemManager](IPageItemManager 'IdleOfTheAgesLib.UI.Managers.IPageItemManager')  
+&#8627; [IPageListManager](IPageListManager 'IdleOfTheAgesLib.UI.Managers.IPageListManager')  
 &#8627; [ISidebarManager](ISidebarManager 'IdleOfTheAgesLib.UI.Managers.ISidebarManager')  
 &#8627; [ISkillSidebarManager](ISkillSidebarManager 'IdleOfTheAgesLib.UI.Managers.ISkillSidebarManager')
 
