@@ -14,6 +14,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 Derived  
 &#8627; [AgeData](AgeData 'IdleOfTheAgesLib.Models.ModJsonData.AgeData')  
 &#8627; [ItemData](ItemData 'IdleOfTheAgesLib.Models.ModJsonData.ItemData')  
+&#8627; [PageData](PageData 'IdleOfTheAgesLib.Models.ModJsonData.PageData')  
 &#8627; [SkillCategoryData](SkillCategoryData 'IdleOfTheAgesLib.Models.ModJsonData.SkillCategoryData')  
 &#8627; [SkillData](SkillData 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
 
