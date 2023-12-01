@@ -1,6 +1,9 @@
 # Township
 Township is a core part of the game. The general level of the buildings can give an overview of the progress made.
 
+* [Citizens](Citizens 'Citizens')
+* [Town Hall](Town_Hall 'Town Hall')
+
 ## Buildings:
 
 ### Town Hall

@@ -6,8 +6,8 @@
 The sidebar element.
 
 ```csharp
-public IdleOfTheAgesLib.UI.Elements.ISidebarElement SidebarElement { get; set; }
+public IdleOfTheAgesLib.UI.Elements.IPageListElement SidebarElement { get; set; }
 ```
 
 #### Property Value
-[ISidebarElement](ISidebarElement 'IdleOfTheAgesLib.UI.Elements.ISidebarElement')
+[IPageListElement](IPageListElement 'IdleOfTheAgesLib.UI.Elements.IPageListElement')
