@@ -2,3 +2,4 @@
 * [Enchanting](Enchanting 'Enchangint')
 * [Mining](Mining 'Mining')
 * [Smithing](Smithing 'Smithing')
+* [Refining](Refining 'Refining')

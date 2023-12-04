@@ -42,17 +42,17 @@ Extra:
 Things to think about:
 - TTK (Time To Kill)  
     Do we want a high or low TTK
-    - High TTK:  
-        High TTK means the damage values can be high compared to health. This allows us to keep low values for both, since one doesn't have to keep the other in check
-    - Low TTK:
-        Low TTK means the damage values need to be quite a bit lower than the health, and we should only allow one-shots to be more prominent once we overlevel the enemy quite a bit. This would probably require us to keep the damage health to be about 10 times as high as the damage values.
+    - Low TTK:  
+        Low TTK means the damage values can be high compared to health. This allows us to keep low values for both, since one doesn't have to keep the other in check
+    - High TTK:
+        High TTK means the damage values need to be quite a bit lower than the health, and we should only allow one-shots to be more prominent once we overlevel the enemy quite a bit. This would probably require us to keep the damage health to be about 10 times as high as the damage values.
     - What it means:  
         Making sure we have a good TTK is important, as it has a direct impact on the enjoyment of the player. Having a high TTK gives the feeling of strength, as you can quickly deal a lot of damage to enemies and can get into the 2 shot range of enemies, but leaves less room to show the difference between a mediocre loadout and an optimized loadout. With a low TTK, there is more room for the player to see the difference between a mediocre loadout and a more optimzed loadout. If the player 2-3 shots the enemy regardless, there is little incentive to optimize the loadout, but if killing an enemy requires 10 hits on average, optimizing to 8 hits on average can be a big improvement.
 - How do we curve the Damage roll between Minimum and Maximum damage:  
     - Even curve means the average is in the middle, but every hit can occur just as likely  
         `Random(min, max)`
     - Bell curve means the average is in the middle, and the middle values are also more likely  
-        `Random(min, max / 2) + Random(min, max / 2)`
+        `Random(1, (max - min) / 2) + Random(1, (max - min) / 2)`
     - Bell curve Shifted means the average is above the middle, and the values on the higher end are more likely  
         `Max(Random(min, max), Random(min, max))`
     - Increased curve means the average is above the middle, and the values on the higher end are more likely  
