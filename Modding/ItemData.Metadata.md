@@ -3,7 +3,7 @@
 
 ## ItemData.Metadata Property
 
-Metadata for this item.
+Gets metadata for this item.
 
 ```csharp
 public System.Collections.Generic.Dictionary<string,object> Metadata { get; set; }

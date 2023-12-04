@@ -3,7 +3,7 @@
 
 ## ModifierData.ModifierSource Property
 
-The source of the modification data.
+Gets the source of the modification data.
 
 ```csharp
 public string ModifierSource { get; }

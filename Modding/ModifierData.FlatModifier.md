@@ -3,7 +3,7 @@
 
 ## ModifierData.FlatModifier Property
 
-The flat modifier that should be applied.
+Gets or sets the flat modifier that should be applied.
 
 ```csharp
 public float FlatModifier { get; set; }

@@ -3,7 +3,7 @@
 
 ## UIElementAttribute.ElementInterface Property
 
-The type of the interface this element implements.
+Gets the type of the interface this element implements.
 
 ```csharp
 public System.Type ElementInterface { get; }

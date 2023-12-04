@@ -3,10 +3,10 @@
 
 ## GameViewModel.SidebarElement Property
 
-The sidebar element.
+Gets the sidebar element.
 
 ```csharp
-public IdleOfTheAgesLib.UI.Elements.IPageListElement SidebarElement { get; set; }
+public IdleOfTheAgesLib.UI.Elements.IPageListElement SidebarElement { get; }
 ```
 
 #### Property Value

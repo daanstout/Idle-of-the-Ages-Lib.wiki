@@ -3,7 +3,7 @@
 
 ## ModManifest.Dependencies Property
 
-The dependencies of this mod.
+Gets or sets the dependencies of this mod.
 
 ```csharp
 public string[] Dependencies { get; set; }

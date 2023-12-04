@@ -3,7 +3,7 @@
 
 ## SkillImplementation.SkillData Property
 
-The data for the skill.
+Gets the data for the skill.
 
 ```csharp
 public IdleOfTheAgesLib.Models.ModJsonData.SkillData SkillData { get; }

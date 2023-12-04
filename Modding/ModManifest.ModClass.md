@@ -3,7 +3,7 @@
 
 ## ModManifest.ModClass Property
 
-The name of the mod class.
+Gets or sets the name of the mod class.
 
 ```csharp
 public string ModClass { get; set; }

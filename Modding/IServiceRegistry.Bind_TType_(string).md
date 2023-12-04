@@ -7,7 +7,7 @@ Obtains the [IResolver&lt;TType&gt;](IResolver_TType_ 'IdleOfTheAgesLib.Dependen
   
 If no resolver exists, a new one will be created.  
   
-Note that if no resolver exists and [TType](IServiceRegistry.Bind_TType_(string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind_TType_(string).TType 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind<TType>(string).TType') is either an interface or an abstract class, a factory should be provided as otherwise the resolver will throw an error when resolving!
+Note that if no resolver exists and [TType](IServiceRegistry.Bind_TType_(string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind_TType_(string).TType 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind<TType>(string).TType') is either an interface or an abstract class, a factory should be provided as otherwise the resolver will throw an error when resolving.
 
 ```csharp
 IdleOfTheAgesLib.DependencyInjection.IResolver<TType> Bind<TType>(string? key=null)

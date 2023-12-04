@@ -3,7 +3,7 @@
 
 ## UIManagerAttribute(Type, string) Constructor
 
-Instantiates a new UI ELement Attribute.
+Initializes a new instance of the [UIManagerAttribute](UIManagerAttribute 'IdleOfTheAgesLib.UIManagerAttribute') class.
 
 ```csharp
 public UIManagerAttribute(System.Type managerInterfaceType, string? identifier=null);

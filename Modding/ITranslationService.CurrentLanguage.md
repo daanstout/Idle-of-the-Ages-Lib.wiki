@@ -3,7 +3,7 @@
 
 ## ITranslationService.CurrentLanguage Property
 
-The currently selected language.
+Gets the currently selected language.
 
 ```csharp
 IdleOfTheAgesLib.Translation.Language CurrentLanguage { get; }

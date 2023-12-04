@@ -17,5 +17,5 @@ Derived
 
 | Properties | |
 | :--- | :--- |
-| [SortingOrder](VisisbleDataElement.SortingOrder 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement.SortingOrder') | The Age that this age should be after. |
-| [TranslationKey](VisisbleDataElement.TranslationKey 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement.TranslationKey') | The translation key of the element. |
+| [SortingOrder](VisisbleDataElement.SortingOrder 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement.SortingOrder') | Gets or sets the Age that this age should be after. |
+| [TranslationKey](VisisbleDataElement.TranslationKey 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement.TranslationKey') | Gets the translation key of the element. |

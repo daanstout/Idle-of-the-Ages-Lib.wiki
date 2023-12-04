@@ -13,9 +13,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [UIManagerAttribute(Type, string)](UIManagerAttribute.UIManagerAttribute(Type,string) 'IdleOfTheAgesLib.UIManagerAttribute.UIManagerAttribute(System.Type, string)') | Instantiates a new UI ELement Attribute. |
+| [UIManagerAttribute(Type, string)](UIManagerAttribute.UIManagerAttribute(Type,string) 'IdleOfTheAgesLib.UIManagerAttribute.UIManagerAttribute(System.Type, string)') | Initializes a new instance of the [UIManagerAttribute](UIManagerAttribute 'IdleOfTheAgesLib.UIManagerAttribute') class. |
 
 | Properties | |
 | :--- | :--- |
-| [Identifier](UIManagerAttribute.Identifier 'IdleOfTheAgesLib.UIManagerAttribute.Identifier') | The identifier of the UI attribute. |
-| [ManagerInterfaceType](UIManagerAttribute.ManagerInterfaceType 'IdleOfTheAgesLib.UIManagerAttribute.ManagerInterfaceType') | The type of the element this manager manages. |
+| [Identifier](UIManagerAttribute.Identifier 'IdleOfTheAgesLib.UIManagerAttribute.Identifier') | Gets the identifier of the UI attribute. |
+| [ManagerInterfaceType](UIManagerAttribute.ManagerInterfaceType 'IdleOfTheAgesLib.UIManagerAttribute.ManagerInterfaceType') | Gets the type of the element this manager manages. |

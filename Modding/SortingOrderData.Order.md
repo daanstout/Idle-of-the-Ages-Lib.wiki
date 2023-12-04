@@ -3,7 +3,7 @@
 
 ## SortingOrderData.Order Property
 
-A numeric value of where this element should be sorted.
+Gets a numeric value of where this element should be sorted.
 
 ```csharp
 public int Order { get; set; }

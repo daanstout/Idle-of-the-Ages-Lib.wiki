@@ -3,7 +3,7 @@
 
 ## ItemData.Category Property
 
-The category of this item.  
+Gets the category of this item.  
   
 This is used for searching.
 

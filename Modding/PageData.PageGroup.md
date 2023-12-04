@@ -3,7 +3,7 @@
 
 ## PageData.PageGroup Property
 
-The ID of the page group this page belongs to.
+Gets the ID of the page group this page belongs to.
 
 ```csharp
 public string PageGroup { get; set; }

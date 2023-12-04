@@ -20,4 +20,4 @@ Derived
 
 | Properties | |
 | :--- | :--- |
-| [Thumbnail](ThumbnailDataElement.Thumbnail 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement.Thumbnail') | The thumbnail ID of the object. |
+| [Thumbnail](ThumbnailDataElement.Thumbnail 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement.Thumbnail') | Gets the thumbnail ID of the object. |

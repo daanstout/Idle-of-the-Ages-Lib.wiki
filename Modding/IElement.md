@@ -13,6 +13,7 @@ Derived
 &#8627; [Element](Element 'IdleOfTheAgesLib.UI.Element')  
 &#8627; [Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>')  
 &#8627; [IGameViewElement](IGameViewElement 'IdleOfTheAgesLib.UI.Elements.IGameViewElement')  
+&#8627; [IPageGroupElement](IPageGroupElement 'IdleOfTheAgesLib.UI.Elements.IPageGroupElement')  
 &#8627; [IPageItemElement](IPageItemElement 'IdleOfTheAgesLib.UI.Elements.IPageItemElement')  
 &#8627; [IPageListElement](IPageListElement 'IdleOfTheAgesLib.UI.Elements.IPageListElement')  
 &#8627; [ISidebarElement](ISidebarElement 'IdleOfTheAgesLib.UI.Elements.ISidebarElement')  

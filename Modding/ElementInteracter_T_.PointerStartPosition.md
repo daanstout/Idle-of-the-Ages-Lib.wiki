@@ -3,7 +3,7 @@
 
 ## ElementInteracter<T>.PointerStartPosition Property
 
-The start position of the pointer in world space when dragging started.
+Gets the start position of the pointer in world space when dragging started.
 
 ```csharp
 protected UnityEngine.Vector3 PointerStartPosition { get; set; }

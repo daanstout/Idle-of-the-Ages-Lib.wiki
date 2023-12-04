@@ -3,7 +3,7 @@
 
 ## SkillImplementation.SkillUI Property
 
-The type of this class's skill UI [Element](Element 'IdleOfTheAgesLib.UI.Element').
+Gets the type of this class's skill UI [Element](Element 'IdleOfTheAgesLib.UI.Element').
 
 ```csharp
 public abstract System.Type SkillUI { get; }

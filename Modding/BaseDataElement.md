@@ -16,7 +16,7 @@ Derived
 
 | Properties | |
 | :--- | :--- |
-| [ID](BaseDataElement.ID 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.ID') | The ID of the object. |
-| [Name](BaseDataElement.Name 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.Name') | The name of the object. |
-| [Namespace](BaseDataElement.Namespace 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.Namespace') | The namespace of the object. |
+| [ID](BaseDataElement.ID 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.ID') | Gets the ID of the object. |
+| [Name](BaseDataElement.Name 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.Name') | Gets the name of the object. |
+| [Namespace](BaseDataElement.Namespace 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.Namespace') | Gets or sets the namespace of the object. |
 | [NamespacedID](BaseDataElement.NamespacedID 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.NamespacedID') | Gets the object's namespaced ID. |

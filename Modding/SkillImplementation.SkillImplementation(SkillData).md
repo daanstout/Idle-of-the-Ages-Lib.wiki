@@ -3,7 +3,7 @@
 
 ## SkillImplementation(SkillData) Constructor
 
-Instantiates a new Skill instance.
+Initializes a new instance of the [SkillImplementation](SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation') class.
 
 ```csharp
 protected SkillImplementation(IdleOfTheAgesLib.Models.ModJsonData.SkillData skillData);

@@ -3,7 +3,7 @@
 
 ## ModifierData.PercentModifier Property
 
-The percent modifier that shouldbe applied.
+Gets the percent modifier that shouldbe applied.
 
 ```csharp
 public float PercentModifier { get; }

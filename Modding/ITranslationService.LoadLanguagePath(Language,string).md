@@ -23,4 +23,5 @@ The language the file is for.
 The path to the file.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')
+[Result](Result 'IdleOfTheAgesLib.Result')  
+A [Result](Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.

@@ -3,7 +3,7 @@
 
 ## SkillImplementation.MaxSkillLevel Property
 
-The maximum level of this skill.
+Gets the maximum level of this skill.
 
 ```csharp
 public int MaxSkillLevel { get; }

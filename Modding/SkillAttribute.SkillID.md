@@ -3,7 +3,7 @@
 
 ## SkillAttribute.SkillID Property
 
-The ID of the skill this class is implementing.
+Gets the ID of the skill this class is implementing.
 
 ```csharp
 public string SkillID { get; }

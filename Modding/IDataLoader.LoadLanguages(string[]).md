@@ -17,4 +17,5 @@ IdleOfTheAgesLib.Result LoadLanguages(params string[] pathSegments);
 The path the language files are located at.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')
+[Result](Result 'IdleOfTheAgesLib.Result')  
+A [Result](Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.

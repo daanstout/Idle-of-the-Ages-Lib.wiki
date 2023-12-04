@@ -13,10 +13,10 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Properties | |
 | :--- | :--- |
-| [Category](ItemData.Category 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Category') | The category of this item.<br/><br/><br/>This is used for searching. |
-| [DescriptionKey](ItemData.DescriptionKey 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.DescriptionKey') | The key to the description of the item. |
-| [Metadata](ItemData.Metadata 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Metadata') | Metadata for this item. |
-| [RequiredForCompletion](ItemData.RequiredForCompletion 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.RequiredForCompletion') | Whether this item is required for completing the game. |
-| [SellPrice](ItemData.SellPrice 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.SellPrice') | The sell price of this item. |
-| [Tag](ItemData.Tag 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Tag') | The item's tag. This indicates what type of item it is and is used for things such as storage and equipping. |
-| [Type](ItemData.Type 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Type') | The type of item this is.<br/><br/><br/>This is used for searching. |
+| [Category](ItemData.Category 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Category') | Gets the category of this item.<br/><br/><br/>This is used for searching. |
+| [DescriptionKey](ItemData.DescriptionKey 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.DescriptionKey') | Gets the key to the description of the item. |
+| [Metadata](ItemData.Metadata 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Metadata') | Gets metadata for this item. |
+| [RequiredForCompletion](ItemData.RequiredForCompletion 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.RequiredForCompletion') | Gets a value indicating whether whether this item is required for completing the game. |
+| [SellPrice](ItemData.SellPrice 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.SellPrice') | Gets the sell price of this item. |
+| [Tag](ItemData.Tag 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Tag') | Gets the item's tag. This indicates what type of item it is and is used for things such as storage and equipping. |
+| [Type](ItemData.Type 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Type') | Gets the type of item this is.<br/><br/><br/>This is used for searching. |

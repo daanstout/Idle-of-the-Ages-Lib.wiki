@@ -3,7 +3,7 @@
 
 ## IItemStack.StackSize Property
 
-The amount of items that are in this stack.
+Gets or sets the amount of items that are in this stack.
 
 ```csharp
 int StackSize { get; set; }

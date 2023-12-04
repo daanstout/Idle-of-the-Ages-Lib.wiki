@@ -3,7 +3,7 @@
 
 ## ThumbnailDataElement.Thumbnail Property
 
-The thumbnail ID of the object.
+Gets the thumbnail ID of the object.
 
 ```csharp
 public string? Thumbnail { get; set; }

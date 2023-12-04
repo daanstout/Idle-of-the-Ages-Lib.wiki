@@ -3,7 +3,7 @@
 
 ## ItemData.SellPrice Property
 
-The sell price of this item.
+Gets the sell price of this item.
 
 ```csharp
 public int SellPrice { get; set; }

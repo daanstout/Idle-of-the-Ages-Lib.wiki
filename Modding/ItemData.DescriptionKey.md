@@ -3,7 +3,7 @@
 
 ## ItemData.DescriptionKey Property
 
-The key to the description of the item.
+Gets the key to the description of the item.
 
 ```csharp
 public string DescriptionKey { get; set; }

@@ -15,10 +15,10 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [ServiceAttribute(Type, string, ServiceLevelEnum)](ServiceAttribute.ServiceAttribute(Type,string,ServiceLevelEnum) 'IdleOfTheAgesLib.ServiceAttribute.ServiceAttribute(System.Type, string, IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum)') | Instantiates a new Service Attribute. |
+| [ServiceAttribute(Type, string, ServiceLevelEnum)](ServiceAttribute.ServiceAttribute(Type,string,ServiceLevelEnum) 'IdleOfTheAgesLib.ServiceAttribute.ServiceAttribute(System.Type, string, IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum)') | Initializes a new instance of the [ServiceAttribute](ServiceAttribute 'IdleOfTheAgesLib.ServiceAttribute') class. |
 
 | Properties | |
 | :--- | :--- |
-| [InterfaceType](ServiceAttribute.InterfaceType 'IdleOfTheAgesLib.ServiceAttribute.InterfaceType') | The type of the interface this service is implementing. |
-| [Key](ServiceAttribute.Key 'IdleOfTheAgesLib.ServiceAttribute.Key') | The key for identifying this service. |
-| [ServiceLevel](ServiceAttribute.ServiceLevel 'IdleOfTheAgesLib.ServiceAttribute.ServiceLevel') | Indicates whether this service should be public or private. |
+| [InterfaceType](ServiceAttribute.InterfaceType 'IdleOfTheAgesLib.ServiceAttribute.InterfaceType') | Gets the type of the interface this service is implementing. |
+| [Key](ServiceAttribute.Key 'IdleOfTheAgesLib.ServiceAttribute.Key') | Gets the key for identifying this service. |
+| [ServiceLevel](ServiceAttribute.ServiceLevel 'IdleOfTheAgesLib.ServiceAttribute.ServiceLevel') | Gets indicates whether this service should be public or private. |

@@ -3,7 +3,7 @@
 
 ## IItemStack.ItemID Property
 
-The ID of the item this stack represents.
+Gets the ID of the item this stack represents.
 
 ```csharp
 string ItemID { get; }

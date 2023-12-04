@@ -14,6 +14,8 @@ System.Collections.Generic.IEnumerable<IdleOfTheAgesLib.Models.ModJsonData.PageD
 
 `pageGroupID` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
+The ID of the page group to get the pages in.
+
 #### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[PageData](PageData 'IdleOfTheAgesLib.Models.ModJsonData.PageData')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 An [System.Collections.Generic.IEnumerable&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1') with all [PageData](PageData 'IdleOfTheAgesLib.Models.ModJsonData.PageData') in the [PageGroupData](PageGroupData 'IdleOfTheAgesLib.Models.ModJsonData.PageGroupData').

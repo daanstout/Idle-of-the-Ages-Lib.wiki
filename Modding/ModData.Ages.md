@@ -3,7 +3,7 @@
 
 ## ModData.Ages Property
 
-The ages that the mod adds.
+Gets or sets the ages that the mod adds.
 
 ```csharp
 public IdleOfTheAgesLib.Models.ModJsonData.AgeData[] Ages { get; set; }

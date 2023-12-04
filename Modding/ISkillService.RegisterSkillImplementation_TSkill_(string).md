@@ -25,4 +25,5 @@ The type of the skill to register.
 The ID of the skill.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')
+[Result](Result 'IdleOfTheAgesLib.Result')  
+A [Result](Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.

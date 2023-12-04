@@ -13,11 +13,11 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [ModifierData(string, string)](ModifierData.ModifierData(string,string) 'IdleOfTheAgesLib.Data.ModifierData.ModifierData(string, string)') | Instantiates a new instance of the Modifier Data class. |
+| [ModifierData(string, string)](ModifierData.ModifierData(string,string) 'IdleOfTheAgesLib.Data.ModifierData.ModifierData(string, string)') | Initializes a new instance of the [ModifierData](ModifierData 'IdleOfTheAgesLib.Data.ModifierData') class. |
 
 | Properties | |
 | :--- | :--- |
-| [FlatModifier](ModifierData.FlatModifier 'IdleOfTheAgesLib.Data.ModifierData.FlatModifier') | The flat modifier that should be applied. |
-| [ModifierSource](ModifierData.ModifierSource 'IdleOfTheAgesLib.Data.ModifierData.ModifierSource') | The source of the modification data. |
-| [ModifierTarget](ModifierData.ModifierTarget 'IdleOfTheAgesLib.Data.ModifierData.ModifierTarget') | The target stat this modifier is affecting. |
-| [PercentModifier](ModifierData.PercentModifier 'IdleOfTheAgesLib.Data.ModifierData.PercentModifier') | The percent modifier that shouldbe applied. |
+| [FlatModifier](ModifierData.FlatModifier 'IdleOfTheAgesLib.Data.ModifierData.FlatModifier') | Gets or sets the flat modifier that should be applied. |
+| [ModifierSource](ModifierData.ModifierSource 'IdleOfTheAgesLib.Data.ModifierData.ModifierSource') | Gets the source of the modification data. |
+| [ModifierTarget](ModifierData.ModifierTarget 'IdleOfTheAgesLib.Data.ModifierData.ModifierTarget') | Gets the target stat this modifier is affecting. |
+| [PercentModifier](ModifierData.PercentModifier 'IdleOfTheAgesLib.Data.ModifierData.PercentModifier') | Gets the percent modifier that shouldbe applied. |

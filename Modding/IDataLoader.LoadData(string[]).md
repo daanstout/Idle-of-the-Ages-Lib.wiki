@@ -17,4 +17,5 @@ IdleOfTheAgesLib.Result LoadData(params string[] pathSegments);
 The path to the json file.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')
+[Result](Result 'IdleOfTheAgesLib.Result')  
+A [Result](Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.

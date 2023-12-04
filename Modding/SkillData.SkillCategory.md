@@ -3,7 +3,7 @@
 
 ## SkillData.SkillCategory Property
 
-The skill category this Skill falls under.
+Gets the skill category this Skill falls under.
 
 ```csharp
 public string SkillCategory { get; set; }

@@ -3,7 +3,7 @@
 
 ## IPageListElement Interface
 
-An element that represents a page list in the sidebar with [IPageItemElement](IPageItemElement 'IdleOfTheAgesLib.UI.Elements.IPageItemElement')s.
+An element that represents a page list in the sidebar with [IPageGroupElement](IPageGroupElement 'IdleOfTheAgesLib.UI.Elements.IPageGroupElement')s.
 
 ```csharp
 public interface IPageListElement :

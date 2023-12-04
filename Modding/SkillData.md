@@ -13,7 +13,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Properties | |
 | :--- | :--- |
-| [PageGroup](SkillData.PageGroup 'IdleOfTheAgesLib.Models.ModJsonData.SkillData.PageGroup') | The page group the skill should be filed under. |
-| [SkillCategory](SkillData.SkillCategory 'IdleOfTheAgesLib.Models.ModJsonData.SkillData.SkillCategory') | The skill category this Skill falls under. |
-| [SkillUI](SkillData.SkillUI 'IdleOfTheAgesLib.Models.ModJsonData.SkillData.SkillUI') | The ID of the skill's UI class. |
-| [UnlockAge](SkillData.UnlockAge 'IdleOfTheAgesLib.Models.ModJsonData.SkillData.UnlockAge') | The age in which this skill is unlocked. |
+| [PageGroup](SkillData.PageGroup 'IdleOfTheAgesLib.Models.ModJsonData.SkillData.PageGroup') | Gets the page group the skill should be filed under. |
+| [SkillCategory](SkillData.SkillCategory 'IdleOfTheAgesLib.Models.ModJsonData.SkillData.SkillCategory') | Gets the skill category this Skill falls under. |
+| [SkillUI](SkillData.SkillUI 'IdleOfTheAgesLib.Models.ModJsonData.SkillData.SkillUI') | Gets the ID of the skill's UI class. |
+| [UnlockAge](SkillData.UnlockAge 'IdleOfTheAgesLib.Models.ModJsonData.SkillData.UnlockAge') | Gets the age in which this skill is unlocked. |

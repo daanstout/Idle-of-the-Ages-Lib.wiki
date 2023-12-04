@@ -3,7 +3,7 @@
 
 ## ElementInteracter<T>.TargetStartPosition Property
 
-The start position in world space of the element when dragging started.
+Gets the start position in world space of the element when dragging started.
 
 ```csharp
 protected UnityEngine.Vector3 TargetStartPosition { get; set; }

@@ -17,9 +17,13 @@ IdleOfTheAgesLib.UI.IElement
 
 `TElement`
 
+The type of the [UnityEngine.UIElements.VisualElement](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.UIElements.VisualElement 'UnityEngine.UIElements.VisualElement') this element should create.
+
 <a name='IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.TDataModel'></a>
 
 `TDataModel`
+
+The type of the data model this element needs to render correctly.
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Element](Element 'IdleOfTheAgesLib.UI.Element') &#129106; Element<TElement,TDataModel>
 
@@ -27,11 +31,11 @@ Implements [IdleOfTheAgesLib.UI.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAge
 
 | Constructors | |
 | :--- | :--- |
-| [Element()](Element_TElement,TDataModel_.Element() 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>.Element()') | Instantiates a new [Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>') object. |
+| [Element()](Element_TElement,TDataModel_.Element() 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>.Element()') | Initializes a new instance of the [Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>') class. |
 
 | Properties | |
 | :--- | :--- |
-| [Data](Element_TElement,TDataModel_.Data 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>.Data') | The data for the visual element. |
+| [Data](Element_TElement,TDataModel_.Data 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>.Data') | Gets the data for the visual element. |
 
 | Methods | |
 | :--- | :--- |

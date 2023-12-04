@@ -17,4 +17,5 @@ IdleOfTheAgesLib.Result AddItem(IdleOfTheAgesLib.Inventory.IItemStack item);
 The item to add to the player's inventory.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')
+[Result](Result 'IdleOfTheAgesLib.Result')  
+A [Result](Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.

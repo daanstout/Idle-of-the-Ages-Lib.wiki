@@ -8,4 +8,4 @@
 
 | Enums | |
 | :--- | :--- |
-| [Language](Language 'IdleOfTheAgesLib.Translation.Language') | A list of languages the game supports |
+| [Language](Language 'IdleOfTheAgesLib.Translation.Language') | A list of languages the game supports. |

@@ -3,7 +3,7 @@
 
 ## ServiceAttribute.ServiceLevel Property
 
-Indicates whether this service should be public or private.
+Gets indicates whether this service should be public or private.
 
 ```csharp
 public IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum ServiceLevel { get; }

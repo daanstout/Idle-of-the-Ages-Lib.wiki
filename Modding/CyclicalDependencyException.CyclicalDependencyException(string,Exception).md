@@ -3,7 +3,7 @@
 
 ## CyclicalDependencyException(string, Exception) Constructor
 
-Initializes a new instance of the [CyclicalDependencyException](CyclicalDependencyException 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException') class with a specified error   
+Initializes a new instance of the [CyclicalDependencyException](CyclicalDependencyException 'IdleOfTheAgesLib.DependencyInjection.CyclicalDependencyException') class with a specified error.  
 message and a reference to the inner exception that is the cause of this exception.
 
 ```csharp

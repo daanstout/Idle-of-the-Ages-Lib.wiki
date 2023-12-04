@@ -3,7 +3,7 @@
 
 ## ISkillService.CurrentlyShowingSkill Property
 
-The skill that should be shown.
+Gets the skill that should be shown.
 
 ```csharp
 IdleOfTheAgesLib.Skills.SkillImplementation CurrentlyShowingSkill { get; }

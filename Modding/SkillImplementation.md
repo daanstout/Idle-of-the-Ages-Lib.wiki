@@ -13,16 +13,16 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [SkillImplementation(SkillData)](SkillImplementation.SkillImplementation(SkillData) 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillImplementation(IdleOfTheAgesLib.Models.ModJsonData.SkillData)') | Instantiates a new Skill instance. |
+| [SkillImplementation(SkillData)](SkillImplementation.SkillImplementation(SkillData) 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillImplementation(IdleOfTheAgesLib.Models.ModJsonData.SkillData)') | Initializes a new instance of the [SkillImplementation](SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation') class. |
 
 | Properties | |
 | :--- | :--- |
-| [CurrentSkillLevel](SkillImplementation.CurrentSkillLevel 'IdleOfTheAgesLib.Skills.SkillImplementation.CurrentSkillLevel') | The current level of the skill. |
-| [MaxSkillLevel](SkillImplementation.MaxSkillLevel 'IdleOfTheAgesLib.Skills.SkillImplementation.MaxSkillLevel') | The maximum level of this skill. |
-| [Namespace](SkillImplementation.Namespace 'IdleOfTheAgesLib.Skills.SkillImplementation.Namespace') | The namespace the skill exists in. |
-| [NamespacedID](SkillImplementation.NamespacedID 'IdleOfTheAgesLib.Skills.SkillImplementation.NamespacedID') | The skill's namespaced ID. |
-| [SkillData](SkillImplementation.SkillData 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillData') | The data for the skill. |
-| [SkillUI](SkillImplementation.SkillUI 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillUI') | The type of this class's skill UI [Element](Element 'IdleOfTheAgesLib.UI.Element'). |
+| [CurrentSkillLevel](SkillImplementation.CurrentSkillLevel 'IdleOfTheAgesLib.Skills.SkillImplementation.CurrentSkillLevel') | Gets or sets the current level of the skill. |
+| [MaxSkillLevel](SkillImplementation.MaxSkillLevel 'IdleOfTheAgesLib.Skills.SkillImplementation.MaxSkillLevel') | Gets the maximum level of this skill. |
+| [Namespace](SkillImplementation.Namespace 'IdleOfTheAgesLib.Skills.SkillImplementation.Namespace') | Gets the namespace the skill exists in. |
+| [NamespacedID](SkillImplementation.NamespacedID 'IdleOfTheAgesLib.Skills.SkillImplementation.NamespacedID') | Gets the skill's namespaced ID. |
+| [SkillData](SkillImplementation.SkillData 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillData') | Gets the data for the skill. |
+| [SkillUI](SkillImplementation.SkillUI 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillUI') | Gets the type of this class's skill UI [Element](Element 'IdleOfTheAgesLib.UI.Element'). |
 
 | Methods | |
 | :--- | :--- |

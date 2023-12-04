@@ -13,8 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Properties | |
 | :--- | :--- |
-| [SkillDisplayText](SkillSidebarModel.SkillDisplayText 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillDisplayText') | The translated display text of the skill. |
-| [SkillID](SkillSidebarModel.SkillID 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillID') | The ID of the skill. |
-| [SkillLevel](SkillSidebarModel.SkillLevel 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillLevel') | The current level of the skill. |
-| [SkillMaxLevel](SkillSidebarModel.SkillMaxLevel 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillMaxLevel') | The maximum level of the skill. |
-| [SkillThumbnail](SkillSidebarModel.SkillThumbnail 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillThumbnail') | The thumbnail for the skill. |
+| [SkillDisplayText](SkillSidebarModel.SkillDisplayText 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillDisplayText') | Gets or sets the translated display text of the skill. |
+| [SkillID](SkillSidebarModel.SkillID 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillID') | Gets or sets the ID of the skill. |
+| [SkillLevel](SkillSidebarModel.SkillLevel 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillLevel') | Gets or sets the current level of the skill. |
+| [SkillMaxLevel](SkillSidebarModel.SkillMaxLevel 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillMaxLevel') | Gets or sets the maximum level of the skill. |
+| [SkillThumbnail](SkillSidebarModel.SkillThumbnail 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel.SkillThumbnail') | Gets or sets the thumbnail for the skill. |

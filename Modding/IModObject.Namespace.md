@@ -3,7 +3,7 @@
 
 ## IModObject.Namespace Property
 
-The namespace of the mod.
+Gets the namespace of the mod.
 
 ```csharp
 string Namespace { get; }

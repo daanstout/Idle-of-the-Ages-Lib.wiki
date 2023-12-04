@@ -3,7 +3,7 @@
 
 ## IStyleService.AddStyle(string, string) Method
 
-Adds a style to the collection
+Adds a style to the collection.
 
 ```csharp
 IdleOfTheAgesLib.Result AddStyle(string identifier, string json);
@@ -23,4 +23,5 @@ The identifier of the style.
 The style in json format.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')
+[Result](Result 'IdleOfTheAgesLib.Result')  
+A [Result](Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.

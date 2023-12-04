@@ -3,7 +3,7 @@
 
 ## PageData.PageType Property
 
-The type of page this is.
+Gets the type of page this is.
 
 ```csharp
 public IdleOfTheAgesLib.Models.ModJsonData.PageData.PageTypeValues PageType { get; set; }

@@ -3,7 +3,7 @@
 
 ## ModManifest.Thumbnail Property
 
-The path to the mod's thumbnail.
+Gets or sets the path to the mod's thumbnail.
 
 ```csharp
 public string Thumbnail { get; set; }

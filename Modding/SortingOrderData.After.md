@@ -3,7 +3,7 @@
 
 ## SortingOrderData.After Property
 
-The element that should precede this element.
+Gets the element that should precede this element.
 
 ```csharp
 public string After { get; set; }

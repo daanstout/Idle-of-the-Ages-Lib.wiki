@@ -3,7 +3,7 @@
 
 ## SkillSidebarModel.SkillMaxLevel Property
 
-The maximum level of the skill.
+Gets or sets the maximum level of the skill.
 
 ```csharp
 public int SkillMaxLevel { get; set; }

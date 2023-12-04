@@ -11,5 +11,5 @@ public interface IStyleService
 
 | Methods | |
 | :--- | :--- |
-| [AddStyle(string, string)](IStyleService.AddStyle(string,string) 'IdleOfTheAgesLib.UI.IStyleService.AddStyle(string, string)') | Adds a style to the collection |
+| [AddStyle(string, string)](IStyleService.AddStyle(string,string) 'IdleOfTheAgesLib.UI.IStyleService.AddStyle(string, string)') | Adds a style to the collection. |
 | [GetStyle(string)](IStyleService.GetStyle(string) 'IdleOfTheAgesLib.UI.IStyleService.GetStyle(string)') | Gets a style based on it's identifier. |

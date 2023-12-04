@@ -13,7 +13,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Properties | |
 | :--- | :--- |
-| [Dependencies](ModManifest.Dependencies 'IdleOfTheAgesLib.Data.ModManifest.Dependencies') | The dependencies of this mod. |
-| [ModClass](ModManifest.ModClass 'IdleOfTheAgesLib.Data.ModManifest.ModClass') | The name of the mod class. |
-| [Namespace](ModManifest.Namespace 'IdleOfTheAgesLib.Data.ModManifest.Namespace') | The namespace of a mod. |
-| [Thumbnail](ModManifest.Thumbnail 'IdleOfTheAgesLib.Data.ModManifest.Thumbnail') | The path to the mod's thumbnail. |
+| [Dependencies](ModManifest.Dependencies 'IdleOfTheAgesLib.Data.ModManifest.Dependencies') | Gets or sets the dependencies of this mod. |
+| [ModClass](ModManifest.ModClass 'IdleOfTheAgesLib.Data.ModManifest.ModClass') | Gets or sets the name of the mod class. |
+| [Namespace](ModManifest.Namespace 'IdleOfTheAgesLib.Data.ModManifest.Namespace') | Gets or sets the namespace of a mod. |
+| [Thumbnail](ModManifest.Thumbnail 'IdleOfTheAgesLib.Data.ModManifest.Thumbnail') | Gets or sets the path to the mod's thumbnail. |

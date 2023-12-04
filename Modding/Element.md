@@ -17,9 +17,9 @@ Derived
 
 Implements [IElement](IElement 'IdleOfTheAgesLib.UI.IElement')
 
-| Fields | |
+| Properties | |
 | :--- | :--- |
-| [childElements](Element.childElements 'IdleOfTheAgesLib.UI.Element.childElements') | The child elements of this element. |
+| [ChildElements](Element.ChildElements 'IdleOfTheAgesLib.UI.Element.ChildElements') | Gets the child elements of this element. |
 
 | Methods | |
 | :--- | :--- |

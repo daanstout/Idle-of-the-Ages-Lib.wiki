@@ -3,7 +3,7 @@
 
 ## ItemData.Type Property
 
-The type of item this is.  
+Gets the type of item this is.  
   
 This is used for searching.
 

@@ -3,7 +3,7 @@
 
 ## IResolver.Factory Property
 
-A factory that can be used to resolve the instance.
+Gets or sets a factory that can be used to resolve the instance.
 
 ```csharp
 System.Func<IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,object>? Factory { get; set; }

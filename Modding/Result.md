@@ -13,7 +13,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [Result(bool, string, Exception)](Result.Result(bool,string,Exception) 'IdleOfTheAgesLib.Result.Result(bool, string, System.Exception)') | Instantiates a new Result object. |
+| [Result(bool, string, Exception)](Result.Result(bool,string,Exception) 'IdleOfTheAgesLib.Result.Result(bool, string, System.Exception)') | Initializes a new instance of the [Result](Result 'IdleOfTheAgesLib.Result') class. |
 
 | Operators | |
 | :--- | :--- |

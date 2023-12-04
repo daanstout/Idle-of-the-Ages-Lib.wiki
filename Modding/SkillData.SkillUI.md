@@ -3,7 +3,7 @@
 
 ## SkillData.SkillUI Property
 
-The ID of the skill's UI class.
+Gets the ID of the skill's UI class.
 
 ```csharp
 public string SkillUI { get; set; }

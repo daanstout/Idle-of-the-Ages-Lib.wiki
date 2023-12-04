@@ -3,7 +3,7 @@
 
 ## ServiceAttribute.Key Property
 
-The key for identifying this service.
+Gets the key for identifying this service.
 
 ```csharp
 public string? Key { get; }

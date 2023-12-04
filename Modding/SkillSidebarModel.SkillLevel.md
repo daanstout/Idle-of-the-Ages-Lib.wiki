@@ -3,7 +3,7 @@
 
 ## SkillSidebarModel.SkillLevel Property
 
-The current level of the skill.
+Gets or sets the current level of the skill.
 
 ```csharp
 public int SkillLevel { get; set; }

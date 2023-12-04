@@ -3,7 +3,7 @@
 
 ## IItemStack.ItemData Property
 
-The data for this item.
+Gets the data for this item.
 
 ```csharp
 IdleOfTheAgesLib.Models.ModJsonData.ItemData ItemData { get; }

@@ -14,6 +14,8 @@ public class Result<T>
 
 `T`
 
+The type of the object that is encased in this object.
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; Result<T>
 
 Derived  
@@ -21,13 +23,13 @@ Derived
 
 | Constructors | |
 | :--- | :--- |
-| [Result(T, string, Exception)](Result_T_.Result(T,string,Exception) 'IdleOfTheAgesLib.Result<T>.Result(T, string, System.Exception)') | Instantiates a new Result object. |
+| [Result(T, string, Exception)](Result_T_.Result(T,string,Exception) 'IdleOfTheAgesLib.Result<T>.Result(T, string, System.Exception)') | Initializes a new instance of the [Result&lt;T&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>') class. |
 
 | Properties | |
 | :--- | :--- |
-| [ErrorReason](Result_T_.ErrorReason 'IdleOfTheAgesLib.Result<T>.ErrorReason') | The reason a function call failed. |
-| [Exception](Result_T_.Exception 'IdleOfTheAgesLib.Result<T>.Exception') | The Exception that was thrown. |
-| [Value](Result_T_.Value 'IdleOfTheAgesLib.Result<T>.Value') | The target object. |
+| [ErrorReason](Result_T_.ErrorReason 'IdleOfTheAgesLib.Result<T>.ErrorReason') | Gets the reason a function call failed. |
+| [Exception](Result_T_.Exception 'IdleOfTheAgesLib.Result<T>.Exception') | Gets the Exception that was thrown. |
+| [Value](Result_T_.Value 'IdleOfTheAgesLib.Result<T>.Value') | Gets the target object. |
 
 | Methods | |
 | :--- | :--- |

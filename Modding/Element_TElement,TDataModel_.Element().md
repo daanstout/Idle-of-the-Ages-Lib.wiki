@@ -3,7 +3,7 @@
 
 ## Element() Constructor
 
-Instantiates a new [Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>') object.
+Initializes a new instance of the [Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>') class.
 
 ```csharp
 protected Element();

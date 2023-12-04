@@ -3,7 +3,7 @@
 
 ## SidebarElementModel(IReadOnlyCollection<ISkillSidebarElement>) Constructor
 
-Initializes a new Sidebar Element Model.
+Initializes a new instance of the [SidebarElementModel](SidebarElementModel 'IdleOfTheAgesLib.UI.Models.SidebarElementModel') class.
 
 ```csharp
 public SidebarElementModel(System.Collections.Generic.IReadOnlyCollection<IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement> skillElements);

@@ -3,7 +3,7 @@
 
 ## Element<TElement,TDataModel>.Data Property
 
-The data for the visual element.
+Gets the data for the visual element.
 
 ```csharp
 protected TDataModel Data { get; }

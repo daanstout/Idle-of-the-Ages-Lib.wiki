@@ -11,7 +11,7 @@ public interface ITranslationService
 
 | Properties | |
 | :--- | :--- |
-| [CurrentLanguage](ITranslationService.CurrentLanguage 'IdleOfTheAgesLib.Translation.ITranslationService.CurrentLanguage') | The currently selected language. |
+| [CurrentLanguage](ITranslationService.CurrentLanguage 'IdleOfTheAgesLib.Translation.ITranslationService.CurrentLanguage') | Gets the currently selected language. |
 
 | Methods | |
 | :--- | :--- |

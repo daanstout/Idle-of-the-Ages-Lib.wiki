@@ -3,7 +3,7 @@
 
 ## SkillSidebarModel.SkillThumbnail Property
 
-The thumbnail for the skill.
+Gets or sets the thumbnail for the skill.
 
 ```csharp
 public UnityEngine.Texture2D SkillThumbnail { get; set; }

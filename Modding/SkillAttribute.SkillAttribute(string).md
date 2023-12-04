@@ -3,7 +3,7 @@
 
 ## SkillAttribute(string) Constructor
 
-Instantiates a new Skill Attribute.
+Initializes a new instance of the [SkillAttribute](SkillAttribute 'IdleOfTheAgesLib.Skills.SkillAttribute') class.
 
 ```csharp
 public SkillAttribute(string skillID);

@@ -3,22 +3,22 @@
 
 ## Language Enum
 
-A list of languages the game supports
+A list of languages the game supports.
 
 ```csharp
 public enum Language
 ```
 ### Fields
 
-<a name='IdleOfTheAgesLib.Translation.Language.en_US'></a>
+<a name='IdleOfTheAgesLib.Translation.Language.EN_US'></a>
 
-`en_US` 1
+`EN_US` 1
 
 American English
 
-<a name='IdleOfTheAgesLib.Translation.Language.nl_NL'></a>
+<a name='IdleOfTheAgesLib.Translation.Language.NL_NL'></a>
 
-`nl_NL` 2
+`NL_NL` 2
 
 Dutch
 

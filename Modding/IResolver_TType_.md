@@ -16,6 +16,8 @@ IdleOfTheAgesLib.DependencyInjection.IResolver
 
 `TType`
 
+The type the resolver resolves for.
+
 Implements [IResolver](IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolver')
 
 | Methods | |

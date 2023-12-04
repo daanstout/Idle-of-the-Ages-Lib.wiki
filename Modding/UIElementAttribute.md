@@ -13,9 +13,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [UIElementAttribute(Type, string)](UIElementAttribute.UIElementAttribute(Type,string) 'IdleOfTheAgesLib.Attributes.UIElementAttribute.UIElementAttribute(System.Type, string)') | Instantiates a new [UIElementAttribute](UIElementAttribute 'IdleOfTheAgesLib.Attributes.UIElementAttribute'). |
+| [UIElementAttribute(Type, string)](UIElementAttribute.UIElementAttribute(Type,string) 'IdleOfTheAgesLib.Attributes.UIElementAttribute.UIElementAttribute(System.Type, string)') | Initializes a new instance of the [UIElementAttribute](UIElementAttribute 'IdleOfTheAgesLib.Attributes.UIElementAttribute') class. |
 
 | Properties | |
 | :--- | :--- |
-| [ElementInterface](UIElementAttribute.ElementInterface 'IdleOfTheAgesLib.Attributes.UIElementAttribute.ElementInterface') | The type of the interface this element implements. |
-| [Key](UIElementAttribute.Key 'IdleOfTheAgesLib.Attributes.UIElementAttribute.Key') | The key to identify this class implementation. |
+| [ElementInterface](UIElementAttribute.ElementInterface 'IdleOfTheAgesLib.Attributes.UIElementAttribute.ElementInterface') | Gets the type of the interface this element implements. |
+| [Key](UIElementAttribute.Key 'IdleOfTheAgesLib.Attributes.UIElementAttribute.Key') | Gets the key to identify this class implementation. |

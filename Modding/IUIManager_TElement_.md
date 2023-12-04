@@ -3,7 +3,7 @@
 
 ## IUIManager<TElement> Interface
 
-A UI Factory that creates and manages
+A UI Factory that creates and manages.
 
 ```csharp
 public interface IUIManager<TElement> :
@@ -16,8 +16,11 @@ IdleOfTheAgesLib.UI.IUIManager
 
 `TElement`
 
+The type of the element the manager is managing.
+
 Derived  
 &#8627; [IGameViewManager](IGameViewManager 'IdleOfTheAgesLib.UI.Managers.IGameViewManager')  
+&#8627; [IPageGroupManager](IPageGroupManager 'IdleOfTheAgesLib.UI.Managers.IPageGroupManager')  
 &#8627; [IPageItemManager](IPageItemManager 'IdleOfTheAgesLib.UI.Managers.IPageItemManager')  
 &#8627; [IPageListManager](IPageListManager 'IdleOfTheAgesLib.UI.Managers.IPageListManager')  
 &#8627; [ISidebarManager](ISidebarManager 'IdleOfTheAgesLib.UI.Managers.ISidebarManager')  

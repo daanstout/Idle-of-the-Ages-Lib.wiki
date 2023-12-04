@@ -3,7 +3,7 @@
 
 ## UIElementAttribute.Key Property
 
-The key to identify this class implementation.
+Gets the key to identify this class implementation.
 
 ```csharp
 public string? Key { get; }

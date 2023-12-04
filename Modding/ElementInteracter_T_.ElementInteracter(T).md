@@ -3,7 +3,7 @@
 
 ## ElementInteracter(T) Constructor
 
-Instantiates a new [ElementInteracter&lt;T&gt;](ElementInteracter_T_ 'IdleOfTheAgesLib.UI.ElementInteracter<T>').
+Initializes a new instance of the [ElementInteracter&lt;T&gt;](ElementInteracter_T_ 'IdleOfTheAgesLib.UI.ElementInteracter<T>') class.
 
 ```csharp
 protected ElementInteracter(T target);

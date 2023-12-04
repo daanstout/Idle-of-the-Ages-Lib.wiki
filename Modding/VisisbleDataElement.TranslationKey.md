@@ -3,7 +3,7 @@
 
 ## VisisbleDataElement.TranslationKey Property
 
-The translation key of the element.
+Gets the translation key of the element.
 
 ```csharp
 public string TranslationKey { get; set; }

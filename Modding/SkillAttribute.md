@@ -13,8 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [SkillAttribute(string)](SkillAttribute.SkillAttribute(string) 'IdleOfTheAgesLib.Skills.SkillAttribute.SkillAttribute(string)') | Instantiates a new Skill Attribute. |
+| [SkillAttribute(string)](SkillAttribute.SkillAttribute(string) 'IdleOfTheAgesLib.Skills.SkillAttribute.SkillAttribute(string)') | Initializes a new instance of the [SkillAttribute](SkillAttribute 'IdleOfTheAgesLib.Skills.SkillAttribute') class. |
 
 | Properties | |
 | :--- | :--- |
-| [SkillID](SkillAttribute.SkillID 'IdleOfTheAgesLib.Skills.SkillAttribute.SkillID') | The ID of the skill this class is implementing. |
+| [SkillID](SkillAttribute.SkillID 'IdleOfTheAgesLib.Skills.SkillAttribute.SkillID') | Gets the ID of the skill this class is implementing. |

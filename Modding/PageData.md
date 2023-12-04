@@ -13,6 +13,6 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Properties | |
 | :--- | :--- |
-| [PageGroup](PageData.PageGroup 'IdleOfTheAgesLib.Models.ModJsonData.PageData.PageGroup') | The ID of the page group this page belongs to. |
-| [PageType](PageData.PageType 'IdleOfTheAgesLib.Models.ModJsonData.PageData.PageType') | The type of page this is. |
-| [TargetID](PageData.TargetID 'IdleOfTheAgesLib.Models.ModJsonData.PageData.TargetID') | The ID of the target behind the page. |
+| [PageGroup](PageData.PageGroup 'IdleOfTheAgesLib.Models.ModJsonData.PageData.PageGroup') | Gets the ID of the page group this page belongs to. |
+| [PageType](PageData.PageType 'IdleOfTheAgesLib.Models.ModJsonData.PageData.PageType') | Gets the type of page this is. |
+| [TargetID](PageData.TargetID 'IdleOfTheAgesLib.Models.ModJsonData.PageData.TargetID') | Gets the ID of the target behind the page. |

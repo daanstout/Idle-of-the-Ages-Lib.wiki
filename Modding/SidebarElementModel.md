@@ -13,8 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [SidebarElementModel(IReadOnlyCollection&lt;ISkillSidebarElement&gt;)](SidebarElementModel.SidebarElementModel(IReadOnlyCollection_ISkillSidebarElement_) 'IdleOfTheAgesLib.UI.Models.SidebarElementModel.SidebarElementModel(System.Collections.Generic.IReadOnlyCollection<IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement>)') | Initializes a new Sidebar Element Model. |
+| [SidebarElementModel(IReadOnlyCollection&lt;ISkillSidebarElement&gt;)](SidebarElementModel.SidebarElementModel(IReadOnlyCollection_ISkillSidebarElement_) 'IdleOfTheAgesLib.UI.Models.SidebarElementModel.SidebarElementModel(System.Collections.Generic.IReadOnlyCollection<IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement>)') | Initializes a new instance of the [SidebarElementModel](SidebarElementModel 'IdleOfTheAgesLib.UI.Models.SidebarElementModel') class. |
 
 | Properties | |
 | :--- | :--- |
-| [SkillElements](SidebarElementModel.SkillElements 'IdleOfTheAgesLib.UI.Models.SidebarElementModel.SkillElements') | The skill elements to render in the sidebar. |
+| [SkillElements](SidebarElementModel.SkillElements 'IdleOfTheAgesLib.UI.Models.SidebarElementModel.SkillElements') | Gets the skill elements to render in the sidebar. |

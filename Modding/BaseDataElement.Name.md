@@ -3,7 +3,7 @@
 
 ## BaseDataElement.Name Property
 
-The name of the object.
+Gets the name of the object.
 
 ```csharp
 public string Name { get; set; }

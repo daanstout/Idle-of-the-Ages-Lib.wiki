@@ -3,7 +3,7 @@
 
 ## UIManagerAttribute.ManagerInterfaceType Property
 
-The type of the element this manager manages.
+Gets the type of the element this manager manages.
 
 ```csharp
 public System.Type ManagerInterfaceType { get; }

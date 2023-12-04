@@ -3,7 +3,7 @@
 
 ## ModManifest.Namespace Property
 
-The namespace of a mod.
+Gets or sets the namespace of a mod.
 
 ```csharp
 public string Namespace { get; set; }

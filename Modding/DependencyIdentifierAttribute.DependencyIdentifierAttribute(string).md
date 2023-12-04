@@ -3,7 +3,7 @@
 
 ## DependencyIdentifierAttribute(string) Constructor
 
-Instantiates a new instance of the [DependencyIdentifierAttribute](DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute').
+Initializes a new instance of the [DependencyIdentifierAttribute](DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute') class.
 
 ```csharp
 public DependencyIdentifierAttribute(string key);

@@ -3,7 +3,7 @@
 
 ## ItemData.RequiredForCompletion Property
 
-Whether this item is required for completing the game.
+Gets a value indicating whether whether this item is required for completing the game.
 
 ```csharp
 public bool RequiredForCompletion { get; set; }

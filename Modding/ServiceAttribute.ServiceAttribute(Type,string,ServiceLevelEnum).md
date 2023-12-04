@@ -3,7 +3,7 @@
 
 ## ServiceAttribute(Type, string, ServiceLevelEnum) Constructor
 
-Instantiates a new Service Attribute.
+Initializes a new instance of the [ServiceAttribute](ServiceAttribute 'IdleOfTheAgesLib.ServiceAttribute') class.
 
 ```csharp
 public ServiceAttribute(System.Type interfaceType, string? key=null, IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum serviceLevel=IdleOfTheAgesLib.ServiceAttribute.ServiceLevelEnum.Private);

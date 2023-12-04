@@ -3,7 +3,7 @@
 
 ## SkillImplementation.NamespacedID Property
 
-The skill's namespaced ID.
+Gets the skill's namespaced ID.
 
 ```csharp
 public string NamespacedID { get; }

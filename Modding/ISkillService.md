@@ -11,7 +11,7 @@ public interface ISkillService
 
 | Properties | |
 | :--- | :--- |
-| [CurrentlyShowingSkill](ISkillService.CurrentlyShowingSkill 'IdleOfTheAgesLib.Skills.ISkillService.CurrentlyShowingSkill') | The skill that should be shown. |
+| [CurrentlyShowingSkill](ISkillService.CurrentlyShowingSkill 'IdleOfTheAgesLib.Skills.ISkillService.CurrentlyShowingSkill') | Gets the skill that should be shown. |
 
 | Methods | |
 | :--- | :--- |

@@ -3,7 +3,7 @@
 
 ## SidebarElementModel.SkillElements Property
 
-The skill elements to render in the sidebar.
+Gets the skill elements to render in the sidebar.
 
 ```csharp
 public System.Collections.Generic.IReadOnlyCollection<IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement> SkillElements { get; }

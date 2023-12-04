@@ -3,7 +3,7 @@
 
 ## Result<T>.Value Property
 
-The target object.
+Gets the target object.
 
 ```csharp
 public T Value { get; }

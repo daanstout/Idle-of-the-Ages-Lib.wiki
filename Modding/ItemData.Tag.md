@@ -3,7 +3,7 @@
 
 ## ItemData.Tag Property
 
-The item's tag. This indicates what type of item it is and is used for things such as storage and equipping.
+Gets the item's tag. This indicates what type of item it is and is used for things such as storage and equipping.
 
 ```csharp
 public string Tag { get; set; }

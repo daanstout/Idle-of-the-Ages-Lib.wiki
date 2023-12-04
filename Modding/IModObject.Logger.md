@@ -3,7 +3,7 @@
 
 ## IModObject.Logger Property
 
-A logger to log data to.
+Gets a logger to log data to.
 
 ```csharp
 IdleOfTheAgesLib.ILogger Logger { get; }

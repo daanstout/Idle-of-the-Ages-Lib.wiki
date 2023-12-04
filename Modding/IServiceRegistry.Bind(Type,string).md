@@ -7,7 +7,7 @@ Obtains the [IResolver](IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolve
   
 If no resolver exists, a new one will be created.  
   
-Note that if no resolver exists and [type](IServiceRegistry.Bind(Type,string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type,string).type 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type, string).type') is either an interface or an abstract class, a factory should be provided as otherwise the resolver will throw an error when resolving!
+Note that if no resolver exists and [type](IServiceRegistry.Bind(Type,string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type,string).type 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.Bind(System.Type, string).type') is either an interface or an abstract class, a factory should be provided as otherwise the resolver will throw an error when resolving.
 
 ```csharp
 IdleOfTheAgesLib.DependencyInjection.IResolver Bind(System.Type type, string? key=null);

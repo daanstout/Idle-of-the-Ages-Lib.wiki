@@ -3,7 +3,7 @@
 
 ## ModData.Namespace Property
 
-The namespace the data sits in.
+Gets or sets the namespace the data sits in.
 
 ```csharp
 public string Namespace { get; set; }

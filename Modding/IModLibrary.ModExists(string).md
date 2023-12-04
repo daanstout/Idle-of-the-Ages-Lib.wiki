@@ -18,4 +18,4 @@ The namespace to check for.
 
 #### Returns
 [Result](Result 'IdleOfTheAgesLib.Result')  
-[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the mod exists.
+A [Result](Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.

@@ -3,7 +3,7 @@
 
 ## UIElementAttribute(Type, string) Constructor
 
-Instantiates a new [UIElementAttribute](UIElementAttribute 'IdleOfTheAgesLib.Attributes.UIElementAttribute').
+Initializes a new instance of the [UIElementAttribute](UIElementAttribute 'IdleOfTheAgesLib.Attributes.UIElementAttribute') class.
 
 ```csharp
 public UIElementAttribute(System.Type elementInterface, string? key=null);

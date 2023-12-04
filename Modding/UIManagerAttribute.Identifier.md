@@ -3,7 +3,7 @@
 
 ## UIManagerAttribute.Identifier Property
 
-The identifier of the UI attribute.
+Gets the identifier of the UI attribute.
 
 ```csharp
 public string? Identifier { get; }

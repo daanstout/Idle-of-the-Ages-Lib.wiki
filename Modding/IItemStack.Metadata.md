@@ -3,7 +3,7 @@
 
 ## IItemStack.Metadata Property
 
-The metadata for this item.
+Gets the metadata for this item.
 
 ```csharp
 System.Collections.Generic.Dictionary<string,string> Metadata { get; }

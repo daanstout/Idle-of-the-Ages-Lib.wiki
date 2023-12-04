@@ -3,7 +3,7 @@
 
 ## ModData.SkillCategories Property
 
-The skill categories that the mod adds.
+Gets or sets the skill categories that the mod adds.
 
 ```csharp
 public IdleOfTheAgesLib.Models.ModJsonData.SkillCategoryData[] SkillCategories { get; set; }

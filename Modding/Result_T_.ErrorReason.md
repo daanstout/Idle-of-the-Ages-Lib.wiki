@@ -3,7 +3,7 @@
 
 ## Result<T>.ErrorReason Property
 
-The reason a function call failed.
+Gets the reason a function call failed.
 
 ```csharp
 public string? ErrorReason { get; }

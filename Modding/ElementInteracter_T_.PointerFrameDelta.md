@@ -3,7 +3,7 @@
 
 ## ElementInteracter<T>.PointerFrameDelta Property
 
-The change in pointer position from the last frame.
+Gets the change in pointer position from the last frame.
 
 ```csharp
 protected UnityEngine.Vector3 PointerFrameDelta { get; set; }

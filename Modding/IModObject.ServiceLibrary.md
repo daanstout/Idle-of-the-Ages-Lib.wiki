@@ -3,7 +3,7 @@
 
 ## IModObject.ServiceLibrary Property
 
-The service library containing this mod's services.
+Gets the service library containing this mod's services.
 
 ```csharp
 IdleOfTheAgesLib.DependencyInjection.IServiceLibrary ServiceLibrary { get; }

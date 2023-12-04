@@ -3,7 +3,7 @@
 
 ## ModifierData(string, string) Constructor
 
-Instantiates a new instance of the Modifier Data class.
+Initializes a new instance of the [ModifierData](ModifierData 'IdleOfTheAgesLib.Data.ModifierData') class.
 
 ```csharp
 public ModifierData(string modifierSource, string modifierTarget);

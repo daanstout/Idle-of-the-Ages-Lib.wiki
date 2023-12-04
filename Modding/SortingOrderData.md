@@ -15,5 +15,5 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Properties | |
 | :--- | :--- |
-| [After](SortingOrderData.After 'IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData.After') | The element that should precede this element. |
-| [Order](SortingOrderData.Order 'IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData.Order') | A numeric value of where this element should be sorted. |
+| [After](SortingOrderData.After 'IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData.After') | Gets the element that should precede this element. |
+| [Order](SortingOrderData.Order 'IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData.Order') | Gets a numeric value of where this element should be sorted. |

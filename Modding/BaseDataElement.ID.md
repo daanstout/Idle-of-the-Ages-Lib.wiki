@@ -3,7 +3,7 @@
 
 ## BaseDataElement.ID Property
 
-The ID of the object.
+Gets the ID of the object.
 
 ```csharp
 public string ID { get; set; }

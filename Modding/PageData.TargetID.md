@@ -3,7 +3,7 @@
 
 ## PageData.TargetID Property
 
-The ID of the target behind the page.
+Gets the ID of the target behind the page.
 
 ```csharp
 public string TargetID { get; set; }

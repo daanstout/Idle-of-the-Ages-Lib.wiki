@@ -3,7 +3,7 @@
 
 ## ILogger.Namespace Property
 
-The namespace the logger logs to.
+Gets the namespace the logger logs to.
 
 ```csharp
 string Namespace { get; }

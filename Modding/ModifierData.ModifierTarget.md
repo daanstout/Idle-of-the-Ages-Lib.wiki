@@ -3,7 +3,7 @@
 
 ## ModifierData.ModifierTarget Property
 
-The target stat this modifier is affecting.
+Gets the target stat this modifier is affecting.
 
 ```csharp
 public string ModifierTarget { get; }

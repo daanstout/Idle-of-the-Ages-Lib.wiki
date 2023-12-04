@@ -21,4 +21,5 @@ IdleOfTheAgesLib.Result RegisterAge(IdleOfTheAgesLib.Models.ModJsonData.AgeData 
 The age to register.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')
+[Result](Result 'IdleOfTheAgesLib.Result')  
+A [Result](Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.

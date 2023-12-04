@@ -13,8 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [DependencyIdentifierAttribute(string)](DependencyIdentifierAttribute.DependencyIdentifierAttribute(string) 'IdleOfTheAgesLib.DependencyIdentifierAttribute.DependencyIdentifierAttribute(string)') | Instantiates a new instance of the [DependencyIdentifierAttribute](DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute'). |
+| [DependencyIdentifierAttribute(string)](DependencyIdentifierAttribute.DependencyIdentifierAttribute(string) 'IdleOfTheAgesLib.DependencyIdentifierAttribute.DependencyIdentifierAttribute(string)') | Initializes a new instance of the [DependencyIdentifierAttribute](DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute') class. |
 
 | Properties | |
 | :--- | :--- |
-| [Key](DependencyIdentifierAttribute.Key 'IdleOfTheAgesLib.DependencyIdentifierAttribute.Key') | The key of the dependency instance to obtain. |
+| [Key](DependencyIdentifierAttribute.Key 'IdleOfTheAgesLib.DependencyIdentifierAttribute.Key') | Gets or sets the key of the dependency instance to obtain. |

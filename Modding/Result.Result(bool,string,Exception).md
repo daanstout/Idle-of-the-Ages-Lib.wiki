@@ -3,7 +3,7 @@
 
 ## Result(bool, string, Exception) Constructor
 
-Instantiates a new Result object.
+Initializes a new instance of the [Result](Result 'IdleOfTheAgesLib.Result') class.
 
 ```csharp
 public Result(bool value=true, string? errorReason=null, System.Exception? exception=null);

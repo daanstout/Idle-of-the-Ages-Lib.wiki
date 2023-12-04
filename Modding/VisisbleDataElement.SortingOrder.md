@@ -3,7 +3,7 @@
 
 ## VisisbleDataElement.SortingOrder Property
 
-The Age that this age should be after.
+Gets or sets the Age that this age should be after.
 
 ```csharp
 public IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData SortingOrder { get; set; }

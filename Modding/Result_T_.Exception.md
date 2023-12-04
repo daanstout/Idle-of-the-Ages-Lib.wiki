@@ -3,7 +3,7 @@
 
 ## Result<T>.Exception Property
 
-The Exception that was thrown.
+Gets the Exception that was thrown.
 
 ```csharp
 public System.Exception? Exception { get; }

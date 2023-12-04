@@ -3,7 +3,7 @@
 
 ## SkillSidebarModel.SkillID Property
 
-The ID of the skill.
+Gets or sets the ID of the skill.
 
 ```csharp
 public string SkillID { get; set; }

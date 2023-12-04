@@ -3,7 +3,7 @@
 
 ## SkillData.UnlockAge Property
 
-The age in which this skill is unlocked.
+Gets the age in which this skill is unlocked.
 
 ```csharp
 public string UnlockAge { get; set; }

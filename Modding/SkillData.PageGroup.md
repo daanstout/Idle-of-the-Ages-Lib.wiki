@@ -3,7 +3,7 @@
 
 ## SkillData.PageGroup Property
 
-The page group the skill should be filed under.
+Gets the page group the skill should be filed under.
 
 ```csharp
 public string PageGroup { get; set; }

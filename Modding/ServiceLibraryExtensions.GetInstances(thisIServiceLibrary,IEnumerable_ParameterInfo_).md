@@ -3,7 +3,7 @@
 
 ## ServiceLibraryExtensions.GetInstances(this IServiceLibrary, IEnumerable<ParameterInfo>) Method
 
-Obtains instances for the provided [types](ServiceLibraryExtensions.GetInstances(thisIServiceLibrary,IEnumerable_ParameterInfo_)#IdleOfTheAgesLib.Extensions.ServiceLibrary.ServiceLibraryExtensions.GetInstances(thisIdleOfTheAgesLib.DependencyInjection.IServiceLibrary,System.Collections.Generic.IEnumerable_System.Reflection.ParameterInfo_).types 'IdleOfTheAgesLib.Extensions.ServiceLibrary.ServiceLibraryExtensions.GetInstances(this IdleOfTheAgesLib.DependencyInjection.IServiceLibrary, System.Collections.Generic.IEnumerable<System.Reflection.ParameterInfo>).types'),
+Obtains instances for the provided [types](ServiceLibraryExtensions.GetInstances(thisIServiceLibrary,IEnumerable_ParameterInfo_)#IdleOfTheAgesLib.Extensions.ServiceLibrary.ServiceLibraryExtensions.GetInstances(thisIdleOfTheAgesLib.DependencyInjection.IServiceLibrary,System.Collections.Generic.IEnumerable_System.Reflection.ParameterInfo_).types 'IdleOfTheAgesLib.Extensions.ServiceLibrary.ServiceLibraryExtensions.GetInstances(this IdleOfTheAgesLib.DependencyInjection.IServiceLibrary, System.Collections.Generic.IEnumerable<System.Reflection.ParameterInfo>).types').
 
 ```csharp
 public static object[] GetInstances(this IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrary, System.Collections.Generic.IEnumerable<System.Reflection.ParameterInfo> types);

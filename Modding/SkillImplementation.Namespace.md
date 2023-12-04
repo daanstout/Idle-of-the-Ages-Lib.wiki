@@ -3,7 +3,7 @@
 
 ## SkillImplementation.Namespace Property
 
-The namespace the skill exists in.
+Gets the namespace the skill exists in.
 
 ```csharp
 public abstract string Namespace { get; }

@@ -3,7 +3,7 @@
 
 ## ElementInteracter<T>.PointerPreviousPosition Property
 
-The position of the pointer at the previous frame.
+Gets the position of the pointer at the previous frame.
 
 ```csharp
 protected UnityEngine.Vector3 PointerPreviousPosition { get; set; }

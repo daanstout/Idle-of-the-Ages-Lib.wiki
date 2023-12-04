@@ -3,7 +3,7 @@
 
 ## ServiceAttribute.InterfaceType Property
 
-The type of the interface this service is implementing.
+Gets the type of the interface this service is implementing.
 
 ```csharp
 public System.Type InterfaceType { get; }

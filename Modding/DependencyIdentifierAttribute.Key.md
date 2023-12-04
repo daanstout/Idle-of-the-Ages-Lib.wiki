@@ -3,7 +3,7 @@
 
 ## DependencyIdentifierAttribute.Key Property
 
-The key of the dependency instance to obtain.
+Gets or sets the key of the dependency instance to obtain.
 
 ```csharp
 public string Key { get; set; }

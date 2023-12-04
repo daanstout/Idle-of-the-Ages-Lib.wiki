@@ -3,7 +3,7 @@
 
 ## ElementInteracter<T>.PointerStartDelta Property
 
-The change in pointer position from when the dragging started.
+Gets the change in pointer position from when the dragging started.
 
 ```csharp
 protected UnityEngine.Vector3 PointerStartDelta { get; set; }

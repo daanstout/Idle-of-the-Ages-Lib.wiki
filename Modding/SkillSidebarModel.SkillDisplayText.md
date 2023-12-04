@@ -3,7 +3,7 @@
 
 ## SkillSidebarModel.SkillDisplayText Property
 
-The translated display text of the skill.
+Gets or sets the translated display text of the skill.
 
 ```csharp
 public string SkillDisplayText { get; set; }

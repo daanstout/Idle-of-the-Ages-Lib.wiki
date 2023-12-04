@@ -11,7 +11,7 @@ public interface ILogger
 
 | Properties | |
 | :--- | :--- |
-| [Namespace](ILogger.Namespace 'IdleOfTheAgesLib.ILogger.Namespace') | The namespace the logger logs to. |
+| [Namespace](ILogger.Namespace 'IdleOfTheAgesLib.ILogger.Namespace') | Gets the namespace the logger logs to. |
 
 | Methods | |
 | :--- | :--- |

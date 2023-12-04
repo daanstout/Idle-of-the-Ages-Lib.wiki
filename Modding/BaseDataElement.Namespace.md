@@ -3,7 +3,7 @@
 
 ## BaseDataElement.Namespace Property
 
-The namespace of the object.
+Gets or sets the namespace of the object.
 
 ```csharp
 public string Namespace { get; set; }

@@ -14,8 +14,8 @@ Derived
 
 | Properties | |
 | :--- | :--- |
-| [Factory](IResolver.Factory 'IdleOfTheAgesLib.DependencyInjection.IResolver.Factory') | A factory that can be used to resolve the instance. |
-| [IsSingleton](IResolver.IsSingleton 'IdleOfTheAgesLib.DependencyInjection.IResolver.IsSingleton') | A boolean that indicates whether or not the target is a singleton. |
+| [Factory](IResolver.Factory 'IdleOfTheAgesLib.DependencyInjection.IResolver.Factory') | Gets or sets a factory that can be used to resolve the instance. |
+| [IsSingleton](IResolver.IsSingleton 'IdleOfTheAgesLib.DependencyInjection.IResolver.IsSingleton') | Gets or sets a value indicating whether a boolean that indicates whether or not the target is a singleton. |
 
 | Methods | |
 | :--- | :--- |

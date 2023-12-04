@@ -3,7 +3,7 @@
 
 ## IModObject.Mod Property
 
-The instance of the mod's initializer class.
+Gets the instance of the mod's initializer class.
 
 ```csharp
 IdleOfTheAgesLib.IMod Mod { get; }
