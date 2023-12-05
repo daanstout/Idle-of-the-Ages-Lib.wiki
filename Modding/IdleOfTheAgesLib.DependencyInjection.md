@@ -8,6 +8,7 @@
 
 | Interfaces | |
 | :--- | :--- |
+| [IDependencyInjector](IDependencyInjector 'IdleOfTheAgesLib.DependencyInjection.IDependencyInjector') | A service that can inject objects with dependencies. |
 | [IResolver](IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolver') | A resolver to resolve a dependency to an instance. |
 | [IResolver&lt;TType&gt;](IResolver_TType_ 'IdleOfTheAgesLib.DependencyInjection.IResolver<TType>') | A resolver to resolve a dependency to an instance. |
 | [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary') | A library where services that are registered through a [IServiceRegistry](IServiceRegistry 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry') can be obtained from. |
