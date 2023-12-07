@@ -3,7 +3,7 @@
 
 ## IElementLibrary Interface
 
-A library that registers UI Elements so they can be used by [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.IUIManager')s.
+A library that registers UI Elements so they can be used by [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager')s.
 
 ```csharp
 public interface IElementLibrary

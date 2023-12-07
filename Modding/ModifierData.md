@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data 'IdleOfTheAgesLib.Data')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills')
 
 ## ModifierData Class
 
@@ -13,11 +13,11 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [ModifierData(string, string)](ModifierData.ModifierData(string,string) 'IdleOfTheAgesLib.Data.ModifierData.ModifierData(string, string)') | Initializes a new instance of the [ModifierData](ModifierData 'IdleOfTheAgesLib.Data.ModifierData') class. |
+| [ModifierData(string, string)](ModifierData.ModifierData(string,string) 'IdleOfTheAgesLib.Skills.ModifierData.ModifierData(string, string)') | Initializes a new instance of the [ModifierData](ModifierData 'IdleOfTheAgesLib.Skills.ModifierData') class. |
 
 | Properties | |
 | :--- | :--- |
-| [FlatModifier](ModifierData.FlatModifier 'IdleOfTheAgesLib.Data.ModifierData.FlatModifier') | Gets or sets the flat modifier that should be applied. |
-| [ModifierSource](ModifierData.ModifierSource 'IdleOfTheAgesLib.Data.ModifierData.ModifierSource') | Gets the source of the modification data. |
-| [ModifierTarget](ModifierData.ModifierTarget 'IdleOfTheAgesLib.Data.ModifierData.ModifierTarget') | Gets the target stat this modifier is affecting. |
-| [PercentModifier](ModifierData.PercentModifier 'IdleOfTheAgesLib.Data.ModifierData.PercentModifier') | Gets the percent modifier that shouldbe applied. |
+| [FlatModifier](ModifierData.FlatModifier 'IdleOfTheAgesLib.Skills.ModifierData.FlatModifier') | Gets or sets the flat modifier that should be applied. |
+| [ModifierSource](ModifierData.ModifierSource 'IdleOfTheAgesLib.Skills.ModifierData.ModifierSource') | Gets the source of the modification data. |
+| [ModifierTarget](ModifierData.ModifierTarget 'IdleOfTheAgesLib.Skills.ModifierData.ModifierTarget') | Gets the target stat this modifier is affecting. |
+| [PercentModifier](ModifierData.PercentModifier 'IdleOfTheAgesLib.Skills.ModifierData.PercentModifier') | Gets the percent modifier that shouldbe applied. |

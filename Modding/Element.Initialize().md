@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[Element](Element 'IdleOfTheAgesLib.UI.Element')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[Element](Element 'IdleOfTheAgesLib.UI.Elements.Element')
 
 ## Element.Initialize() Method
 

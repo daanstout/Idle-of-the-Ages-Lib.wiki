@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[UIManagerAttribute](UIManagerAttribute 'IdleOfTheAgesLib.UIManagerAttribute')
+### [IdleOfTheAgesLib.UI.Managers](IdleOfTheAgesLib.UI.Managers 'IdleOfTheAgesLib.UI.Managers').[UIManagerAttribute](UIManagerAttribute 'IdleOfTheAgesLib.UI.Managers.UIManagerAttribute')
 
 ## UIManagerAttribute.ManagerInterfaceType Property
 

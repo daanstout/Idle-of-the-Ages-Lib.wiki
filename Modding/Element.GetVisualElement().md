@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[Element](Element 'IdleOfTheAgesLib.UI.Element')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[Element](Element 'IdleOfTheAgesLib.UI.Elements.Element')
 
 ## Element.GetVisualElement() Method
 
@@ -11,7 +11,7 @@ This function breaks down and rebuilds from the ground up when called.
 public abstract UnityEngine.UIElements.VisualElement GetVisualElement();
 ```
 
-Implements [GetVisualElement()](IElement.GetVisualElement() 'IdleOfTheAgesLib.UI.IElement.GetVisualElement()')
+Implements [GetVisualElement()](IElement.GetVisualElement() 'IdleOfTheAgesLib.UI.Elements.IElement.GetVisualElement()')
 
 #### Returns
 [UnityEngine.UIElements.VisualElement](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.UIElements.VisualElement 'UnityEngine.UIElements.VisualElement')  

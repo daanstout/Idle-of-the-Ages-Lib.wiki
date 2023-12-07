@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Elements.Element<TElement,TDataModel>')
 
 ## Element<TElement,TDataModel>.TranslateElement(Vector3) Method
 
@@ -10,7 +10,7 @@ public void TranslateElement(UnityEngine.Vector3 translation);
 ```
 #### Parameters
 
-<a name='IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.TranslateElement(UnityEngine.Vector3).translation'></a>
+<a name='IdleOfTheAgesLib.UI.Elements.Element_TElement,TDataModel_.TranslateElement(UnityEngine.Vector3).translation'></a>
 
 `translation` [UnityEngine.Vector3](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.Vector3 'UnityEngine.Vector3')
 

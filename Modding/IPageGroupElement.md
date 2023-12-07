@@ -7,8 +7,8 @@ An element that renders a group of [IPageItemElement](IPageItemElement 'IdleOfTh
 
 ```csharp
 public interface IPageGroupElement :
-IdleOfTheAgesLib.UI.IElement<IdleOfTheAgesLib.UI.Models.PageGroupModel>,
-IdleOfTheAgesLib.UI.IElement
+IdleOfTheAgesLib.UI.Elements.IElement<IdleOfTheAgesLib.UI.Models.PageGroupModel>,
+IdleOfTheAgesLib.UI.Elements.IElement
 ```
 
-Implements [IdleOfTheAgesLib.UI.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>')[PageGroupModel](PageGroupModel 'IdleOfTheAgesLib.UI.Models.PageGroupModel')[&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>'), [IElement](IElement 'IdleOfTheAgesLib.UI.IElement')
+Implements [IdleOfTheAgesLib.UI.Elements.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>')[PageGroupModel](PageGroupModel 'IdleOfTheAgesLib.UI.Models.PageGroupModel')[&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>'), [IElement](IElement 'IdleOfTheAgesLib.UI.Elements.IElement')

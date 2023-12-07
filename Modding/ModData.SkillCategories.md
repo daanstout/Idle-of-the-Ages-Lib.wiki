@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[ModData](ModData 'IdleOfTheAgesLib.Models.ModJsonData.ModData')
+### [IdleOfTheAgesLib.Models](IdleOfTheAgesLib.Models 'IdleOfTheAgesLib.Models').[ModData](ModData 'IdleOfTheAgesLib.Models.ModData')
 
 ## ModData.SkillCategories Property
 

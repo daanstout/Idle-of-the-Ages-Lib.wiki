@@ -14,3 +14,4 @@
 * [Skill Recipes Draft](Skill_Recipes_Draft 'Skill Recipes Draft')
 * [Skill Data](Skill_Data 'Skill Data')
 * [Smithing Draft](Smithing_Draft 'Smithing Draft')
+* [Easter Egg Ideas](Easter_Egg_Ideas 'Easter Egg Ideas')

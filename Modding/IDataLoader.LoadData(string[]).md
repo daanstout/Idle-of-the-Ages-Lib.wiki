@@ -3,7 +3,7 @@
 
 ## IDataLoader.LoadData(string[]) Method
 
-Loads in a [ModData](ModData 'IdleOfTheAgesLib.Models.ModJsonData.ModData') object from the mod folder.
+Loads in a [ModData](ModData 'IdleOfTheAgesLib.Models.ModData') object from the mod folder.
 
 ```csharp
 IdleOfTheAgesLib.Result LoadData(params string[] pathSegments);

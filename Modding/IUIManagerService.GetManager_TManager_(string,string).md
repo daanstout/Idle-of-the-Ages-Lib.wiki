@@ -7,7 +7,7 @@ Gets the UI manager for the specific UI element.
 
 ```csharp
 IdleOfTheAgesLib.Result<TManager> GetManager<TManager>(string instanceIdentifier, string? key=null)
-    where TManager : IdleOfTheAgesLib.UI.IUIManager;
+    where TManager : IdleOfTheAgesLib.UI.Managers.IUIManager;
 ```
 #### Type parameters
 

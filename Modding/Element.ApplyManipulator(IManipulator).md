@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[Element](Element 'IdleOfTheAgesLib.UI.Element')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[Element](Element 'IdleOfTheAgesLib.UI.Elements.Element')
 
 ## Element.ApplyManipulator(IManipulator) Method
 
@@ -10,7 +10,7 @@ public abstract void ApplyManipulator(UnityEngine.UIElements.IManipulator manipu
 ```
 #### Parameters
 
-<a name='IdleOfTheAgesLib.UI.Element.ApplyManipulator(UnityEngine.UIElements.IManipulator).manipulator'></a>
+<a name='IdleOfTheAgesLib.UI.Elements.Element.ApplyManipulator(UnityEngine.UIElements.IManipulator).manipulator'></a>
 
 `manipulator` [UnityEngine.UIElements.IManipulator](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.UIElements.IManipulator 'UnityEngine.UIElements.IManipulator')
 

@@ -7,8 +7,8 @@ Represents a manager for the [ISidebarElement](ISidebarElement 'IdleOfTheAgesLib
 
 ```csharp
 public interface ISidebarManager :
-IdleOfTheAgesLib.UI.IUIManager<IdleOfTheAgesLib.UI.Elements.ISidebarElement>,
-IdleOfTheAgesLib.UI.IUIManager
+IdleOfTheAgesLib.UI.Managers.IUIManager<IdleOfTheAgesLib.UI.Elements.ISidebarElement>,
+IdleOfTheAgesLib.UI.Managers.IUIManager
 ```
 
-Implements [IdleOfTheAgesLib.UI.IUIManager&lt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>')[ISidebarElement](ISidebarElement 'IdleOfTheAgesLib.UI.Elements.ISidebarElement')[&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>'), [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.IUIManager')
+Implements [IdleOfTheAgesLib.UI.Managers.IUIManager&lt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.Managers.IUIManager<TElement>')[ISidebarElement](ISidebarElement 'IdleOfTheAgesLib.UI.Elements.ISidebarElement')[&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.Managers.IUIManager<TElement>'), [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager')

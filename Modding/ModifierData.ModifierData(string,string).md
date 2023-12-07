@@ -1,22 +1,22 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data 'IdleOfTheAgesLib.Data').[ModifierData](ModifierData 'IdleOfTheAgesLib.Data.ModifierData')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[ModifierData](ModifierData 'IdleOfTheAgesLib.Skills.ModifierData')
 
 ## ModifierData(string, string) Constructor
 
-Initializes a new instance of the [ModifierData](ModifierData 'IdleOfTheAgesLib.Data.ModifierData') class.
+Initializes a new instance of the [ModifierData](ModifierData 'IdleOfTheAgesLib.Skills.ModifierData') class.
 
 ```csharp
 public ModifierData(string modifierSource, string modifierTarget);
 ```
 #### Parameters
 
-<a name='IdleOfTheAgesLib.Data.ModifierData.ModifierData(string,string).modifierSource'></a>
+<a name='IdleOfTheAgesLib.Skills.ModifierData.ModifierData(string,string).modifierSource'></a>
 
 `modifierSource` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 The source of the modification data.
 
-<a name='IdleOfTheAgesLib.Data.ModifierData.ModifierData(string,string).modifierTarget'></a>
+<a name='IdleOfTheAgesLib.Skills.ModifierData.ModifierData(string,string).modifierTarget'></a>
 
 `modifierTarget` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 

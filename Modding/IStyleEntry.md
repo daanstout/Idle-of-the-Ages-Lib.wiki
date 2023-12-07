@@ -3,7 +3,7 @@
 
 ## IStyleEntry Interface
 
-Represents a style entry that contains style data for [Element](Element 'IdleOfTheAgesLib.UI.Element')s.
+Represents a style entry that contains style data for [Element](Element 'IdleOfTheAgesLib.UI.Elements.Element')s.
 
 ```csharp
 public interface IStyleEntry

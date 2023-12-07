@@ -7,8 +7,8 @@ The sidebar element of the game.
 
 ```csharp
 public interface ISidebarElement :
-IdleOfTheAgesLib.UI.IElement<IdleOfTheAgesLib.UI.Models.SidebarElementModel>,
-IdleOfTheAgesLib.UI.IElement
+IdleOfTheAgesLib.UI.Elements.IElement<IdleOfTheAgesLib.UI.Models.SidebarElementModel>,
+IdleOfTheAgesLib.UI.Elements.IElement
 ```
 
-Implements [IdleOfTheAgesLib.UI.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>')[SidebarElementModel](SidebarElementModel 'IdleOfTheAgesLib.UI.Models.SidebarElementModel')[&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>'), [IElement](IElement 'IdleOfTheAgesLib.UI.IElement')
+Implements [IdleOfTheAgesLib.UI.Elements.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>')[SidebarElementModel](SidebarElementModel 'IdleOfTheAgesLib.UI.Models.SidebarElementModel')[&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>'), [IElement](IElement 'IdleOfTheAgesLib.UI.Elements.IElement')

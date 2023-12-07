@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib')
+### [IdleOfTheAgesLib.UI.Managers](IdleOfTheAgesLib.UI.Managers 'IdleOfTheAgesLib.UI.Managers')
 
 ## UIManagerAttribute Class
 
-Indicates that a class is an UI [Element](Element 'IdleOfTheAgesLib.UI.Element').
+Indicates that a class is an UI [Element](Element 'IdleOfTheAgesLib.UI.Elements.Element').
 
 ```csharp
 public class UIManagerAttribute : System.Attribute
@@ -13,9 +13,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [UIManagerAttribute(Type, string)](UIManagerAttribute.UIManagerAttribute(Type,string) 'IdleOfTheAgesLib.UIManagerAttribute.UIManagerAttribute(System.Type, string)') | Initializes a new instance of the [UIManagerAttribute](UIManagerAttribute 'IdleOfTheAgesLib.UIManagerAttribute') class. |
+| [UIManagerAttribute(Type, string)](UIManagerAttribute.UIManagerAttribute(Type,string) 'IdleOfTheAgesLib.UI.Managers.UIManagerAttribute.UIManagerAttribute(System.Type, string)') | Initializes a new instance of the [UIManagerAttribute](UIManagerAttribute 'IdleOfTheAgesLib.UI.Managers.UIManagerAttribute') class. |
 
 | Properties | |
 | :--- | :--- |
-| [Identifier](UIManagerAttribute.Identifier 'IdleOfTheAgesLib.UIManagerAttribute.Identifier') | Gets the identifier of the UI attribute. |
-| [ManagerInterfaceType](UIManagerAttribute.ManagerInterfaceType 'IdleOfTheAgesLib.UIManagerAttribute.ManagerInterfaceType') | Gets the type of the element this manager manages. |
+| [Identifier](UIManagerAttribute.Identifier 'IdleOfTheAgesLib.UI.Managers.UIManagerAttribute.Identifier') | Gets the identifier of the UI attribute. |
+| [ManagerInterfaceType](UIManagerAttribute.ManagerInterfaceType 'IdleOfTheAgesLib.UI.Managers.UIManagerAttribute.ManagerInterfaceType') | Gets the type of the element this manager manages. |

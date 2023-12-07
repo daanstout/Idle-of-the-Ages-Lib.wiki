@@ -7,11 +7,11 @@ Represents a skill element in the sidebar menu.
 
 ```csharp
 public interface ISkillSidebarElement :
-IdleOfTheAgesLib.UI.IElement<IdleOfTheAgesLib.UI.Models.SkillSidebarModel>,
-IdleOfTheAgesLib.UI.IElement
+IdleOfTheAgesLib.UI.Elements.IElement<IdleOfTheAgesLib.UI.Models.SkillSidebarModel>,
+IdleOfTheAgesLib.UI.Elements.IElement
 ```
 
-Implements [IdleOfTheAgesLib.UI.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>')[SkillSidebarModel](SkillSidebarModel 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel')[&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>'), [IElement](IElement 'IdleOfTheAgesLib.UI.IElement')
+Implements [IdleOfTheAgesLib.UI.Elements.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>')[SkillSidebarModel](SkillSidebarModel 'IdleOfTheAgesLib.UI.Models.SkillSidebarModel')[&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>'), [IElement](IElement 'IdleOfTheAgesLib.UI.Elements.IElement')
 
 | Events | |
 | :--- | :--- |

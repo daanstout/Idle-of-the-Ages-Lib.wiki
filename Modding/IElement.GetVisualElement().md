@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IElement](IElement 'IdleOfTheAgesLib.UI.IElement')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[IElement](IElement 'IdleOfTheAgesLib.UI.Elements.IElement')
 
 ## IElement.GetVisualElement() Method
 

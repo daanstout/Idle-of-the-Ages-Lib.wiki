@@ -7,7 +7,7 @@ Gets the element registered for the provided interface.
 
 ```csharp
 IdleOfTheAgesLib.Result<TElement> GetElement<TElement>(string? key=null)
-    where TElement : IdleOfTheAgesLib.UI.IElement;
+    where TElement : IdleOfTheAgesLib.UI.Elements.IElement;
 ```
 #### Type parameters
 

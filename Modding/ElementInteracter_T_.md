@@ -7,7 +7,7 @@ Allows for interacting with an [Element](ElementInteracter_T_.Element 'IdleOfThe
 
 ```csharp
 public abstract class ElementInteracter<T> : UnityEngine.UIElements.PointerManipulator
-    where T : IdleOfTheAgesLib.UI.Element
+    where T : IdleOfTheAgesLib.UI.Elements.Element
 ```
 #### Type parameters
 

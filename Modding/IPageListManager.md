@@ -7,8 +7,8 @@ Manages the [IPageListElement](IPageListElement 'IdleOfTheAgesLib.UI.Elements.IP
 
 ```csharp
 public interface IPageListManager :
-IdleOfTheAgesLib.UI.IUIManager<IdleOfTheAgesLib.UI.Elements.IPageListElement>,
-IdleOfTheAgesLib.UI.IUIManager
+IdleOfTheAgesLib.UI.Managers.IUIManager<IdleOfTheAgesLib.UI.Elements.IPageListElement>,
+IdleOfTheAgesLib.UI.Managers.IUIManager
 ```
 
-Implements [IdleOfTheAgesLib.UI.IUIManager&lt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>')[IPageListElement](IPageListElement 'IdleOfTheAgesLib.UI.Elements.IPageListElement')[&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>'), [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.IUIManager')
+Implements [IdleOfTheAgesLib.UI.Managers.IUIManager&lt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.Managers.IUIManager<TElement>')[IPageListElement](IPageListElement 'IdleOfTheAgesLib.UI.Elements.IPageListElement')[&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.Managers.IUIManager<TElement>'), [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager')

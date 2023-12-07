@@ -3,7 +3,7 @@
 
 ## IUIManagerService.RegisterManager(Type, Type, string) Method
 
-Registers a [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.IUIManager').
+Registers a [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager').
 
 ```csharp
 IdleOfTheAgesLib.Result RegisterManager(System.Type managerInterfaceType, System.Type managerImplementationType, string? key=null);

@@ -1,14 +1,14 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IUIManager](IUIManager 'IdleOfTheAgesLib.UI.IUIManager')
+### [IdleOfTheAgesLib.UI.Managers](IdleOfTheAgesLib.UI.Managers 'IdleOfTheAgesLib.UI.Managers').[IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager')
 
 ## IUIManager.GetElement() Method
 
 Gets the UI Element this manager is managing.
 
 ```csharp
-IdleOfTheAgesLib.UI.IElement GetElement();
+IdleOfTheAgesLib.UI.Elements.IElement GetElement();
 ```
 
 #### Returns
-[IElement](IElement 'IdleOfTheAgesLib.UI.IElement')  
+[IElement](IElement 'IdleOfTheAgesLib.UI.Elements.IElement')  
 The UI Element this manager is managing.

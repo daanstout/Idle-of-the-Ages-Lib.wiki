@@ -6,7 +6,7 @@
 Gets the element registered for the provided interface.
 
 ```csharp
-IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.IElement> GetElement(System.Type interfaceType, string? key=null);
+IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.Elements.IElement> GetElement(System.Type interfaceType, string? key=null);
 ```
 #### Parameters
 
@@ -23,5 +23,5 @@ The interface to get the element for.
 The key the element is stored under.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[IElement](IElement 'IdleOfTheAgesLib.UI.IElement')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')  
+[IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[IElement](IElement 'IdleOfTheAgesLib.UI.Elements.IElement')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')  
 The requested element.

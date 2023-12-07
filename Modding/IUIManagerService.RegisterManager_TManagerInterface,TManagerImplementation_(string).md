@@ -3,11 +3,11 @@
 
 ## IUIManagerService.RegisterManager<TManagerInterface,TManagerImplementation>(string) Method
 
-Registers a [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.IUIManager').
+Registers a [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager').
 
 ```csharp
 IdleOfTheAgesLib.Result RegisterManager<TManagerInterface,TManagerImplementation>(string? key=null)
-    where TManagerInterface : IdleOfTheAgesLib.UI.IUIManager
+    where TManagerInterface : IdleOfTheAgesLib.UI.Managers.IUIManager
     where TManagerImplementation : TManagerInterface;
 ```
 #### Type parameters

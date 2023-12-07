@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Elements.Element<TElement,TDataModel>')
 
 ## Element<TElement,TDataModel>.RegisterCallback<TEventType>(EventCallback<TEventType>) Method
 
@@ -11,15 +11,15 @@ protected void RegisterCallback<TEventType>(UnityEngine.UIElements.EventCallback
 ```
 #### Type parameters
 
-<a name='IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.RegisterCallback_TEventType_(UnityEngine.UIElements.EventCallback_TEventType_).TEventType'></a>
+<a name='IdleOfTheAgesLib.UI.Elements.Element_TElement,TDataModel_.RegisterCallback_TEventType_(UnityEngine.UIElements.EventCallback_TEventType_).TEventType'></a>
 
 `TEventType`
 
 The type of event to register to.
 #### Parameters
 
-<a name='IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.RegisterCallback_TEventType_(UnityEngine.UIElements.EventCallback_TEventType_).callback'></a>
+<a name='IdleOfTheAgesLib.UI.Elements.Element_TElement,TDataModel_.RegisterCallback_TEventType_(UnityEngine.UIElements.EventCallback_TEventType_).callback'></a>
 
-`callback` [UnityEngine.UIElements.EventCallback&lt;](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.UIElements.EventCallback-1 'UnityEngine.UIElements.EventCallback`1')[TEventType](Element_TElement,TDataModel_.RegisterCallback_TEventType_(EventCallback_TEventType_)#IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.RegisterCallback_TEventType_(UnityEngine.UIElements.EventCallback_TEventType_).TEventType 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>.RegisterCallback<TEventType>(UnityEngine.UIElements.EventCallback<TEventType>).TEventType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.UIElements.EventCallback-1 'UnityEngine.UIElements.EventCallback`1')
+`callback` [UnityEngine.UIElements.EventCallback&lt;](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.UIElements.EventCallback-1 'UnityEngine.UIElements.EventCallback`1')[TEventType](Element_TElement,TDataModel_.RegisterCallback_TEventType_(EventCallback_TEventType_)#IdleOfTheAgesLib.UI.Elements.Element_TElement,TDataModel_.RegisterCallback_TEventType_(UnityEngine.UIElements.EventCallback_TEventType_).TEventType 'IdleOfTheAgesLib.UI.Elements.Element<TElement,TDataModel>.RegisterCallback<TEventType>(UnityEngine.UIElements.EventCallback<TEventType>).TEventType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.UIElements.EventCallback-1 'UnityEngine.UIElements.EventCallback`1')
 
 The callback that should be fired.

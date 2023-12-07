@@ -7,8 +7,8 @@ Represents a manager for the [ISkillSidebarElement](ISkillSidebarElement 'IdleOf
 
 ```csharp
 public interface ISkillSidebarManager :
-IdleOfTheAgesLib.UI.IUIManager<IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement>,
-IdleOfTheAgesLib.UI.IUIManager
+IdleOfTheAgesLib.UI.Managers.IUIManager<IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement>,
+IdleOfTheAgesLib.UI.Managers.IUIManager
 ```
 
-Implements [IdleOfTheAgesLib.UI.IUIManager&lt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>')[ISkillSidebarElement](ISkillSidebarElement 'IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement')[&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>'), [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.IUIManager')
+Implements [IdleOfTheAgesLib.UI.Managers.IUIManager&lt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.Managers.IUIManager<TElement>')[ISkillSidebarElement](ISkillSidebarElement 'IdleOfTheAgesLib.UI.Elements.ISkillSidebarElement')[&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.Managers.IUIManager<TElement>'), [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager')

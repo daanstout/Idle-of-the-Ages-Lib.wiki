@@ -7,8 +7,8 @@ Registers an element to the library.
 
 ```csharp
 IdleOfTheAgesLib.Result RegisterElement<TInterface,TElement>(string? key=null)
-    where TInterface : IdleOfTheAgesLib.UI.IElement
-    where TElement : IdleOfTheAgesLib.UI.Element;
+    where TInterface : IdleOfTheAgesLib.UI.Elements.IElement
+    where TElement : IdleOfTheAgesLib.UI.Elements.Element;
 ```
 #### Type parameters
 

@@ -6,7 +6,7 @@
 Gets an element that has been spawned.
 
 ```csharp
-IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.Element> GetElement(string identifier);
+IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.Elements.Element> GetElement(string identifier);
 ```
 #### Parameters
 
@@ -17,5 +17,5 @@ IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.Element> GetElement(string identifie
 The unique identifier of the element.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[Element](Element 'IdleOfTheAgesLib.UI.Element')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')  
+[IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[Element](Element 'IdleOfTheAgesLib.UI.Elements.Element')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')  
 The requested element.

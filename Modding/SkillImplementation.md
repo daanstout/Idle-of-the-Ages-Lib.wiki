@@ -22,7 +22,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 | [Namespace](SkillImplementation.Namespace 'IdleOfTheAgesLib.Skills.SkillImplementation.Namespace') | Gets the namespace the skill exists in. |
 | [NamespacedID](SkillImplementation.NamespacedID 'IdleOfTheAgesLib.Skills.SkillImplementation.NamespacedID') | Gets the skill's namespaced ID. |
 | [SkillData](SkillImplementation.SkillData 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillData') | Gets the data for the skill. |
-| [SkillUI](SkillImplementation.SkillUI 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillUI') | Gets the type of this class's skill UI [Element](Element 'IdleOfTheAgesLib.UI.Element'). |
+| [SkillUI](SkillImplementation.SkillUI 'IdleOfTheAgesLib.Skills.SkillImplementation.SkillUI') | Gets the type of this class's skill UI [Element](Element 'IdleOfTheAgesLib.UI.Elements.Element'). |
 
 | Methods | |
 | :--- | :--- |

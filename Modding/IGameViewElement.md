@@ -7,8 +7,8 @@ The element for the main game view.
 
 ```csharp
 public interface IGameViewElement :
-IdleOfTheAgesLib.UI.IElement<IdleOfTheAgesLib.UI.Models.GameViewModel>,
-IdleOfTheAgesLib.UI.IElement
+IdleOfTheAgesLib.UI.Elements.IElement<IdleOfTheAgesLib.UI.Models.GameViewModel>,
+IdleOfTheAgesLib.UI.Elements.IElement
 ```
 
-Implements [IdleOfTheAgesLib.UI.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>')[GameViewModel](GameViewModel 'IdleOfTheAgesLib.UI.Models.GameViewModel')[&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.IElement<TDataModel>'), [IElement](IElement 'IdleOfTheAgesLib.UI.IElement')
+Implements [IdleOfTheAgesLib.UI.Elements.IElement&lt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>')[GameViewModel](GameViewModel 'IdleOfTheAgesLib.UI.Models.GameViewModel')[&gt;](IElement_TDataModel_ 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>'), [IElement](IElement 'IdleOfTheAgesLib.UI.Elements.IElement')

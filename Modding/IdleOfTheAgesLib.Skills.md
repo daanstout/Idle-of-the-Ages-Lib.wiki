@@ -4,6 +4,7 @@
 
 | Classes | |
 | :--- | :--- |
+| [ModifierData](ModifierData 'IdleOfTheAgesLib.Skills.ModifierData') | Data that modifies certain stats within the game. |
 | [SkillAttribute](SkillAttribute 'IdleOfTheAgesLib.Skills.SkillAttribute') | Indicates that a class is a [SkillImplementation](SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation'). |
 | [SkillImplementation](SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation') | A skill that can be practiced by the player. |
 

@@ -7,7 +7,7 @@ Gets an element that has been spawned.
 
 ```csharp
 IdleOfTheAgesLib.Result<TElement> GetElement<TElement>(string identifier)
-    where TElement : IdleOfTheAgesLib.UI.Element;
+    where TElement : IdleOfTheAgesLib.UI.Elements.Element;
 ```
 #### Type parameters
 

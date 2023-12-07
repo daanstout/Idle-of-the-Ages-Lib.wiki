@@ -7,8 +7,8 @@ Represents a manager for the [IGameViewElement](IGameViewElement 'IdleOfTheAgesL
 
 ```csharp
 public interface IGameViewManager :
-IdleOfTheAgesLib.UI.IUIManager<IdleOfTheAgesLib.UI.Elements.IGameViewElement>,
-IdleOfTheAgesLib.UI.IUIManager
+IdleOfTheAgesLib.UI.Managers.IUIManager<IdleOfTheAgesLib.UI.Elements.IGameViewElement>,
+IdleOfTheAgesLib.UI.Managers.IUIManager
 ```
 
-Implements [IdleOfTheAgesLib.UI.IUIManager&lt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>')[IGameViewElement](IGameViewElement 'IdleOfTheAgesLib.UI.Elements.IGameViewElement')[&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.IUIManager<TElement>'), [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.IUIManager')
+Implements [IdleOfTheAgesLib.UI.Managers.IUIManager&lt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.Managers.IUIManager<TElement>')[IGameViewElement](IGameViewElement 'IdleOfTheAgesLib.UI.Elements.IGameViewElement')[&gt;](IUIManager_TElement_ 'IdleOfTheAgesLib.UI.Managers.IUIManager<TElement>'), [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager')

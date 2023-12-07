@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Attributes](IdleOfTheAgesLib.Attributes 'IdleOfTheAgesLib.Attributes').[UIElementAttribute](UIElementAttribute 'IdleOfTheAgesLib.Attributes.UIElementAttribute')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[UIElementAttribute](UIElementAttribute 'IdleOfTheAgesLib.UI.Elements.UIElementAttribute')
 
 ## UIElementAttribute.ElementInterface Property
 

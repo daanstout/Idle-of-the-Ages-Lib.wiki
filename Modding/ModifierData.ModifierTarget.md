@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data 'IdleOfTheAgesLib.Data').[ModifierData](ModifierData 'IdleOfTheAgesLib.Data.ModifierData')
+### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[ModifierData](ModifierData 'IdleOfTheAgesLib.Skills.ModifierData')
 
 ## ModifierData.ModifierTarget Property
 

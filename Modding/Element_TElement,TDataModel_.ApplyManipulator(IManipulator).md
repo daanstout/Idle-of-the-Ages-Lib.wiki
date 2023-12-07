@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Element<TElement,TDataModel>')
+### [IdleOfTheAgesLib.UI.Elements](IdleOfTheAgesLib.UI.Elements 'IdleOfTheAgesLib.UI.Elements').[Element&lt;TElement,TDataModel&gt;](Element_TElement,TDataModel_ 'IdleOfTheAgesLib.UI.Elements.Element<TElement,TDataModel>')
 
 ## Element<TElement,TDataModel>.ApplyManipulator(IManipulator) Method
 
@@ -10,7 +10,7 @@ public sealed override void ApplyManipulator(UnityEngine.UIElements.IManipulator
 ```
 #### Parameters
 
-<a name='IdleOfTheAgesLib.UI.Element_TElement,TDataModel_.ApplyManipulator(UnityEngine.UIElements.IManipulator).manipulator'></a>
+<a name='IdleOfTheAgesLib.UI.Elements.Element_TElement,TDataModel_.ApplyManipulator(UnityEngine.UIElements.IManipulator).manipulator'></a>
 
 `manipulator` [UnityEngine.UIElements.IManipulator](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.UIElements.IManipulator 'UnityEngine.UIElements.IManipulator')
 

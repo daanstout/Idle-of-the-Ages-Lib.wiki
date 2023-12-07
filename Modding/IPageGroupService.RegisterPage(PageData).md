@@ -1,5 +1,5 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Services](IdleOfTheAgesLib.Services 'IdleOfTheAgesLib.Services').[IPageGroupService](IPageGroupService 'IdleOfTheAgesLib.Services.IPageGroupService')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IPageGroupService](IPageGroupService 'IdleOfTheAgesLib.UI.IPageGroupService')
 
 ## IPageGroupService.RegisterPage(PageData) Method
 
@@ -10,7 +10,7 @@ IdleOfTheAgesLib.Result RegisterPage(IdleOfTheAgesLib.Models.ModJsonData.PageDat
 ```
 #### Parameters
 
-<a name='IdleOfTheAgesLib.Services.IPageGroupService.RegisterPage(IdleOfTheAgesLib.Models.ModJsonData.PageData).page'></a>
+<a name='IdleOfTheAgesLib.UI.IPageGroupService.RegisterPage(IdleOfTheAgesLib.Models.ModJsonData.PageData).page'></a>
 
 `page` [PageData](PageData 'IdleOfTheAgesLib.Models.ModJsonData.PageData')
 
