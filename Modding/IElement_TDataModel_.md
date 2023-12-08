@@ -30,4 +30,4 @@ Implements [IElement](IElement 'IdleOfTheAgesLib.UI.Elements.IElement')
 
 | Methods | |
 | :--- | :--- |
-| [Initialize(TDataModel)](IElement_TDataModel_.Initialize(TDataModel) 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>.Initialize(TDataModel)') | Initializes the element. |
+| [InjectData(TDataModel)](IElement_TDataModel_.InjectData(TDataModel) 'IdleOfTheAgesLib.UI.Elements.IElement<TDataModel>.InjectData(TDataModel)') | Injects the element with its data model. |

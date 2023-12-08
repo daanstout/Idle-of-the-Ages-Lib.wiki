@@ -24,3 +24,4 @@ Derived
 | Methods | |
 | :--- | :--- |
 | [GetVisualElement()](IElement.GetVisualElement() 'IdleOfTheAgesLib.UI.Elements.IElement.GetVisualElement()') | Rebuilds the element and its child elements.<br/><br/><br/>This function breaks down and rebuilds from the ground up when called. |
+| [RebuildVisualElement()](IElement.RebuildVisualElement() 'IdleOfTheAgesLib.UI.Elements.IElement.RebuildVisualElement()') | Rebuilds the visual element. |

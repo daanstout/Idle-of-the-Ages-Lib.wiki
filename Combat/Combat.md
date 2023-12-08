@@ -23,6 +23,8 @@ Important stats:
         The `Attack Strength` stat indicates how much damage your attacks can do. This stat is split into a minimum and a maximum hit, which gives a range for where the damage can fall.
     - On Hit Effects  
         The `On Hit Effects` stat indicates what happens on a hit besides damage being done. This can include gaining life, dealing extra damage, or applying status conditions.
+    - Armor Penetration  
+        The `Armor Penetration` stat indicates how much armor you ignore on a hit. This stat is seperated into flat penetration and percentage penetration, and applies to the respective damage reduction stat.
 
 - Defending
     - Defense  
@@ -31,9 +33,42 @@ Important stats:
         The `Combo Break Chance` stat indicates how likely it is to break your opponent's combo if one of their combo attacks misses.
     - Damage Reduction  
         The `Damage Reduction` stat indicates how much damage is reduced by when you are hit.
+        - This stat is seperated into:
+            - Percentage Reduction
+            - Flat Reduction
+        - Damage is first reduced by percentage reduction, than by flat reduction.
     - On Hit Effects  
         The `On Hit Effects` stat indicates what happens when the player is hit. This can include gaining buffs or dealing damage back to the attacker.
 
+
+Damage Calculation:  
+Stats required:  
+- Weapon Damage Min
+- Weapon Damage Max
+- Weapon Combo Multiplier
+- Weapon Armor Pen
+- Defense Damage Reduction
+
+```csharp
+float CalculateDamage(AttackerStats attackerStats, DefenderStats defenderStats, AttackData attackData) {
+    // Calculate damage based on curve function
+    var damage = DamageCurveFunc(attackerStats.Min, attackerStats.Max);
+
+    // Add combo damage modifier
+    damage *= attackerStats.ComboMultiplier[attackData.ComboCount];
+
+    // Calculate damage reduction
+    var percentReduction = MathF.Clamp(defenderStats.PercentReduction - attackerStats.PercentPenetration, 0.0f, 80.0f)
+    var flatReduction = Mathf.Max(defenderStats.FlatReduction - attackerStats.FlatPenetration, 0.0f);
+
+    // Apply damage reduction
+    damage *= percentReduction;
+    damage -= flatReduction;
+
+    // Return result
+    return damage;
+}
+```
 
 Extra:
 - Some weapons have combo attack styles, wherein you do a combo attack on a target. This combo attack typically deals less damage per hit initially, but later attacks deal more damage. This style should be better with higher accuracy values so there are less opportunities for the enemy to break your combo.

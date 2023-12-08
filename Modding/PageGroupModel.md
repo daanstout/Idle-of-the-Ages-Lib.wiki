@@ -13,7 +13,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [PageGroupModel(IReadOnlyCollection&lt;IPageListElement&gt;)](PageGroupModel.PageGroupModel(IReadOnlyCollection_IPageListElement_) 'IdleOfTheAgesLib.UI.Models.PageGroupModel.PageGroupModel(System.Collections.Generic.IReadOnlyCollection<IdleOfTheAgesLib.UI.Elements.IPageListElement>)') | Initializes a new instance of the [PageGroupModel](PageGroupModel 'IdleOfTheAgesLib.UI.Models.PageGroupModel') class. |
+| [PageGroupModel(IReadOnlyList&lt;IPageItemElement&gt;)](PageGroupModel.PageGroupModel(IReadOnlyList_IPageItemElement_) 'IdleOfTheAgesLib.UI.Models.PageGroupModel.PageGroupModel(System.Collections.Generic.IReadOnlyList<IdleOfTheAgesLib.UI.Elements.IPageItemElement>)') | Initializes a new instance of the [PageGroupModel](PageGroupModel 'IdleOfTheAgesLib.UI.Models.PageGroupModel') class. |
 
 | Properties | |
 | :--- | :--- |

@@ -3,7 +3,7 @@
 
 ## ModData.Skills Property
 
-Gets or sets the skills that the mod adds.
+Gets the skills that the mod adds.
 
 ```csharp
 public IdleOfTheAgesLib.Models.ModJsonData.SkillData[] Skills { get; set; }

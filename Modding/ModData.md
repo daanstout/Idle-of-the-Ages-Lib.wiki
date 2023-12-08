@@ -13,7 +13,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Properties | |
 | :--- | :--- |
-| [Ages](ModData.Ages 'IdleOfTheAgesLib.Models.ModData.Ages') | Gets or sets the ages that the mod adds. |
-| [Namespace](ModData.Namespace 'IdleOfTheAgesLib.Models.ModData.Namespace') | Gets or sets the namespace the data sits in. |
-| [SkillCategories](ModData.SkillCategories 'IdleOfTheAgesLib.Models.ModData.SkillCategories') | Gets or sets the skill categories that the mod adds. |
-| [Skills](ModData.Skills 'IdleOfTheAgesLib.Models.ModData.Skills') | Gets or sets the skills that the mod adds. |
+| [Ages](ModData.Ages 'IdleOfTheAgesLib.Models.ModData.Ages') | Gets the ages that the mod adds. |
+| [Namespace](ModData.Namespace 'IdleOfTheAgesLib.Models.ModData.Namespace') | Gets the namespace the data sits in. |
+| [PageGroups](ModData.PageGroups 'IdleOfTheAgesLib.Models.ModData.PageGroups') | Gets the page groups that the mod adds. |
+| [Pages](ModData.Pages 'IdleOfTheAgesLib.Models.ModData.Pages') | Gets the pages that the mod adds. |
+| [SkillCategories](ModData.SkillCategories 'IdleOfTheAgesLib.Models.ModData.SkillCategories') | Gets the skill categories that the mod adds. |
+| [Skills](ModData.Skills 'IdleOfTheAgesLib.Models.ModData.Skills') | Gets the skills that the mod adds. |

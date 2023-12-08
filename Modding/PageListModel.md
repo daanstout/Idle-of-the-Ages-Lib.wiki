@@ -13,8 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [PageListModel(IReadOnlyCollection&lt;IPageItemElement&gt;)](PageListModel.PageListModel(IReadOnlyCollection_IPageItemElement_) 'IdleOfTheAgesLib.UI.Models.PageListModel.PageListModel(System.Collections.Generic.IReadOnlyCollection<IdleOfTheAgesLib.UI.Elements.IPageItemElement>)') | Initializes a new instance of the [PageListModel](PageListModel 'IdleOfTheAgesLib.UI.Models.PageListModel') class. |
+| [PageListModel(IReadOnlyList&lt;IPageGroupElement&gt;)](PageListModel.PageListModel(IReadOnlyList_IPageGroupElement_) 'IdleOfTheAgesLib.UI.Models.PageListModel.PageListModel(System.Collections.Generic.IReadOnlyList<IdleOfTheAgesLib.UI.Elements.IPageGroupElement>)') | Initializes a new instance of the [PageListModel](PageListModel 'IdleOfTheAgesLib.UI.Models.PageListModel') class. |
 
 | Properties | |
 | :--- | :--- |
-| [Pages](PageListModel.Pages 'IdleOfTheAgesLib.UI.Models.PageListModel.Pages') | Gets the [IPageItemElement](IPageItemElement 'IdleOfTheAgesLib.UI.Elements.IPageItemElement')s to display. |
+| [PageGroups](PageListModel.PageGroups 'IdleOfTheAgesLib.UI.Models.PageListModel.PageGroups') | Gets the [IPageGroupElement](IPageGroupElement 'IdleOfTheAgesLib.UI.Elements.IPageGroupElement')s to display. |
