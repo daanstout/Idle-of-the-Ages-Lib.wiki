@@ -9,7 +9,7 @@
 | Interfaces | |
 | :--- | :--- |
 | [IElementLibrary](IElementLibrary 'IdleOfTheAgesLib.UI.IElementLibrary') | A library that registers UI Elements so they can be used by [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager')s. |
-| [IPageGroupService](IPageGroupService 'IdleOfTheAgesLib.UI.IPageGroupService') | A service to keep track of the [PageGroupData](PageGroupData 'IdleOfTheAgesLib.Models.ModJsonData.PageGroupData')s and [PageData](PageData 'IdleOfTheAgesLib.Models.ModJsonData.PageData')s in the sidebar. |
+| [IPageService](IPageService 'IdleOfTheAgesLib.UI.IPageService') | A service to keep track of the [PageGroupData](PageGroupData 'IdleOfTheAgesLib.Models.ModJsonData.PageGroupData')s and [PageData](PageData 'IdleOfTheAgesLib.Models.ModJsonData.PageData')s in the sidebar. |
 | [IStyleService](IStyleService 'IdleOfTheAgesLib.UI.IStyleService') | A service to hold all the style sheets. |
 | [ITextureLibrary](ITextureLibrary 'IdleOfTheAgesLib.UI.ITextureLibrary') | A texture library where textures are loaded into. |
 | [IUIManagerService](IUIManagerService 'IdleOfTheAgesLib.UI.IUIManagerService') | A service to keep track of the [IUIManager](IUIManager 'IdleOfTheAgesLib.UI.Managers.IUIManager') instances. |

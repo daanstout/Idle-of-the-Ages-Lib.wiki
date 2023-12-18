@@ -10,7 +10,7 @@ InjectDependencies(...).
 ```
 
 ```csharp
-void InjectDependencies(object target);
+IdleOfTheAgesLib.Result InjectDependencies(object target);
 ```
 #### Parameters
 
@@ -19,3 +19,15 @@ void InjectDependencies(object target);
 `target` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')
 
 The object to inject.
+
+#### Returns
+[Result](Result 'IdleOfTheAgesLib.Result')  
+Whether there were any issues with the injection.
+
+#### Exceptions
+
+[System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')  
+Thrown if [target](IDependencyInjector.InjectDependencies(object)#IdleOfTheAgesLib.DependencyInjection.IDependencyInjector.InjectDependencies(object).target 'IdleOfTheAgesLib.DependencyInjection.IDependencyInjector.InjectDependencies(object).target') is null.
+
+[System.ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentException 'System.ArgumentException')  
+Thrown if [target](IDependencyInjector.InjectDependencies(object)#IdleOfTheAgesLib.DependencyInjection.IDependencyInjector.InjectDependencies(object).target 'IdleOfTheAgesLib.DependencyInjection.IDependencyInjector.InjectDependencies(object).target') does not contain a function called `InjectDependencies`.

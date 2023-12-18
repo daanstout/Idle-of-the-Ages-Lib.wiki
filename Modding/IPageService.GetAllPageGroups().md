@@ -1,7 +1,7 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IPageGroupService](IPageGroupService 'IdleOfTheAgesLib.UI.IPageGroupService')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IPageService](IPageService 'IdleOfTheAgesLib.UI.IPageService')
 
-## IPageGroupService.GetAllPageGroups() Method
+## IPageService.GetAllPageGroups() Method
 
 Gets all registered [PageGroupData](PageGroupData 'IdleOfTheAgesLib.Models.ModJsonData.PageGroupData').
 

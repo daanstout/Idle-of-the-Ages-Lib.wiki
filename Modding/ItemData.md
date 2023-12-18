@@ -11,6 +11,11 @@ public class ItemData : IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [BaseDataElement](BaseDataElement 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement') &#129106; [VisisbleDataElement](VisisbleDataElement 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement') &#129106; [ThumbnailDataElement](ThumbnailDataElement 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement') &#129106; ItemData
 
+| Constructors | |
+| :--- | :--- |
+| [ItemData()](ItemData.ItemData() 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.ItemData()') | Initializes a new instance of the [ItemData](ItemData 'IdleOfTheAgesLib.Models.ModJsonData.ItemData') class. |
+| [ItemData(string, string, string, string, SortingOrderData, string, string, int, Dictionary&lt;string,object&gt;, string, string, bool, string)](ItemData.ItemData(string,string,string,string,SortingOrderData,string,string,int,Dictionary_string,object_,string,string,bool,string) 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.ItemData(string, string, string, string, IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData, string, string, int, System.Collections.Generic.Dictionary<string,object>, string, string, bool, string)') | Initializes a new instance of the [ItemData](ItemData 'IdleOfTheAgesLib.Models.ModJsonData.ItemData') class. |
+
 | Properties | |
 | :--- | :--- |
 | [Category](ItemData.Category 'IdleOfTheAgesLib.Models.ModJsonData.ItemData.Category') | Gets the category of this item.<br/><br/><br/>This is used for searching. |

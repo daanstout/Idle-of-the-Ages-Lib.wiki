@@ -12,3 +12,8 @@
 | :--- | :--- |
 | [IAgeService](IAgeService 'IdleOfTheAgesLib.Skills.IAgeService') | A service that holds all the ages that exist. |
 | [ISkillService](ISkillService 'IdleOfTheAgesLib.Skills.ISkillService') | A service that keeps track of all available skills. |
+
+| Enums | |
+| :--- | :--- |
+| [ModifierCalculationType](ModifierCalculationType 'IdleOfTheAgesLib.Skills.ModifierCalculationType') | An enum that is used to indicate what type of calculations should be done with percentage values to calculate the final modifier time. |
+| [ModifierOrder](ModifierOrder 'IdleOfTheAgesLib.Skills.ModifierOrder') | An enum that is used to indicate in what order the modifiers should be applied. |

@@ -10,6 +10,7 @@ public interface IUIManager
 ```
 
 Derived  
+&#8627; [IGamePageManager](IGamePageManager 'IdleOfTheAgesLib.UI.Managers.IGamePageManager')  
 &#8627; [IGameViewManager](IGameViewManager 'IdleOfTheAgesLib.UI.Managers.IGameViewManager')  
 &#8627; [IPageGroupManager](IPageGroupManager 'IdleOfTheAgesLib.UI.Managers.IPageGroupManager')  
 &#8627; [IPageItemManager](IPageItemManager 'IdleOfTheAgesLib.UI.Managers.IPageItemManager')  

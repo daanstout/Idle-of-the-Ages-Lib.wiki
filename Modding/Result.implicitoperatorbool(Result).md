@@ -18,3 +18,8 @@ The result object to cast.
 
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+
+#### Exceptions
+
+[System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
+Thrown if the [result](Result.implicitoperatorbool(Result)#IdleOfTheAgesLib.Result.op_Implicitbool(IdleOfTheAgesLib.Result).result 'IdleOfTheAgesLib.Result.op_Implicit bool(IdleOfTheAgesLib.Result).result') object is [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null').

@@ -14,6 +14,11 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 Derived  
 &#8627; [VisisbleDataElement](VisisbleDataElement 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement')
 
+| Constructors | |
+| :--- | :--- |
+| [BaseDataElement()](BaseDataElement.BaseDataElement() 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.BaseDataElement()') | Initializes a new instance of the [BaseDataElement](BaseDataElement 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement') class. |
+| [BaseDataElement(string, string, string)](BaseDataElement.BaseDataElement(string,string,string) 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.BaseDataElement(string, string, string)') | Initializes a new instance of the [BaseDataElement](BaseDataElement 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement') class. |
+
 | Properties | |
 | :--- | :--- |
 | [ID](BaseDataElement.ID 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.ID') | Gets the ID of the object. |

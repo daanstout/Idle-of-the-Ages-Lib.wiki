@@ -15,6 +15,11 @@ Derived
 &#8627; [PageGroupData](PageGroupData 'IdleOfTheAgesLib.Models.ModJsonData.PageGroupData')  
 &#8627; [ThumbnailDataElement](ThumbnailDataElement 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement')
 
+| Constructors | |
+| :--- | :--- |
+| [VisisbleDataElement()](VisisbleDataElement.VisisbleDataElement() 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement.VisisbleDataElement()') | Initializes a new instance of the [VisisbleDataElement](VisisbleDataElement 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement') class. |
+| [VisisbleDataElement(string, string, string, string, SortingOrderData)](VisisbleDataElement.VisisbleDataElement(string,string,string,string,SortingOrderData) 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement.VisisbleDataElement(string, string, string, string, IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData)') | Initializes a new instance of the [VisisbleDataElement](VisisbleDataElement 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement') class. |
+
 | Properties | |
 | :--- | :--- |
 | [SortingOrder](VisisbleDataElement.SortingOrder 'IdleOfTheAgesLib.Models.ModJsonData.VisisbleDataElement.SortingOrder') | Gets or sets the Age that this age should be after. |

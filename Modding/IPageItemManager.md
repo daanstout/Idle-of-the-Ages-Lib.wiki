@@ -16,3 +16,7 @@ Implements [IdleOfTheAgesLib.UI.Managers.IUIManager&lt;](IUIManager_TElement_ 'I
 | Methods | |
 | :--- | :--- |
 | [InjectPageData(PageData)](IPageItemManager.InjectPageData(PageData) 'IdleOfTheAgesLib.UI.Managers.IPageItemManager.InjectPageData(IdleOfTheAgesLib.Models.ModJsonData.PageData)') | Injects Page Data into the manager. |
+
+| Events | |
+| :--- | :--- |
+| [PageItemClickedEvent](IPageItemManager.PageItemClickedEvent 'IdleOfTheAgesLib.UI.Managers.IPageItemManager.PageItemClickedEvent') | An event that gets fired when the item gets clicked on. |

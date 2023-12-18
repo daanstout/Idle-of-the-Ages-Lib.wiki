@@ -1,7 +1,7 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IPageGroupService](IPageGroupService 'IdleOfTheAgesLib.UI.IPageGroupService')
+### [IdleOfTheAgesLib.UI](IdleOfTheAgesLib.UI 'IdleOfTheAgesLib.UI').[IPageService](IPageService 'IdleOfTheAgesLib.UI.IPageService')
 
-## IPageGroupService.GetPageGroup(string) Method
+## IPageService.GetPageGroup(string) Method
 
 Gets a [PageGroupData](PageGroupData 'IdleOfTheAgesLib.Models.ModJsonData.PageGroupData').
 
@@ -10,7 +10,7 @@ IdleOfTheAgesLib.Result<IdleOfTheAgesLib.Models.ModJsonData.PageGroupData> GetPa
 ```
 #### Parameters
 
-<a name='IdleOfTheAgesLib.UI.IPageGroupService.GetPageGroup(string).pageGroupID'></a>
+<a name='IdleOfTheAgesLib.UI.IPageService.GetPageGroup(string).pageGroupID'></a>
 
 `pageGroupID` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 

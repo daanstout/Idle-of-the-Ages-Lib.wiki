@@ -10,7 +10,7 @@ InjectDependencies(...).
 ```
 
 ```csharp
-void InjectDependencies(UnityEngine.GameObject gameObject);
+IdleOfTheAgesLib.Result InjectDependencies(UnityEngine.GameObject gameObject);
 ```
 #### Parameters
 
@@ -19,3 +19,7 @@ void InjectDependencies(UnityEngine.GameObject gameObject);
 `gameObject` [UnityEngine.GameObject](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.GameObject 'UnityEngine.GameObject')
 
 The gameobject to inject.
+
+#### Returns
+[Result](Result 'IdleOfTheAgesLib.Result')  
+Whether there were any issues with the injection.

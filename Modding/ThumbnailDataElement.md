@@ -18,6 +18,11 @@ Derived
 &#8627; [SkillCategoryData](SkillCategoryData 'IdleOfTheAgesLib.Models.ModJsonData.SkillCategoryData')  
 &#8627; [SkillData](SkillData 'IdleOfTheAgesLib.Models.ModJsonData.SkillData')
 
+| Constructors | |
+| :--- | :--- |
+| [ThumbnailDataElement()](ThumbnailDataElement.ThumbnailDataElement() 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement.ThumbnailDataElement()') | Initializes a new instance of the [ThumbnailDataElement](ThumbnailDataElement 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement') class. |
+| [ThumbnailDataElement(string, string, string, string, SortingOrderData, string)](ThumbnailDataElement.ThumbnailDataElement(string,string,string,string,SortingOrderData,string) 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement.ThumbnailDataElement(string, string, string, string, IdleOfTheAgesLib.Models.ModJsonData.SortingOrderData, string)') | Initializes a new instance of the [ThumbnailDataElement](ThumbnailDataElement 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement') class. |
+
 | Properties | |
 | :--- | :--- |
 | [Thumbnail](ThumbnailDataElement.Thumbnail 'IdleOfTheAgesLib.Models.ModJsonData.ThumbnailDataElement.Thumbnail') | Gets the thumbnail ID of the object. |

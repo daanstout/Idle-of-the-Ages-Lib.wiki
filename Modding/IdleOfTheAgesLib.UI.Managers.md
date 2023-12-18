@@ -8,6 +8,7 @@
 
 | Interfaces | |
 | :--- | :--- |
+| [IGamePageManager](IGamePageManager 'IdleOfTheAgesLib.UI.Managers.IGamePageManager') | Represents a manager for game pages. |
 | [IGameViewManager](IGameViewManager 'IdleOfTheAgesLib.UI.Managers.IGameViewManager') | Represents a manager for the [IGameViewElement](IGameViewElement 'IdleOfTheAgesLib.UI.Elements.IGameViewElement'). |
 | [IPageGroupManager](IPageGroupManager 'IdleOfTheAgesLib.UI.Managers.IPageGroupManager') | Manages the [IPageGroupElement](IPageGroupElement 'IdleOfTheAgesLib.UI.Elements.IPageGroupElement'). |
 | [IPageItemManager](IPageItemManager 'IdleOfTheAgesLib.UI.Managers.IPageItemManager') | Manages the [IPageItemElement](IPageItemElement 'IdleOfTheAgesLib.UI.Elements.IPageItemElement'). |

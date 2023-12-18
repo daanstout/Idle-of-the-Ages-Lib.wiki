@@ -18,3 +18,4 @@
 | [IdleOfTheAgesLib.UI.Managers](IdleOfTheAgesLib.UI.Managers 'IdleOfTheAgesLib.UI.Managers') | |
 | [IdleOfTheAgesLib.UI.Models](IdleOfTheAgesLib.UI.Models 'IdleOfTheAgesLib.UI.Models') | |
 | [IdleOfTheAgesLib.UI.Styles](IdleOfTheAgesLib.UI.Styles 'IdleOfTheAgesLib.UI.Styles') | |
+| [IdleOfTheAgesLib.User](IdleOfTheAgesLib.User 'IdleOfTheAgesLib.User') | |

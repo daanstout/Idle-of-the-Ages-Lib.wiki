@@ -13,8 +13,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [GameViewModel(IPageListElement)](GameViewModel.GameViewModel(IPageListElement) 'IdleOfTheAgesLib.UI.Models.GameViewModel.GameViewModel(IdleOfTheAgesLib.UI.Elements.IPageListElement)') | Initializes a new instance of the [GameViewModel](GameViewModel 'IdleOfTheAgesLib.UI.Models.GameViewModel') class. |
+| [GameViewModel(IPageListElement, IElement)](GameViewModel.GameViewModel(IPageListElement,IElement) 'IdleOfTheAgesLib.UI.Models.GameViewModel.GameViewModel(IdleOfTheAgesLib.UI.Elements.IPageListElement, IdleOfTheAgesLib.UI.Elements.IElement)') | Initializes a new instance of the [GameViewModel](GameViewModel 'IdleOfTheAgesLib.UI.Models.GameViewModel') class. |
 
 | Properties | |
 | :--- | :--- |
+| [PageElement](GameViewModel.PageElement 'IdleOfTheAgesLib.UI.Models.GameViewModel.PageElement') | Gets the page to render to the user. |
 | [SidebarElement](GameViewModel.SidebarElement 'IdleOfTheAgesLib.UI.Models.GameViewModel.SidebarElement') | Gets the sidebar element. |

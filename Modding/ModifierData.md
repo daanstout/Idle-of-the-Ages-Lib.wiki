@@ -20,4 +20,4 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 | [FlatModifier](ModifierData.FlatModifier 'IdleOfTheAgesLib.Skills.ModifierData.FlatModifier') | Gets or sets the flat modifier that should be applied. |
 | [ModifierSource](ModifierData.ModifierSource 'IdleOfTheAgesLib.Skills.ModifierData.ModifierSource') | Gets the source of the modification data. |
 | [ModifierTarget](ModifierData.ModifierTarget 'IdleOfTheAgesLib.Skills.ModifierData.ModifierTarget') | Gets the target stat this modifier is affecting. |
-| [PercentModifier](ModifierData.PercentModifier 'IdleOfTheAgesLib.Skills.ModifierData.PercentModifier') | Gets the percent modifier that shouldbe applied. |
+| [PercentModifier](ModifierData.PercentModifier 'IdleOfTheAgesLib.Skills.ModifierData.PercentModifier') | Gets or sets the percent modifier that shouldbe applied. |
