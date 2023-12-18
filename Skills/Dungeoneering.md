@@ -11,3 +11,11 @@ Dungeoneering is an initially active skill, but can be passived if the player is
 - Whether to explore the full dungeon before doing the boss or try to find the boss as fast as possible
 - Avoid events, avoid combat, or avoid neither
 - repeat the dungeon after completing it
+
+## How to find dungeons
+Dungeons need to be located using Dungeon Maps. Certain monsters can drop `Map Fragments` that need to be combined within the `Dungeoneering Building` in Township. Once enough fragments have been combined, a fully fledged `Dungeon Map` is created.
+
+When going on a dungeon exploration, a map needs to be selected. That map is then consumed and a dungeon is generated. The player can then go through that dungeon, and after each room choose where to go next. The player can always choose to end the dungeon whenever they want, but they'll lose the map either way. To go on a new dungeon, a new map needs to be created.
+
+### About Map Fragments
+Map Fragments drop from various monsters (and maybe activities). Map Fragments will always go towards a certain "tier" of dungeon. Higher tier dungeons require you to beat harder monsters and require a higher level of the dungeoneering building to combine, but will yield better rewards.
