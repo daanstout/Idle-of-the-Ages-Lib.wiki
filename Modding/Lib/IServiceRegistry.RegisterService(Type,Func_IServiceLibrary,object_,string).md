@@ -1,0 +1,33 @@
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[IServiceRegistry](IServiceRegistry 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry')
+
+## IServiceRegistry.RegisterService(Type, Func<IServiceLibrary,object>, string) Method
+
+Registers a service to the library.
+
+```csharp
+IdleOfTheAgesLib.Result<IdleOfTheAgesLib.DependencyInjection.IResolver> RegisterService(System.Type interfaceType, System.Func<IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,object> factory, string? key=null);
+```
+#### Parameters
+
+<a name='IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService(System.Type,System.Func_IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,object_,string).interfaceType'></a>
+
+`interfaceType` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')
+
+The type of the interface.
+
+<a name='IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService(System.Type,System.Func_IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,object_,string).factory'></a>
+
+`factory` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
+
+A factory that is used to create the instance.
+
+<a name='IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService(System.Type,System.Func_IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,object_,string).key'></a>
+
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+
+The key to store the service under.
+
+#### Returns
+[IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[IResolver](IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolver')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')  
+If succesful, the resolver the service has been registered under, if not succesful, [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null').

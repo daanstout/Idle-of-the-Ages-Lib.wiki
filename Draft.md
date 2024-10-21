@@ -32,8 +32,9 @@ Township (name panding)
     - Gunsmithing
 - Tinkerer's Hut
     - Tinkering
+- Forager's Hut
+    - Foraging
 - Housing
-
 
 
 Storage:
@@ -84,7 +85,8 @@ Skills
     - Make guns and ammo
 - Tinkering
     - Make small tools and utilities
-
+- Foraging
+    - Forage for resources in various places
 
 Resource Generation
 - Woodcutting
@@ -102,6 +104,7 @@ Resource Processing
 - Alchemy
 - Gunsmithing
 - Tinkering
+- Foraging
 
 
 Buffs

@@ -106,7 +106,7 @@ Materials:
 - Ore Dust:
     - This is an intermediate product that allows for faster melting and can produce a higher yield as well. It also allows for fine sifting into different products.
 - Ore Sludge:
-    - This is an intermediate product that can be further cleaned to get
+    - This is an intermediate product that can be further cleaned to get higher yields.
 - Pure Metal Dust:
     - This is an intermediate product that allows for faster melting and can produce a higher yield as well. it cannot be further filtered.
 - Liquid Metal:

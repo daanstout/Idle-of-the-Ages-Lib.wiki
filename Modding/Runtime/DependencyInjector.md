@@ -1,0 +1,23 @@
+#### [IdleOfTheAgesRuntime](index 'index')
+### [IdleOfTheAgesRuntime.DependencyInjection](IdleOfTheAgesRuntime.DependencyInjection 'IdleOfTheAgesRuntime.DependencyInjection')
+
+## DependencyInjector Class
+
+A service that can inject objects with dependencies.
+
+```csharp
+public class DependencyInjector :
+IdleOfTheAgesLib.DependencyInjection.IDependencyInjector
+```
+
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; DependencyInjector
+
+Implements [IdleOfTheAgesLib.DependencyInjection.IDependencyInjector](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.DependencyInjection.IDependencyInjector 'IdleOfTheAgesLib.DependencyInjection.IDependencyInjector')
+
+| Constructors | |
+| :--- | :--- |
+| [DependencyInjector(IServiceLibrary)](DependencyInjector.DependencyInjector(IServiceLibrary) 'IdleOfTheAgesRuntime.DependencyInjection.DependencyInjector.DependencyInjector(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary)') | Initializes a new instance of the [DependencyInjector](DependencyInjector 'IdleOfTheAgesRuntime.DependencyInjection.DependencyInjector') class. |
+
+| Methods | |
+| :--- | :--- |
+| [InjectDependencies(object)](DependencyInjector.InjectDependencies(object) 'IdleOfTheAgesRuntime.DependencyInjection.DependencyInjector.InjectDependencies(object)') | Injects an object with its dependencies through a function called: |

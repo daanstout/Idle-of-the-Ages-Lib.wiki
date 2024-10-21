@@ -1,0 +1,42 @@
+#### [IdleOfTheAgesLib](index 'index')
+### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[IServiceRegistry](IServiceRegistry 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry')
+
+## IServiceRegistry.RegisterService<TInterface,TImplementation>(Func<IServiceLibrary,TInterface>, string) Method
+
+Registers a service to the library.
+
+```csharp
+IdleOfTheAgesLib.Result<IdleOfTheAgesLib.DependencyInjection.IResolver> RegisterService<TInterface,TImplementation>(System.Func<IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface>? factory, string? key=null)
+    where TInterface : class
+    where TImplementation : class;
+```
+#### Type parameters
+
+<a name='IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService_TInterface,TImplementation_(System.Func_IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface_,string).TInterface'></a>
+
+`TInterface`
+
+The type of the interface.
+
+<a name='IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService_TInterface,TImplementation_(System.Func_IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface_,string).TImplementation'></a>
+
+`TImplementation`
+
+The type of the implementation.
+#### Parameters
+
+<a name='IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService_TInterface,TImplementation_(System.Func_IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface_,string).factory'></a>
+
+`factory` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[TInterface](IServiceRegistry.RegisterService_TInterface,TImplementation_(Func_IServiceLibrary,TInterface_,string)#IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService_TInterface,TImplementation_(System.Func_IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface_,string).TInterface 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService<TInterface,TImplementation>(System.Func<IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface>, string).TInterface')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
+
+A factory that is used to create the instance.
+
+<a name='IdleOfTheAgesLib.DependencyInjection.IServiceRegistry.RegisterService_TInterface,TImplementation_(System.Func_IdleOfTheAgesLib.DependencyInjection.IServiceLibrary,TInterface_,string).key'></a>
+
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+
+The key to store the service under.
+
+#### Returns
+[IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[IResolver](IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolver')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')  
+If succesful, the resolver the service has been registered under, if not succesful, [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null').
