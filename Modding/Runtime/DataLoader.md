@@ -16,7 +16,7 @@ Implements [IdleOfTheAgesLib.IDataLoader](https://docs.microsoft.com/en-us/dotne
 
 | Constructors | |
 | :--- | :--- |
-| [DataLoader(ISkillService, ITranslationService, IActionLibrary, IFileLoader)](DataLoader.DataLoader(ISkillService,ITranslationService,IActionLibrary,IFileLoader) 'IdleOfTheAgesRuntime.DataLoader.DataLoader(IdleOfTheAgesLib.Skills.ISkillService, IdleOfTheAgesLib.Translation.ITranslationService, IdleOfTheAgesLib.Skills.IActionLibrary, IdleOfTheAgesLib.IO.IFileLoader)') | Initializes a new instance of the [DataLoader](DataLoader 'IdleOfTheAgesRuntime.DataLoader') class. |
+| [DataLoader(ISkillService, ITranslationService, IActionLibrary, IFileLoader, ICssLibrary)](DataLoader.DataLoader(ISkillService,ITranslationService,IActionLibrary,IFileLoader,ICssLibrary) 'IdleOfTheAgesRuntime.DataLoader.DataLoader(IdleOfTheAgesLib.Skills.ISkillService, IdleOfTheAgesLib.Translation.ITranslationService, IdleOfTheAgesLib.Skills.IActionLibrary, IdleOfTheAgesLib.IO.IFileLoader, IdleOfTheAgesLib.UI.Services.ICssLibrary)') | Initializes a new instance of the [DataLoader](DataLoader 'IdleOfTheAgesRuntime.DataLoader') class. |
 
 | Fields | |
 | :--- | :--- |

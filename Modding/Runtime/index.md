@@ -12,8 +12,5 @@
 | [IdleOfTheAgesRuntime.Services](IdleOfTheAgesRuntime.Services 'IdleOfTheAgesRuntime.Services') | |
 | [IdleOfTheAgesRuntime.Skills](IdleOfTheAgesRuntime.Skills 'IdleOfTheAgesRuntime.Skills') | |
 | [IdleOfTheAgesRuntime.Translation](IdleOfTheAgesRuntime.Translation 'IdleOfTheAgesRuntime.Translation') | |
-| [IdleOfTheAgesRuntime.UI.Parsing](IdleOfTheAgesRuntime.UI.Parsing 'IdleOfTheAgesRuntime.UI.Parsing') | |
-| [IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine](IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine 'IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine') | |
-| [IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine.CssParsing](IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine.CssParsing 'IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine.CssParsing') | |
-| [IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine.HtmlParsing](IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine.HtmlParsing 'IdleOfTheAgesRuntime.UI.Parsing.ParserStateMachine.HtmlParsing') | |
+| [IdleOfTheAgesRuntime.UI.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime.UI.Services') | |
 | [IdleOfTheAgesRuntime.User](IdleOfTheAgesRuntime.User 'IdleOfTheAgesRuntime.User') | |

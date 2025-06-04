@@ -36,8 +36,10 @@ Initializes a new instance of the [Result&lt;T&gt;](Result_T_ 'IdleOfTheAgesLib.
 
 | Methods | |
 | :--- | :--- |
+| [Cast&lt;TOther&gt;()](Result_T_.Cast_TOther_() 'IdleOfTheAgesLib.Result<T>.Cast<TOther>()') | Casts a result's value to a different type. |
 | [Print(ILogger)](Result_T_.Print(ILogger) 'IdleOfTheAgesLib.Result<T>.Print(IdleOfTheAgesLib.ILogger)') | Prints the resulting object to a target. |
 | [ThrowIfInvalid()](Result_T_.ThrowIfInvalid() 'IdleOfTheAgesLib.Result<T>.ThrowIfInvalid()') | Throws an exception if the [Result&lt;T&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>') object is in an invalid state. |
+| [To&lt;TOther&gt;(TOther)](Result_T_.To_TOther_(TOther) 'IdleOfTheAgesLib.Result<T>.To<TOther>(TOther)') | Casts a result to a result of a different type, while retaining any errors. |
 
 | Operators | |
 | :--- | :--- |

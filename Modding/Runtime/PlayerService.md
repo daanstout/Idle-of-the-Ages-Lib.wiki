@@ -5,7 +5,7 @@
 
 A service that holds all relevant information about the player.  
   
-For information about the player, see [IdleOfTheAgesLib.User.IUserService](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.User.IUserService 'IdleOfTheAgesLib.User.IUserService').
+For information about the user, see [IdleOfTheAgesLib.User.IUserService](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.User.IUserService 'IdleOfTheAgesLib.User.IUserService').
 
 ```csharp
 internal class PlayerService :

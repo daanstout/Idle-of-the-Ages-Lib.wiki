@@ -16,7 +16,6 @@ Implements [IdleOfTheAgesLib.IModObject](https://docs.microsoft.com/en-us/dotnet
 
 | Properties | |
 | :--- | :--- |
-| [Logger](ModObject.Logger 'IdleOfTheAgesRuntime.Data.ModObject.Logger') | Gets a logger to log data to. |
 | [Mod](ModObject.Mod 'IdleOfTheAgesRuntime.Data.ModObject.Mod') | Gets the instance of the mod's initializer class. |
 | [ModAssembly](ModObject.ModAssembly 'IdleOfTheAgesRuntime.Data.ModObject.ModAssembly') | Gets the mod's assembly. |
 | [Namespace](ModObject.Namespace 'IdleOfTheAgesRuntime.Data.ModObject.Namespace') | Gets the namespace of the mod. |

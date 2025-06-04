@@ -16,5 +16,6 @@ Implements [IdleOfTheAgesLib.IO.IFileLoader](https://docs.microsoft.com/en-us/do
 
 | Methods | |
 | :--- | :--- |
-| [GetFileContents(string, string, bool)](FileLoader.GetFileContents(string,string,bool) 'IdleOfTheAgesRuntime.IO.FileLoader.GetFileContents(string, string, bool)') | Reads the contents of a file. |
+| [GetFileContents(string, string, bool)](FileLoader.GetFileContents(string,string,bool) 'IdleOfTheAgesRuntime.IO.FileLoader.GetFileContents(string, string, bool)') | Reads the contents of a registered file. |
+| [ReadFile(string)](FileLoader.ReadFile(string) 'IdleOfTheAgesRuntime.IO.FileLoader.ReadFile(string)') | Reads the contents of a file. |
 | [RegisterFile(string, string, string, bool)](FileLoader.RegisterFile(string,string,string,bool) 'IdleOfTheAgesRuntime.IO.FileLoader.RegisterFile(string, string, string, bool)') | Registers a file to the file loader. |

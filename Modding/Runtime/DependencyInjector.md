@@ -16,7 +16,7 @@ Implements [IdleOfTheAgesLib.DependencyInjection.IDependencyInjector](https://do
 
 | Constructors | |
 | :--- | :--- |
-| [DependencyInjector(IServiceLibrary)](DependencyInjector.DependencyInjector(IServiceLibrary) 'IdleOfTheAgesRuntime.DependencyInjection.DependencyInjector.DependencyInjector(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary)') | Initializes a new instance of the [DependencyInjector](DependencyInjector 'IdleOfTheAgesRuntime.DependencyInjection.DependencyInjector') class. |
+| [DependencyInjector(IServiceLibrary, string)](DependencyInjector.DependencyInjector(IServiceLibrary,string) 'IdleOfTheAgesRuntime.DependencyInjection.DependencyInjector.DependencyInjector(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary, string)') | Initializes a new instance of the [DependencyInjector](DependencyInjector 'IdleOfTheAgesRuntime.DependencyInjection.DependencyInjector') class. |
 
 | Methods | |
 | :--- | :--- |

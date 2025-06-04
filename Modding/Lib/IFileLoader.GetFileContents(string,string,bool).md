@@ -3,7 +3,7 @@
 
 ## IFileLoader.GetFileContents(string, string, bool) Method
 
-Reads the contents of a file.
+Reads the contents of a registered file.
 
 ```csharp
 IdleOfTheAgesLib.Result<string> GetFileContents(string category, string identifier, bool cacheFile=true);
