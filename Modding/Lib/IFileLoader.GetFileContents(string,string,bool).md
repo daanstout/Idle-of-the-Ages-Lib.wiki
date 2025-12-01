@@ -6,7 +6,7 @@
 Reads the contents of a registered file.
 
 ```csharp
-IdleOfTheAgesLib.Result<string> GetFileContents(string category, string identifier, bool cacheFile=true);
+IdleOfTheAgesLib.Result<string> GetFileContents(string category, string identifier, bool cacheFile=false);
 ```
 #### Parameters
 

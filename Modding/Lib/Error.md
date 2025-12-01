@@ -23,3 +23,4 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 | Operators | |
 | :--- | :--- |
 | [implicit operator Error(string)](Error.implicitoperatorError(string) 'IdleOfTheAgesLib.Models.Error.op_Implicit IdleOfTheAgesLib.Models.Error(string)') | Implicitly casts a [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String') to an [Error](Error 'IdleOfTheAgesLib.Models.Error'). |
+| [implicit operator string(Error)](Error.implicitoperatorstring(Error) 'IdleOfTheAgesLib.Models.Error.op_Implicit string(IdleOfTheAgesLib.Models.Error)') | Implicitly casts an [Error](Error 'IdleOfTheAgesLib.Models.Error') to a [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String'). |

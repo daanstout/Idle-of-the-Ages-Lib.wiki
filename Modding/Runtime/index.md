@@ -12,5 +12,6 @@
 | [IdleOfTheAgesRuntime.Services](IdleOfTheAgesRuntime.Services 'IdleOfTheAgesRuntime.Services') | |
 | [IdleOfTheAgesRuntime.Skills](IdleOfTheAgesRuntime.Skills 'IdleOfTheAgesRuntime.Skills') | |
 | [IdleOfTheAgesRuntime.Translation](IdleOfTheAgesRuntime.Translation 'IdleOfTheAgesRuntime.Translation') | |
+| [IdleOfTheAgesRuntime.UI.Models](IdleOfTheAgesRuntime.UI.Models 'IdleOfTheAgesRuntime.UI.Models') | |
 | [IdleOfTheAgesRuntime.UI.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime.UI.Services') | |
 | [IdleOfTheAgesRuntime.User](IdleOfTheAgesRuntime.User 'IdleOfTheAgesRuntime.User') | |
