@@ -1,15 +1,15 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.UI.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime.UI.Services').[UIManager](UIManager 'IdleOfTheAgesRuntime.UI.Services.UIManager')
+### [IdleOfTheAgesRuntime\.UI\.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime\.UI\.Services').[UIManager](UIManager 'IdleOfTheAgesRuntime\.UI\.Services\.UIManager')
 
-## UIManager.Root Property
+## UIManager\.Root Property
 
-Gets the root UI element.
+Gets the root UI element\.
 
 ```csharp
 public IdleOfTheAgesLib.UI.Models.IUIElement Root { get; }
 ```
 
-Implements [Root](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.UI.Services.IUIManager.Root 'IdleOfTheAgesLib.UI.Services.IUIManager.Root')
+Implements [Root](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.ui.services.iuimanager.root 'IdleOfTheAgesLib\.UI\.Services\.IUIManager\.Root')
 
 #### Property Value
-[IdleOfTheAgesLib.UI.Models.IUIElement](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.UI.Models.IUIElement 'IdleOfTheAgesLib.UI.Models.IUIElement')
+[IdleOfTheAgesLib\.UI\.Models\.IUIElement](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.ui.models.iuielement 'IdleOfTheAgesLib\.UI\.Models\.IUIElement')

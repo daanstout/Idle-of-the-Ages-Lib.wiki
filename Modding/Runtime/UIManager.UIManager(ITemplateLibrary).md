@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.UI.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime.UI.Services').[UIManager](UIManager 'IdleOfTheAgesRuntime.UI.Services.UIManager')
+### [IdleOfTheAgesRuntime\.UI\.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime\.UI\.Services').[UIManager](UIManager 'IdleOfTheAgesRuntime\.UI\.Services\.UIManager')
 
-## UIManager(ITemplateLibrary) Constructor
+## UIManager\(ITemplateLibrary\) Constructor
 
-Initializes a new instance of the [UIManager](UIManager 'IdleOfTheAgesRuntime.UI.Services.UIManager') class.
+Initializes a new instance of the [UIManager](UIManager 'IdleOfTheAgesRuntime\.UI\.Services\.UIManager') class\.
 
 ```csharp
 public UIManager(IdleOfTheAgesLib.UI.Services.ITemplateLibrary templateLibrary);
@@ -12,6 +12,6 @@ public UIManager(IdleOfTheAgesLib.UI.Services.ITemplateLibrary templateLibrary);
 
 <a name='IdleOfTheAgesRuntime.UI.Services.UIManager.UIManager(IdleOfTheAgesLib.UI.Services.ITemplateLibrary).templateLibrary'></a>
 
-`templateLibrary` [IdleOfTheAgesLib.UI.Services.ITemplateLibrary](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.UI.Services.ITemplateLibrary 'IdleOfTheAgesLib.UI.Services.ITemplateLibrary')
+`templateLibrary` [IdleOfTheAgesLib\.UI\.Services\.ITemplateLibrary](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.ui.services.itemplatelibrary 'IdleOfTheAgesLib\.UI\.Services\.ITemplateLibrary')
 
-The template library to get templates from.
+The template library to get templates from\.

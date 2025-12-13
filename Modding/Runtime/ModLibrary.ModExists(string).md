@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime](IdleOfTheAgesRuntime 'IdleOfTheAgesRuntime').[ModLibrary](ModLibrary 'IdleOfTheAgesRuntime.ModLibrary')
+### [IdleOfTheAgesRuntime](IdleOfTheAgesRuntime 'IdleOfTheAgesRuntime').[ModLibrary](ModLibrary 'IdleOfTheAgesRuntime\.ModLibrary')
 
-## ModLibrary.ModExists(string) Method
+## ModLibrary\.ModExists\(string\) Method
 
-Checks whether a mod with the specified [namespace](ModLibrary.ModExists(string)#IdleOfTheAgesRuntime.ModLibrary.ModExists(string).namespace 'IdleOfTheAgesRuntime.ModLibrary.ModExists(string).namespace') exists.
+Checks whether a mod with the specified [namespace](ModLibrary.ModExists(string)#IdleOfTheAgesRuntime.ModLibrary.ModExists(string).namespace 'IdleOfTheAgesRuntime\.ModLibrary\.ModExists\(string\)\.namespace') exists\.
 
 ```csharp
 public IdleOfTheAgesLib.Result ModExists(string @namespace);
@@ -12,12 +12,12 @@ public IdleOfTheAgesLib.Result ModExists(string @namespace);
 
 <a name='IdleOfTheAgesRuntime.ModLibrary.ModExists(string).namespace'></a>
 
-`namespace` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`namespace` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The namespace to check for.
+The namespace to check for\.
 
-Implements [ModExists(string)](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.IModLibrary.ModExists#IdleOfTheAgesLib_IModLibrary_ModExists_System_String_ 'IdleOfTheAgesLib.IModLibrary.ModExists(System.String)')
+Implements [ModExists\(string\)](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.imodlibrary.modexists#idleoftheageslib-imodlibrary-modexists(system-string) 'IdleOfTheAgesLib\.IModLibrary\.ModExists\(System\.String\)')
 
 #### Returns
-[IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')  
-A [IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.
+[IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result')  
+A [IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result') object to check if the call was successful\.

@@ -1,13 +1,13 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[SkillImplementation](SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation')
+### [IdleOfTheAgesLib\.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib\.Skills').[SkillImplementation](SkillImplementation 'IdleOfTheAgesLib\.Skills\.SkillImplementation')
 
-## SkillImplementation.Namespace Property
+## SkillImplementation\.Namespace Property
 
-Gets the namespace the skill exists in.
+Gets the namespace the skill exists in\.
 
 ```csharp
 public string Namespace { get; }
 ```
 
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')

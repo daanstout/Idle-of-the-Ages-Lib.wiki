@@ -1,18 +1,18 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.IO](IdleOfTheAgesLib.IO 'IdleOfTheAgesLib.IO')
+### [IdleOfTheAgesLib\.IO](IdleOfTheAgesLib.IO 'IdleOfTheAgesLib\.IO')
 
 ## FileCategories Class
 
-A static class containing file categories.
+A static class containing file categories\.
 
 ```csharp
 public static class FileCategories
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; FileCategories
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') &#129106; FileCategories
 
 | Fields | |
 | :--- | :--- |
-| [FILE_TYPE_CSS](FileCategories.FILE_TYPE_CSS 'IdleOfTheAgesLib.IO.FileCategories.FILE_TYPE_CSS') | The CSS category. |
-| [FILE_TYPE_HTML](FileCategories.FILE_TYPE_HTML 'IdleOfTheAgesLib.IO.FileCategories.FILE_TYPE_HTML') | The HTML category. |
-| [FILE_TYPE_TEXT](FileCategories.FILE_TYPE_TEXT 'IdleOfTheAgesLib.IO.FileCategories.FILE_TYPE_TEXT') | The text category. |
+| [FILE\_TYPE\_CSS](FileCategories.FILE_TYPE_CSS 'IdleOfTheAgesLib\.IO\.FileCategories\.FILE\_TYPE\_CSS') | The CSS category\. |
+| [FILE\_TYPE\_HTML](FileCategories.FILE_TYPE_HTML 'IdleOfTheAgesLib\.IO\.FileCategories\.FILE\_TYPE\_HTML') | The HTML category\. |
+| [FILE\_TYPE\_TEXT](FileCategories.FILE_TYPE_TEXT 'IdleOfTheAgesLib\.IO\.FileCategories\.FILE\_TYPE\_TEXT') | The text category\. |

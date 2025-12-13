@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[SkillAttribute](SkillAttribute 'IdleOfTheAgesLib.Skills.SkillAttribute')
+### [IdleOfTheAgesLib\.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib\.Skills').[SkillAttribute](SkillAttribute 'IdleOfTheAgesLib\.Skills\.SkillAttribute')
 
-## SkillAttribute(string) Constructor
+## SkillAttribute\(string\) Constructor
 
-Initializes a new instance of the [SkillAttribute](SkillAttribute 'IdleOfTheAgesLib.Skills.SkillAttribute') class.
+Initializes a new instance of the [SkillAttribute](SkillAttribute 'IdleOfTheAgesLib\.Skills\.SkillAttribute') class\.
 
 ```csharp
 public SkillAttribute(string skillID);
@@ -12,6 +12,6 @@ public SkillAttribute(string skillID);
 
 <a name='IdleOfTheAgesLib.Skills.SkillAttribute.SkillAttribute(string).skillID'></a>
 
-`skillID` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`skillID` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The ID of the skill.
+The ID of the skill\.

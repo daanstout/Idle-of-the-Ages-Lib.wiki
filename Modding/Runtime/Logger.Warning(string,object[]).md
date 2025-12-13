@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.Services](IdleOfTheAgesRuntime.Services 'IdleOfTheAgesRuntime.Services').[Logger](Logger 'IdleOfTheAgesRuntime.Services.Logger')
+### [IdleOfTheAgesRuntime\.Services](IdleOfTheAgesRuntime.Services 'IdleOfTheAgesRuntime\.Services').[Logger](Logger 'IdleOfTheAgesRuntime\.Services\.Logger')
 
-## Logger.Warning(string, object[]) Method
+## Logger\.Warning\(string, object\[\]\) Method
 
-Logs a warning to the logger.
+Logs a warning to the logger\.
 
 ```csharp
 public void Warning(string message, params object[] objects);
@@ -12,14 +12,14 @@ public void Warning(string message, params object[] objects);
 
 <a name='IdleOfTheAgesRuntime.Services.Logger.Warning(string,object[]).message'></a>
 
-`message` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`message` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The message to log.
+The message to log\.
 
 <a name='IdleOfTheAgesRuntime.Services.Logger.Warning(string,object[]).objects'></a>
 
-`objects` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+`objects` [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object')[\[\]](https://learn.microsoft.com/en-us/dotnet/api/system.array 'System\.Array')
 
-Parameters to add to the message.
+Parameters to add to the message\.
 
-Implements [Warning(string, object[])](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.ILogger.Warning#IdleOfTheAgesLib_ILogger_Warning_System_String,System_Object[]_ 'IdleOfTheAgesLib.ILogger.Warning(System.String,System.Object[])')
+Implements [Warning\(string, object\[\]\)](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.ilogger.warning#idleoftheageslib-ilogger-warning(system-string-system-object[]) 'IdleOfTheAgesLib\.ILogger\.Warning\(System\.String,System\.Object\[\]\)')

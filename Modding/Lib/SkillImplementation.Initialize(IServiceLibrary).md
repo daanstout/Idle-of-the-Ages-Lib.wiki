@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib.Skills').[SkillImplementation](SkillImplementation 'IdleOfTheAgesLib.Skills.SkillImplementation')
+### [IdleOfTheAgesLib\.Skills](IdleOfTheAgesLib.Skills 'IdleOfTheAgesLib\.Skills').[SkillImplementation](SkillImplementation 'IdleOfTheAgesLib\.Skills\.SkillImplementation')
 
-## SkillImplementation.Initialize(IServiceLibrary) Method
+## SkillImplementation\.Initialize\(IServiceLibrary\) Method
 
-Initializes the skill.
+Initializes the skill\.
 
 ```csharp
 public virtual void Initialize(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrary);
@@ -12,6 +12,6 @@ public virtual void Initialize(IdleOfTheAgesLib.DependencyInjection.IServiceLibr
 
 <a name='IdleOfTheAgesLib.Skills.SkillImplementation.Initialize(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary).serviceLibrary'></a>
 
-`serviceLibrary` [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+`serviceLibrary` [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary')
 
-The service library to obtain services from.
+The service library to obtain services from\.

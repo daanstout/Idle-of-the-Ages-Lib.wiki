@@ -1,15 +1,15 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.Data](IdleOfTheAgesRuntime.Data 'IdleOfTheAgesRuntime.Data').[ModObject](ModObject 'IdleOfTheAgesRuntime.Data.ModObject')
+### [IdleOfTheAgesRuntime\.Data](IdleOfTheAgesRuntime.Data 'IdleOfTheAgesRuntime\.Data').[ModObject](ModObject 'IdleOfTheAgesRuntime\.Data\.ModObject')
 
-## ModObject.ServiceRegistry Property
+## ModObject\.ServiceRegistry Property
 
-Gets the service registry from this mod to register services to.
+Gets the service registry from this mod to register services to\.
 
 ```csharp
 public IdleOfTheAgesLib.DependencyInjection.IServiceRegistry ServiceRegistry { get; set; }
 ```
 
-Implements [ServiceRegistry](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.IModObject.ServiceRegistry 'IdleOfTheAgesLib.IModObject.ServiceRegistry')
+Implements [ServiceRegistry](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.imodobject.serviceregistry 'IdleOfTheAgesLib\.IModObject\.ServiceRegistry')
 
 #### Property Value
-[IdleOfTheAgesLib.DependencyInjection.IServiceRegistry](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.DependencyInjection.IServiceRegistry 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry')
+[IdleOfTheAgesLib\.DependencyInjection\.IServiceRegistry](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.dependencyinjection.iserviceregistry 'IdleOfTheAgesLib\.DependencyInjection\.IServiceRegistry')

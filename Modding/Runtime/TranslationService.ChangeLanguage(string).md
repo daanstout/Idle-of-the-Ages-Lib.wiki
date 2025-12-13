@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.Translation](IdleOfTheAgesRuntime.Translation 'IdleOfTheAgesRuntime.Translation').[TranslationService](TranslationService 'IdleOfTheAgesRuntime.Translation.TranslationService')
+### [IdleOfTheAgesRuntime\.Translation](IdleOfTheAgesRuntime.Translation 'IdleOfTheAgesRuntime\.Translation').[TranslationService](TranslationService 'IdleOfTheAgesRuntime\.Translation\.TranslationService')
 
-## TranslationService.ChangeLanguage(string) Method
+## TranslationService\.ChangeLanguage\(string\) Method
 
-Changes the language of the game.
+Changes the language of the game\.
 
 ```csharp
 public IdleOfTheAgesLib.Result ChangeLanguage(string language);
@@ -12,12 +12,12 @@ public IdleOfTheAgesLib.Result ChangeLanguage(string language);
 
 <a name='IdleOfTheAgesRuntime.Translation.TranslationService.ChangeLanguage(string).language'></a>
 
-`language` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`language` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The new game language.
+The new game language\.
 
-Implements [ChangeLanguage(string)](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Translation.ITranslationService.ChangeLanguage#IdleOfTheAgesLib_Translation_ITranslationService_ChangeLanguage_System_String_ 'IdleOfTheAgesLib.Translation.ITranslationService.ChangeLanguage(System.String)')
+Implements [ChangeLanguage\(string\)](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.translation.itranslationservice.changelanguage#idleoftheageslib-translation-itranslationservice-changelanguage(system-string) 'IdleOfTheAgesLib\.Translation\.ITranslationService\.ChangeLanguage\(System\.String\)')
 
 #### Returns
-[IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')  
-A [IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.
+[IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result')  
+A [IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result') object to check if the call was successful\.

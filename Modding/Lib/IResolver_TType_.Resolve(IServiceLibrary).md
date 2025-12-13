@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[IResolver&lt;TType&gt;](IResolver_TType_ 'IdleOfTheAgesLib.DependencyInjection.IResolver<TType>')
+### [IdleOfTheAgesLib\.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib\.DependencyInjection').[IResolver&lt;TType&gt;](IResolver_TType_ 'IdleOfTheAgesLib\.DependencyInjection\.IResolver\<TType\>')
 
-## IResolver<TType>.Resolve(IServiceLibrary) Method
+## IResolver\<TType\>\.Resolve\(IServiceLibrary\) Method
 
-Resolves the dependency to the instance, creating a new one if one doesn't exist yet.
+Resolves the dependency to the instance, creating a new one if one doesn't exist yet\.
 
 ```csharp
 TType Resolve(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrary);
@@ -12,12 +12,12 @@ TType Resolve(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrar
 
 <a name='IdleOfTheAgesLib.DependencyInjection.IResolver_TType_.Resolve(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary).serviceLibrary'></a>
 
-`serviceLibrary` [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+`serviceLibrary` [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary')
 
-The [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary') to obtain the dependencies from.
+The [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary') to obtain the dependencies from\.
 
-Implements [Resolve(IServiceLibrary)](IResolver.Resolve(IServiceLibrary) 'IdleOfTheAgesLib.DependencyInjection.IResolver.Resolve(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary)')
+Implements [Resolve\(IServiceLibrary\)](IResolver.Resolve(IServiceLibrary) 'IdleOfTheAgesLib\.DependencyInjection\.IResolver\.Resolve\(IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary\)')
 
 #### Returns
-[TType](IResolver_TType_#IdleOfTheAgesLib.DependencyInjection.IResolver_TType_.TType 'IdleOfTheAgesLib.DependencyInjection.IResolver<TType>.TType')  
-An instance of the dependency.
+[TType](IResolver_TType_#IdleOfTheAgesLib.DependencyInjection.IResolver_TType_.TType 'IdleOfTheAgesLib\.DependencyInjection\.IResolver\<TType\>\.TType')  
+An instance of the dependency\.

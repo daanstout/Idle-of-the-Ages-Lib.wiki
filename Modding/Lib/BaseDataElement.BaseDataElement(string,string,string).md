@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[BaseDataElement](BaseDataElement 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement')
+### [IdleOfTheAgesLib\.Models\.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib\.Models\.ModJsonData').[BaseDataElement](BaseDataElement 'IdleOfTheAgesLib\.Models\.ModJsonData\.BaseDataElement')
 
-## BaseDataElement(string, string, string) Constructor
+## BaseDataElement\(string, string, string\) Constructor
 
-Initializes a new instance of the [BaseDataElement](BaseDataElement 'IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement') class.
+Initializes a new instance of the [BaseDataElement](BaseDataElement 'IdleOfTheAgesLib\.Models\.ModJsonData\.BaseDataElement') class\.
 
 ```csharp
 public BaseDataElement(string @namespace, string id, string name);
@@ -12,18 +12,18 @@ public BaseDataElement(string @namespace, string id, string name);
 
 <a name='IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.BaseDataElement(string,string,string).namespace'></a>
 
-`namespace` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`namespace` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The namespace of the element.
+The namespace of the element\.
 
 <a name='IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.BaseDataElement(string,string,string).id'></a>
 
-`id` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`id` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The ID of the element.
+The ID of the element\.
 
 <a name='IdleOfTheAgesLib.Models.ModJsonData.BaseDataElement.BaseDataElement(string,string,string).name'></a>
 
-`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`name` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The name of the element.
+The name of the element\.

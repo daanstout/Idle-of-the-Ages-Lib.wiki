@@ -1,11 +1,11 @@
 #### [IdleOfTheAgesLib](index 'index')
 
-## IdleOfTheAgesLib.IO Namespace
+## IdleOfTheAgesLib\.IO Namespace
 
 | Classes | |
 | :--- | :--- |
-| [FileCategories](FileCategories 'IdleOfTheAgesLib.IO.FileCategories') | A static class containing file categories. |
+| [FileCategories](FileCategories 'IdleOfTheAgesLib\.IO\.FileCategories') | A static class containing file categories\. |
 
 | Interfaces | |
 | :--- | :--- |
-| [IFileLoader](IFileLoader 'IdleOfTheAgesLib.IO.IFileLoader') | Allows for registering and loading files. |
+| [IFileLoader](IFileLoader 'IdleOfTheAgesLib\.IO\.IFileLoader') | Allows for registering and loading files\. |

@@ -1,13 +1,13 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IModObject](IModObject 'IdleOfTheAgesLib.IModObject')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IModObject](IModObject 'IdleOfTheAgesLib\.IModObject')
 
-## IModObject.ServiceLibrary Property
+## IModObject\.ServiceLibrary Property
 
-Gets the mod's private service library.
+Gets the mod's private service library\.
 
 ```csharp
 IdleOfTheAgesLib.DependencyInjection.IServiceLibrary ServiceLibrary { get; }
 ```
 
 #### Property Value
-[IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+[IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary')

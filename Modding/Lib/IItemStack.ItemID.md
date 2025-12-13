@@ -1,13 +1,13 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory').[IItemStack](IItemStack 'IdleOfTheAgesLib.Inventory.IItemStack')
+### [IdleOfTheAgesLib\.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib\.Inventory').[IItemStack](IItemStack 'IdleOfTheAgesLib\.Inventory\.IItemStack')
 
-## IItemStack.ItemID Property
+## IItemStack\.ItemID Property
 
-Gets the ID of the item this stack represents.
+Gets the ID of the item this stack represents\.
 
 ```csharp
 string ItemID { get; }
 ```
 
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')

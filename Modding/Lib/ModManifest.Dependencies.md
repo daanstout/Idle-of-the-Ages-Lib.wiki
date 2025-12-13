@@ -1,13 +1,13 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Data](IdleOfTheAgesLib.Data 'IdleOfTheAgesLib.Data').[ModManifest](ModManifest 'IdleOfTheAgesLib.Data.ModManifest')
+### [IdleOfTheAgesLib\.Data](IdleOfTheAgesLib.Data 'IdleOfTheAgesLib\.Data').[ModManifest](ModManifest 'IdleOfTheAgesLib\.Data\.ModManifest')
 
-## ModManifest.Dependencies Property
+## ModManifest\.Dependencies Property
 
-Gets the dependencies of this mod.
+Gets the dependencies of this mod\.
 
 ```csharp
-public string[] Dependencies { get; set; }
+public string[] Dependencies { get; init; }
 ```
 
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')[\[\]](https://learn.microsoft.com/en-us/dotnet/api/system.array 'System\.Array')

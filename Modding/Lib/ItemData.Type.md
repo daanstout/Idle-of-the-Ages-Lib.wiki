@@ -1,10 +1,10 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Models.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib.Models.ModJsonData').[ItemData](ItemData 'IdleOfTheAgesLib.Models.ModJsonData.ItemData')
+### [IdleOfTheAgesLib\.Models\.ModJsonData](IdleOfTheAgesLib.Models.ModJsonData 'IdleOfTheAgesLib\.Models\.ModJsonData').[ItemData](ItemData 'IdleOfTheAgesLib\.Models\.ModJsonData\.ItemData')
 
-## ItemData.Type Property
+## ItemData\.Type Property
 
-Gets the type of item this is.  
-  
+Gets the type of item this is\.
+
 This is used for searching.
 
 ```csharp
@@ -12,4 +12,4 @@ public string Type { get; }
 ```
 
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')

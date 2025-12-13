@@ -3,7 +3,7 @@
 
 ## IModObject Interface
 
-Contains all relevant mod data.
+Contains all relevant mod data\.
 
 ```csharp
 public interface IModObject
@@ -11,8 +11,8 @@ public interface IModObject
 
 | Properties | |
 | :--- | :--- |
-| [Mod](IModObject.Mod 'IdleOfTheAgesLib.IModObject.Mod') | Gets the instance of the mod's initializer class. |
-| [ModAssembly](IModObject.ModAssembly 'IdleOfTheAgesLib.IModObject.ModAssembly') | Gets the mod's assembly. |
-| [Namespace](IModObject.Namespace 'IdleOfTheAgesLib.IModObject.Namespace') | Gets the namespace of the mod. |
-| [ServiceLibrary](IModObject.ServiceLibrary 'IdleOfTheAgesLib.IModObject.ServiceLibrary') | Gets the mod's private service library. |
-| [ServiceRegistry](IModObject.ServiceRegistry 'IdleOfTheAgesLib.IModObject.ServiceRegistry') | Gets the service registry from this mod to register services to. |
+| [Mod](IModObject.Mod 'IdleOfTheAgesLib\.IModObject\.Mod') | Gets the instance of the mod's initializer class\. |
+| [ModAssembly](IModObject.ModAssembly 'IdleOfTheAgesLib\.IModObject\.ModAssembly') | Gets the mod's assembly\. |
+| [Namespace](IModObject.Namespace 'IdleOfTheAgesLib\.IModObject\.Namespace') | Gets the namespace of the mod\. |
+| [ServiceLibrary](IModObject.ServiceLibrary 'IdleOfTheAgesLib\.IModObject\.ServiceLibrary') | Gets the mod's private service library\. |
+| [ServiceRegistry](IModObject.ServiceRegistry 'IdleOfTheAgesLib\.IModObject\.ServiceRegistry') | Gets the service registry from this mod to register services to\. |

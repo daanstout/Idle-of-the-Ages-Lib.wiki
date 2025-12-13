@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[IResolver](IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolver')
+### [IdleOfTheAgesLib\.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib\.DependencyInjection').[IResolver](IResolver 'IdleOfTheAgesLib\.DependencyInjection\.IResolver')
 
-## IResolver.ToInstance(object) Method
+## IResolver\.ToInstance\(object\) Method
 
-Sets the instance this resolver should use.
+Sets the instance this resolver should use\.
 
 ```csharp
 void ToInstance(object? instance);
@@ -12,6 +12,6 @@ void ToInstance(object? instance);
 
 <a name='IdleOfTheAgesLib.DependencyInjection.IResolver.ToInstance(object).instance'></a>
 
-`instance` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')
+`instance` [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object')
 
-The instance to use.
+The instance to use\.

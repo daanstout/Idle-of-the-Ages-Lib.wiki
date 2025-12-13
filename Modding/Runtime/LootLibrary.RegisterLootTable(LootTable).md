@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime](IdleOfTheAgesRuntime 'IdleOfTheAgesRuntime').[LootLibrary](LootLibrary 'IdleOfTheAgesRuntime.LootLibrary')
+### [IdleOfTheAgesRuntime](IdleOfTheAgesRuntime 'IdleOfTheAgesRuntime').[LootLibrary](LootLibrary 'IdleOfTheAgesRuntime\.LootLibrary')
 
-## LootLibrary.RegisterLootTable(LootTable) Method
+## LootLibrary\.RegisterLootTable\(LootTable\) Method
 
-Registers a [IdleOfTheAgesLib.Models.ModJsonData.LootTable](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Models.ModJsonData.LootTable 'IdleOfTheAgesLib.Models.ModJsonData.LootTable').
+Registers a [IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.models.modjsondata.loottable 'IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable')\.
 
 ```csharp
 public IdleOfTheAgesLib.Result RegisterLootTable(IdleOfTheAgesLib.Models.ModJsonData.LootTable lootTable);
@@ -12,12 +12,12 @@ public IdleOfTheAgesLib.Result RegisterLootTable(IdleOfTheAgesLib.Models.ModJson
 
 <a name='IdleOfTheAgesRuntime.LootLibrary.RegisterLootTable(IdleOfTheAgesLib.Models.ModJsonData.LootTable).lootTable'></a>
 
-`lootTable` [IdleOfTheAgesLib.Models.ModJsonData.LootTable](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Models.ModJsonData.LootTable 'IdleOfTheAgesLib.Models.ModJsonData.LootTable')
+`lootTable` [IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.models.modjsondata.loottable 'IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable')
 
-The [IdleOfTheAgesLib.Models.ModJsonData.LootTable](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Models.ModJsonData.LootTable 'IdleOfTheAgesLib.Models.ModJsonData.LootTable') to register.
+The [IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.models.modjsondata.loottable 'IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable') to register\.
 
-Implements [RegisterLootTable(LootTable)](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.ILootLibrary.RegisterLootTable#IdleOfTheAgesLib_ILootLibrary_RegisterLootTable_IdleOfTheAgesLib_Models_ModJsonData_LootTable_ 'IdleOfTheAgesLib.ILootLibrary.RegisterLootTable(IdleOfTheAgesLib.Models.ModJsonData.LootTable)')
+Implements [RegisterLootTable\(LootTable\)](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.ilootlibrary.registerloottable#idleoftheageslib-ilootlibrary-registerloottable(idleoftheageslib-models-modjsondata-loottable) 'IdleOfTheAgesLib\.ILootLibrary\.RegisterLootTable\(IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable\)')
 
 #### Returns
-[IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')  
-Whether the table was successfully added.
+[IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result')  
+Whether the table was successfully added\.

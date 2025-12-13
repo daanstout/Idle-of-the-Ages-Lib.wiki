@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.Skills](IdleOfTheAgesRuntime.Skills 'IdleOfTheAgesRuntime.Skills').[SkillService](SkillService 'IdleOfTheAgesRuntime.Skills.SkillService')
+### [IdleOfTheAgesRuntime\.Skills](IdleOfTheAgesRuntime.Skills 'IdleOfTheAgesRuntime\.Skills').[SkillService](SkillService 'IdleOfTheAgesRuntime\.Skills\.SkillService')
 
-## SkillService(IModLibrary) Constructor
+## SkillService\(IModLibrary\) Constructor
 
-Initializes a new instance of the [SkillService](SkillService 'IdleOfTheAgesRuntime.Skills.SkillService') class.
+Initializes a new instance of the [SkillService](SkillService 'IdleOfTheAgesRuntime\.Skills\.SkillService') class\.
 
 ```csharp
 public SkillService(IdleOfTheAgesLib.IModLibrary modLibrary);
@@ -12,6 +12,6 @@ public SkillService(IdleOfTheAgesLib.IModLibrary modLibrary);
 
 <a name='IdleOfTheAgesRuntime.Skills.SkillService.SkillService(IdleOfTheAgesLib.IModLibrary).modLibrary'></a>
 
-`modLibrary` [IdleOfTheAgesLib.IModLibrary](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.IModLibrary 'IdleOfTheAgesLib.IModLibrary')
+`modLibrary` [IdleOfTheAgesLib\.IModLibrary](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.imodlibrary 'IdleOfTheAgesLib\.IModLibrary')
 
-The mod library that contains all the mods.
+The mod library that contains all the mods\.

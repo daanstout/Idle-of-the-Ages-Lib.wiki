@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime](IdleOfTheAgesRuntime 'IdleOfTheAgesRuntime').[App](App 'IdleOfTheAgesRuntime.App')
+### [IdleOfTheAgesRuntime](IdleOfTheAgesRuntime 'IdleOfTheAgesRuntime').[App](App 'IdleOfTheAgesRuntime\.App')
 
-## App.LoadMods(string, AssemblyLoadContext) Method
+## App\.LoadMods\(string, AssemblyLoadContext\) Method
 
-Loads all the mods in the provided folder.
+Loads all the mods in the provided folder\.
 
 ```csharp
 public IdleOfTheAgesLib.Result LoadMods(string rootPath, System.Runtime.Loader.AssemblyLoadContext assemblyLoadContext);
@@ -12,16 +12,16 @@ public IdleOfTheAgesLib.Result LoadMods(string rootPath, System.Runtime.Loader.A
 
 <a name='IdleOfTheAgesRuntime.App.LoadMods(string,System.Runtime.Loader.AssemblyLoadContext).rootPath'></a>
 
-`rootPath` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`rootPath` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The folder the mods are all in.
+The folder the mods are all in\.
 
 <a name='IdleOfTheAgesRuntime.App.LoadMods(string,System.Runtime.Loader.AssemblyLoadContext).assemblyLoadContext'></a>
 
-`assemblyLoadContext` [System.Runtime.Loader.AssemblyLoadContext](https://docs.microsoft.com/en-us/dotnet/api/System.Runtime.Loader.AssemblyLoadContext 'System.Runtime.Loader.AssemblyLoadContext')
+`assemblyLoadContext` [System\.Runtime\.Loader\.AssemblyLoadContext](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.loader.assemblyloadcontext 'System\.Runtime\.Loader\.AssemblyLoadContext')
 
-The load context to load the mod assemblies with.
+The load context to load the mod assemblies with\.
 
 #### Returns
-[IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')  
-Whether the loading of the mods contained any errors.
+[IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result')  
+Whether the loading of the mods contained any errors\.

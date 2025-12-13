@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib.Inventory').[IStorageService](IStorageService 'IdleOfTheAgesLib.Inventory.IStorageService')
+### [IdleOfTheAgesLib\.Inventory](IdleOfTheAgesLib.Inventory 'IdleOfTheAgesLib\.Inventory').[IStorageService](IStorageService 'IdleOfTheAgesLib\.Inventory\.IStorageService')
 
-## IStorageService.ContainsItem<TGroup>(string) Method
+## IStorageService\.ContainsItem\<TGroup\>\(string\) Method
 
-Checks to see if an item with the provided ID exists within the storage.
+Checks to see if an item with the provided ID exists within the storage\.
 
 ```csharp
 IdleOfTheAgesLib.Result ContainsItem<TGroup>(string itemID)
@@ -15,15 +15,15 @@ IdleOfTheAgesLib.Result ContainsItem<TGroup>(string itemID)
 
 `TGroup`
 
-The storage group to look in.
+The storage group to look in\.
 #### Parameters
 
 <a name='IdleOfTheAgesLib.Inventory.IStorageService.ContainsItem_TGroup_(string).itemID'></a>
 
-`itemID` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`itemID` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The ID of the item to obtain.
+The ID of the item to obtain\.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')  
-[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the item exists, and [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if not.
+[Result](Result 'IdleOfTheAgesLib\.Result')  
+[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs\.microsoft\.com/en\-us/dotnet/csharp/language\-reference/builtin\-types/bool') if the item exists, and [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs\.microsoft\.com/en\-us/dotnet/csharp/language\-reference/builtin\-types/bool') if not\.

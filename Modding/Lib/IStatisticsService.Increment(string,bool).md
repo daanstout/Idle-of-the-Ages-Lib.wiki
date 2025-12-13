@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Statistics](IdleOfTheAgesLib.Statistics 'IdleOfTheAgesLib.Statistics').[IStatisticsService](IStatisticsService 'IdleOfTheAgesLib.Statistics.IStatisticsService')
+### [IdleOfTheAgesLib\.Statistics](IdleOfTheAgesLib.Statistics 'IdleOfTheAgesLib\.Statistics').[IStatisticsService](IStatisticsService 'IdleOfTheAgesLib\.Statistics\.IStatisticsService')
 
-## IStatisticsService.Increment(string, bool) Method
+## IStatisticsService\.Increment\(string, bool\) Method
 
-Increments the numeric value behind the statistic.
+Increments the numeric value behind the statistic\.
 
 ```csharp
 IdleOfTheAgesLib.Result Increment(string statistic, bool createIfMissing=true);
@@ -12,16 +12,16 @@ IdleOfTheAgesLib.Result Increment(string statistic, bool createIfMissing=true);
 
 <a name='IdleOfTheAgesLib.Statistics.IStatisticsService.Increment(string,bool).statistic'></a>
 
-`statistic` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`statistic` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The statistic to increment.
+The statistic to increment\.
 
 <a name='IdleOfTheAgesLib.Statistics.IStatisticsService.Increment(string,bool).createIfMissing'></a>
 
-`createIfMissing` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+`createIfMissing` [System\.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System\.Boolean')
 
-If [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool'), creates an entry for the statistic if it hasn't been added yet.
+If [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs\.microsoft\.com/en\-us/dotnet/csharp/language\-reference/builtin\-types/bool'), creates an entry for the statistic if it hasn't been added yet\.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')  
-[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the statistic was succesfully incremented.
+[Result](Result 'IdleOfTheAgesLib\.Result')  
+[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs\.microsoft\.com/en\-us/dotnet/csharp/language\-reference/builtin\-types/bool') if the statistic was succesfully incremented\.

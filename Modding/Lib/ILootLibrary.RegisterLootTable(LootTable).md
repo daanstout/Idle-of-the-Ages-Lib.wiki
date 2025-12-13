@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[ILootLibrary](ILootLibrary 'IdleOfTheAgesLib.ILootLibrary')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[ILootLibrary](ILootLibrary 'IdleOfTheAgesLib\.ILootLibrary')
 
-## ILootLibrary.RegisterLootTable(LootTable) Method
+## ILootLibrary\.RegisterLootTable\(LootTable\) Method
 
-Registers a [LootTable](LootTable 'IdleOfTheAgesLib.Models.ModJsonData.LootTable').
+Registers a [LootTable](LootTable 'IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable')\.
 
 ```csharp
 IdleOfTheAgesLib.Result RegisterLootTable(IdleOfTheAgesLib.Models.ModJsonData.LootTable lootTable);
@@ -12,10 +12,10 @@ IdleOfTheAgesLib.Result RegisterLootTable(IdleOfTheAgesLib.Models.ModJsonData.Lo
 
 <a name='IdleOfTheAgesLib.ILootLibrary.RegisterLootTable(IdleOfTheAgesLib.Models.ModJsonData.LootTable).lootTable'></a>
 
-`lootTable` [LootTable](LootTable 'IdleOfTheAgesLib.Models.ModJsonData.LootTable')
+`lootTable` [LootTable](LootTable 'IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable')
 
-The [LootTable](LootTable 'IdleOfTheAgesLib.Models.ModJsonData.LootTable') to register.
+The [LootTable](LootTable 'IdleOfTheAgesLib\.Models\.ModJsonData\.LootTable') to register\.
 
 #### Returns
-[Result](Result 'IdleOfTheAgesLib.Result')  
-Whether the table was successfully added.
+[Result](Result 'IdleOfTheAgesLib\.Result')  
+Whether the table was successfully added\.

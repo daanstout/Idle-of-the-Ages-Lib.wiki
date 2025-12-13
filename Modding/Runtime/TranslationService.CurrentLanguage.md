@@ -1,15 +1,15 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.Translation](IdleOfTheAgesRuntime.Translation 'IdleOfTheAgesRuntime.Translation').[TranslationService](TranslationService 'IdleOfTheAgesRuntime.Translation.TranslationService')
+### [IdleOfTheAgesRuntime\.Translation](IdleOfTheAgesRuntime.Translation 'IdleOfTheAgesRuntime\.Translation').[TranslationService](TranslationService 'IdleOfTheAgesRuntime\.Translation\.TranslationService')
 
-## TranslationService.CurrentLanguage Property
+## TranslationService\.CurrentLanguage Property
 
-Gets the currently selected language.
+Gets the currently selected language\.
 
 ```csharp
-public string CurrentLanguage { get; set; }
+public string CurrentLanguage { get; private set; }
 ```
 
-Implements [CurrentLanguage](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Translation.ITranslationService.CurrentLanguage 'IdleOfTheAgesLib.Translation.ITranslationService.CurrentLanguage')
+Implements [CurrentLanguage](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.translation.itranslationservice.currentlanguage 'IdleOfTheAgesLib\.Translation\.ITranslationService\.CurrentLanguage')
 
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')

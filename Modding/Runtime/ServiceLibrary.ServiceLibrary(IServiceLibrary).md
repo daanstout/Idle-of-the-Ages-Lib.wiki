@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.DependencyInjection](IdleOfTheAgesRuntime.DependencyInjection 'IdleOfTheAgesRuntime.DependencyInjection').[ServiceLibrary](ServiceLibrary 'IdleOfTheAgesRuntime.DependencyInjection.ServiceLibrary')
+### [IdleOfTheAgesRuntime\.DependencyInjection](IdleOfTheAgesRuntime.DependencyInjection 'IdleOfTheAgesRuntime\.DependencyInjection').[ServiceLibrary](ServiceLibrary 'IdleOfTheAgesRuntime\.DependencyInjection\.ServiceLibrary')
 
-## ServiceLibrary(IServiceLibrary) Constructor
+## ServiceLibrary\(IServiceLibrary\) Constructor
 
-Initializes a new instance of the [ServiceLibrary](ServiceLibrary 'IdleOfTheAgesRuntime.DependencyInjection.ServiceLibrary') class.
+Initializes a new instance of the [ServiceLibrary](ServiceLibrary 'IdleOfTheAgesRuntime\.DependencyInjection\.ServiceLibrary') class\.
 
 ```csharp
 public ServiceLibrary(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary? parent);
@@ -12,6 +12,6 @@ public ServiceLibrary(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary? pare
 
 <a name='IdleOfTheAgesRuntime.DependencyInjection.ServiceLibrary.ServiceLibrary(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary).parent'></a>
 
-`parent` [IdleOfTheAgesLib.DependencyInjection.IServiceLibrary](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.DependencyInjection.IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+`parent` [IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.dependencyinjection.iservicelibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary')
 
-The parent [IdleOfTheAgesLib.DependencyInjection.IServiceLibrary](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.DependencyInjection.IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary').
+The parent [IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.dependencyinjection.iservicelibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary')\.

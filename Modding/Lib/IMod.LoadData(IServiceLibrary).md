@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IMod](IMod 'IdleOfTheAgesLib.IMod')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IMod](IMod 'IdleOfTheAgesLib\.IMod')
 
-## IMod.LoadData(IServiceLibrary) Method
+## IMod\.LoadData\(IServiceLibrary\) Method
 
-Loads data into the game.
+Loads data into the game\.
 
 ```csharp
 void LoadData(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrary);
@@ -12,6 +12,6 @@ void LoadData(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrar
 
 <a name='IdleOfTheAgesLib.IMod.LoadData(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary).serviceLibrary'></a>
 
-`serviceLibrary` [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+`serviceLibrary` [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary')
 
-The service library for this mod.
+The service library for this mod\.

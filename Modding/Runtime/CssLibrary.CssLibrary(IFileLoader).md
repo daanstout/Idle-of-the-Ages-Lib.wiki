@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.UI.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime.UI.Services').[CssLibrary](CssLibrary 'IdleOfTheAgesRuntime.UI.Services.CssLibrary')
+### [IdleOfTheAgesRuntime\.UI\.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime\.UI\.Services').[CssLibrary](CssLibrary 'IdleOfTheAgesRuntime\.UI\.Services\.CssLibrary')
 
-## CssLibrary(IFileLoader) Constructor
+## CssLibrary\(IFileLoader\) Constructor
 
-Initializes a new instance of the [CssLibrary](CssLibrary 'IdleOfTheAgesRuntime.UI.Services.CssLibrary') class.
+Initializes a new instance of the [CssLibrary](CssLibrary 'IdleOfTheAgesRuntime\.UI\.Services\.CssLibrary') class\.
 
 ```csharp
 public CssLibrary(IdleOfTheAgesLib.IO.IFileLoader fileLoader);
@@ -12,6 +12,6 @@ public CssLibrary(IdleOfTheAgesLib.IO.IFileLoader fileLoader);
 
 <a name='IdleOfTheAgesRuntime.UI.Services.CssLibrary.CssLibrary(IdleOfTheAgesLib.IO.IFileLoader).fileLoader'></a>
 
-`fileLoader` [IdleOfTheAgesLib.IO.IFileLoader](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.IO.IFileLoader 'IdleOfTheAgesLib.IO.IFileLoader')
+`fileLoader` [IdleOfTheAgesLib\.IO\.IFileLoader](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.io.ifileloader 'IdleOfTheAgesLib\.IO\.IFileLoader')
 
-The file loader to use to load files.
+The file loader to use to load files\.

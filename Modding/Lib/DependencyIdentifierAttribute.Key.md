@@ -1,13 +1,13 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[DependencyIdentifierAttribute](DependencyIdentifierAttribute 'IdleOfTheAgesLib.DependencyIdentifierAttribute')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[DependencyIdentifierAttribute](DependencyIdentifierAttribute 'IdleOfTheAgesLib\.DependencyIdentifierAttribute')
 
-## DependencyIdentifierAttribute.Key Property
+## DependencyIdentifierAttribute\.Key Property
 
-Gets key of the dependency instance to obtain.
+Gets key of the dependency instance to obtain\.
 
 ```csharp
-public string Key { get; set; }
+public string Key { get; init; }
 ```
 
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')

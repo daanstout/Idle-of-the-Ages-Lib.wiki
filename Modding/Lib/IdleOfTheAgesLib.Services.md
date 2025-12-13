@@ -1,7 +1,7 @@
 #### [IdleOfTheAgesLib](index 'index')
 
-## IdleOfTheAgesLib.Services Namespace
+## IdleOfTheAgesLib\.Services Namespace
 
 | Interfaces | |
 | :--- | :--- |
-| [IPageService](IPageService 'IdleOfTheAgesLib.Services.IPageService') | A service for containing all the pages the game can show. |
+| [IPageService](IPageService 'IdleOfTheAgesLib\.Services\.IPageService') | A service for containing all the pages the game can show\. |

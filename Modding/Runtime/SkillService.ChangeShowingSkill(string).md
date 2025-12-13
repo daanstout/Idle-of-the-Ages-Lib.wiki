@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.Skills](IdleOfTheAgesRuntime.Skills 'IdleOfTheAgesRuntime.Skills').[SkillService](SkillService 'IdleOfTheAgesRuntime.Skills.SkillService')
+### [IdleOfTheAgesRuntime\.Skills](IdleOfTheAgesRuntime.Skills 'IdleOfTheAgesRuntime\.Skills').[SkillService](SkillService 'IdleOfTheAgesRuntime\.Skills\.SkillService')
 
-## SkillService.ChangeShowingSkill(string) Method
+## SkillService\.ChangeShowingSkill\(string\) Method
 
-Changes the skill that is being shown.
+Changes the skill that is being shown\.
 
 ```csharp
 public IdleOfTheAgesLib.Result ChangeShowingSkill(string skillID);
@@ -12,12 +12,12 @@ public IdleOfTheAgesLib.Result ChangeShowingSkill(string skillID);
 
 <a name='IdleOfTheAgesRuntime.Skills.SkillService.ChangeShowingSkill(string).skillID'></a>
 
-`skillID` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`skillID` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The ID of the skill that should be shown.
+The ID of the skill that should be shown\.
 
-Implements [ChangeShowingSkill(string)](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Skills.ISkillService.ChangeShowingSkill#IdleOfTheAgesLib_Skills_ISkillService_ChangeShowingSkill_System_String_ 'IdleOfTheAgesLib.Skills.ISkillService.ChangeShowingSkill(System.String)')
+Implements [ChangeShowingSkill\(string\)](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.skills.iskillservice.changeshowingskill#idleoftheageslib-skills-iskillservice-changeshowingskill(system-string) 'IdleOfTheAgesLib\.Skills\.ISkillService\.ChangeShowingSkill\(System\.String\)')
 
 #### Returns
-[IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')  
-A [IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result') object to check if the call was successful.
+[IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result')  
+A [IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result') object to check if the call was successful\.

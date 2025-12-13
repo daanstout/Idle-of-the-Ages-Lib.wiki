@@ -1,15 +1,15 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.Models.Targets](IdleOfTheAgesLib.Models.Targets 'IdleOfTheAgesLib.Models.Targets').[SkillCategoryTarget](SkillCategoryTarget 'IdleOfTheAgesLib.Models.Targets.SkillCategoryTarget')
+### [IdleOfTheAgesLib\.Models\.Targets](IdleOfTheAgesLib.Models.Targets 'IdleOfTheAgesLib\.Models\.Targets').[SkillCategoryTarget](SkillCategoryTarget 'IdleOfTheAgesLib\.Models\.Targets\.SkillCategoryTarget')
 
-## SkillCategoryTarget.ID Property
+## SkillCategoryTarget\.ID Property
 
-Gets the ID of what is being targeted.
+Gets the ID of what is being targeted\.
 
 ```csharp
 public string ID { get; }
 ```
 
-Implements [ID](ITarget.ID 'IdleOfTheAgesLib.Models.Targets.ITarget.ID')
+Implements [ID](ITarget.ID 'IdleOfTheAgesLib\.Models\.Targets\.ITarget\.ID')
 
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')

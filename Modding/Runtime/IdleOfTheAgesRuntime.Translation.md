@@ -1,7 +1,7 @@
 #### [IdleOfTheAgesRuntime](index 'index')
 
-## IdleOfTheAgesRuntime.Translation Namespace
+## IdleOfTheAgesRuntime\.Translation Namespace
 
 | Classes | |
 | :--- | :--- |
-| [TranslationService](TranslationService 'IdleOfTheAgesRuntime.Translation.TranslationService') | Allows for translation of text. |
+| [TranslationService](TranslationService 'IdleOfTheAgesRuntime\.Translation\.TranslationService') | Allows for translation of text\. |

@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.IO](IdleOfTheAgesLib.IO 'IdleOfTheAgesLib.IO').[IFileLoader](IFileLoader 'IdleOfTheAgesLib.IO.IFileLoader')
+### [IdleOfTheAgesLib\.IO](IdleOfTheAgesLib.IO 'IdleOfTheAgesLib\.IO').[IFileLoader](IFileLoader 'IdleOfTheAgesLib\.IO\.IFileLoader')
 
-## IFileLoader.ReadFile(string) Method
+## IFileLoader\.ReadFile\(string\) Method
 
-Reads the contents of a file.
+Reads the contents of a file\.
 
 ```csharp
 IdleOfTheAgesLib.Result<string> ReadFile(string path);
@@ -12,10 +12,10 @@ IdleOfTheAgesLib.Result<string> ReadFile(string path);
 
 <a name='IdleOfTheAgesLib.IO.IFileLoader.ReadFile(string).path'></a>
 
-`path` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`path` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The path the file is at.
+The path the file is at\.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')  
-The contents of the file.
+[IdleOfTheAgesLib\.Result&lt;](Result_T_ 'IdleOfTheAgesLib\.Result\<T\>')[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')[&gt;](Result_T_ 'IdleOfTheAgesLib\.Result\<T\>')  
+The contents of the file\.

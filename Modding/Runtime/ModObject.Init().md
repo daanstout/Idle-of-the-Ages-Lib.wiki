@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.Data](IdleOfTheAgesRuntime.Data 'IdleOfTheAgesRuntime.Data').[ModObject](ModObject 'IdleOfTheAgesRuntime.Data.ModObject')
+### [IdleOfTheAgesRuntime\.Data](IdleOfTheAgesRuntime.Data 'IdleOfTheAgesRuntime\.Data').[ModObject](ModObject 'IdleOfTheAgesRuntime\.Data\.ModObject')
 
-## ModObject.Init() Method
+## ModObject\.Init\(\) Method
 
-Initializes the Mod Object.
+Initializes the Mod Object\.
 
 ```csharp
 public void Init();

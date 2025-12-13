@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.Services](IdleOfTheAgesRuntime.Services 'IdleOfTheAgesRuntime.Services').[Logger](Logger 'IdleOfTheAgesRuntime.Services.Logger')
+### [IdleOfTheAgesRuntime\.Services](IdleOfTheAgesRuntime.Services 'IdleOfTheAgesRuntime\.Services').[Logger](Logger 'IdleOfTheAgesRuntime\.Services\.Logger')
 
-## Logger(IServiceLibrary) Constructor
+## Logger\(IServiceLibrary\) Constructor
 
-Initializes a new instance of the [Logger](Logger 'IdleOfTheAgesRuntime.Services.Logger') class.
+Initializes a new instance of the [Logger](Logger 'IdleOfTheAgesRuntime\.Services\.Logger') class\.
 
 ```csharp
 public Logger(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrary);
@@ -12,6 +12,6 @@ public Logger(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrar
 
 <a name='IdleOfTheAgesRuntime.Services.Logger.Logger(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary).serviceLibrary'></a>
 
-`serviceLibrary` [IdleOfTheAgesLib.DependencyInjection.IServiceLibrary](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.DependencyInjection.IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+`serviceLibrary` [IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.dependencyinjection.iservicelibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary')
 
-The service library to get all the loggers from.
+The service library to get all the loggers from\.

@@ -1,10 +1,10 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IMod](IMod 'IdleOfTheAgesLib.IMod')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IMod](IMod 'IdleOfTheAgesLib\.IMod')
 
-## IMod.RegisterServices(IServiceRegistry) Method
+## IMod\.RegisterServices\(IServiceRegistry\) Method
 
-This function can be used to register the services used by the mod.  
-  
+This function can be used to register the services used by the mod\.
+
 The services registered are registered within the mod's namespace.
 
 ```csharp
@@ -14,6 +14,6 @@ void RegisterServices(IdleOfTheAgesLib.DependencyInjection.IServiceRegistry serv
 
 <a name='IdleOfTheAgesLib.IMod.RegisterServices(IdleOfTheAgesLib.DependencyInjection.IServiceRegistry).serviceRegistry'></a>
 
-`serviceRegistry` [IServiceRegistry](IServiceRegistry 'IdleOfTheAgesLib.DependencyInjection.IServiceRegistry')
+`serviceRegistry` [IServiceRegistry](IServiceRegistry 'IdleOfTheAgesLib\.DependencyInjection\.IServiceRegistry')
 
-The service registry to register services to.
+The service registry to register services to\.

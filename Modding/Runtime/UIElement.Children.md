@@ -1,15 +1,15 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.UI.Models](IdleOfTheAgesRuntime.UI.Models 'IdleOfTheAgesRuntime.UI.Models').[UIElement](UIElement 'IdleOfTheAgesRuntime.UI.Models.UIElement')
+### [IdleOfTheAgesRuntime\.UI\.Models](IdleOfTheAgesRuntime.UI.Models 'IdleOfTheAgesRuntime\.UI\.Models').[UIElement](UIElement 'IdleOfTheAgesRuntime\.UI\.Models\.UIElement')
 
-## UIElement.Children Property
+## UIElement\.Children Property
 
-Gets the children of this UI element.
+Gets the children of this UI element\.
 
 ```csharp
 public System.Collections.Generic.List<IdleOfTheAgesLib.UI.Models.IUIElement> Children { get; }
 ```
 
-Implements [Children](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.UI.Models.IUIElement.Children 'IdleOfTheAgesLib.UI.Models.IUIElement.Children')
+Implements [Children](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.ui.models.iuielement.children 'IdleOfTheAgesLib\.UI\.Models\.IUIElement\.Children')
 
 #### Property Value
-[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[IdleOfTheAgesLib.UI.Models.IUIElement](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.UI.Models.IUIElement 'IdleOfTheAgesLib.UI.Models.IUIElement')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[IdleOfTheAgesLib\.UI\.Models\.IUIElement](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.ui.models.iuielement 'IdleOfTheAgesLib\.UI\.Models\.IUIElement')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')

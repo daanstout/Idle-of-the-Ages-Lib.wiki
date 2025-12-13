@@ -3,7 +3,7 @@
 
 ## ServiceLevelEnum Enum
 
-Can be used to indicate whether the service is only for private use, or also for public use.
+Can be used to indicate whether the service is only for private use, or also for public use\.
 
 ```csharp
 public enum ServiceLevelEnum
@@ -14,16 +14,16 @@ public enum ServiceLevelEnum
 
 `None` 0
 
-Default value.
-
-<a name='IdleOfTheAgesLib.ServiceLevelEnum.Private'></a>
-
-`Private` 2
-
-The service is only for the mod itself.
+Default value\.
 
 <a name='IdleOfTheAgesLib.ServiceLevelEnum.Public'></a>
 
 `Public` 1
 
-The service can also be requested by other mods.
+The service can also be requested by other mods\.
+
+<a name='IdleOfTheAgesLib.ServiceLevelEnum.Private'></a>
+
+`Private` 2
+
+The service is only for the mod itself\.

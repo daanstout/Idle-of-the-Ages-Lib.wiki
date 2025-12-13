@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.UI.Services](IdleOfTheAgesLib.UI.Services 'IdleOfTheAgesLib.UI.Services').[ITemplateLibrary](ITemplateLibrary 'IdleOfTheAgesLib.UI.Services.ITemplateLibrary')
+### [IdleOfTheAgesLib\.UI\.Services](IdleOfTheAgesLib.UI.Services 'IdleOfTheAgesLib\.UI\.Services').[ITemplateLibrary](ITemplateLibrary 'IdleOfTheAgesLib\.UI\.Services\.ITemplateLibrary')
 
-## ITemplateLibrary.GetTemplate(string) Method
+## ITemplateLibrary\.GetTemplate\(string\) Method
 
-Gets a template.
+Gets a template\.
 
 ```csharp
 IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.Templates.Template> GetTemplate(string templateId);
@@ -12,10 +12,10 @@ IdleOfTheAgesLib.Result<IdleOfTheAgesLib.UI.Templates.Template> GetTemplate(stri
 
 <a name='IdleOfTheAgesLib.UI.Services.ITemplateLibrary.GetTemplate(string).templateId'></a>
 
-`templateId` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`templateId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The template to obtain.
+The template to obtain\.
 
 #### Returns
-[IdleOfTheAgesLib.Result&lt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')[Template](Template 'IdleOfTheAgesLib.UI.Templates.Template')[&gt;](Result_T_ 'IdleOfTheAgesLib.Result<T>')  
-The requested template.
+[IdleOfTheAgesLib\.Result&lt;](Result_T_ 'IdleOfTheAgesLib\.Result\<T\>')[Template](Template 'IdleOfTheAgesLib\.UI\.Templates\.Template')[&gt;](Result_T_ 'IdleOfTheAgesLib\.Result\<T\>')  
+The requested template\.

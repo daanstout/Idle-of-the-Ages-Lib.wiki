@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesRuntime](index 'index')
-### [IdleOfTheAgesRuntime.UI.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime.UI.Services').[CssLibrary](CssLibrary 'IdleOfTheAgesRuntime.UI.Services.CssLibrary')
+### [IdleOfTheAgesRuntime\.UI\.Services](IdleOfTheAgesRuntime.UI.Services 'IdleOfTheAgesRuntime\.UI\.Services').[CssLibrary](CssLibrary 'IdleOfTheAgesRuntime\.UI\.Services\.CssLibrary')
 
-## CssLibrary.RegisterCSS(string) Method
+## CssLibrary\.RegisterCSS\(string\) Method
 
-Registers a CSS file to the library.
+Registers a CSS file to the library\.
 
 ```csharp
 public IdleOfTheAgesLib.Result RegisterCSS(string path);
@@ -12,12 +12,12 @@ public IdleOfTheAgesLib.Result RegisterCSS(string path);
 
 <a name='IdleOfTheAgesRuntime.UI.Services.CssLibrary.RegisterCSS(string).path'></a>
 
-`path` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`path` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-The path to the CSS file.
+The path to the CSS file\.
 
-Implements [RegisterCSS(string)](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.UI.Services.ICssLibrary.RegisterCSS#IdleOfTheAgesLib_UI_Services_ICssLibrary_RegisterCSS_System_String_ 'IdleOfTheAgesLib.UI.Services.ICssLibrary.RegisterCSS(System.String)')
+Implements [RegisterCSS\(string\)](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.ui.services.icsslibrary.registercss#idleoftheageslib-ui-services-icsslibrary-registercss(system-string) 'IdleOfTheAgesLib\.UI\.Services\.ICssLibrary\.RegisterCSS\(System\.String\)')
 
 #### Returns
-[IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result')  
-A [IdleOfTheAgesLib.Result](https://docs.microsoft.com/en-us/dotnet/api/IdleOfTheAgesLib.Result 'IdleOfTheAgesLib.Result') object to see if the file was succesfully registered.
+[IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result')  
+A [IdleOfTheAgesLib\.Result](https://learn.microsoft.com/en-us/dotnet/api/idleoftheageslib.result 'IdleOfTheAgesLib\.Result') object to see if the file was succesfully registered\.

@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib.DependencyInjection').[IResolver](IResolver 'IdleOfTheAgesLib.DependencyInjection.IResolver')
+### [IdleOfTheAgesLib\.DependencyInjection](IdleOfTheAgesLib.DependencyInjection 'IdleOfTheAgesLib\.DependencyInjection').[IResolver](IResolver 'IdleOfTheAgesLib\.DependencyInjection\.IResolver')
 
-## IResolver.SetInstanceType(Type) Method
+## IResolver\.SetInstanceType\(Type\) Method
 
-Sets the type created instances should be.
+Sets the type created instances should be\.
 
 ```csharp
 void SetInstanceType(System.Type instanceType);
@@ -12,6 +12,6 @@ void SetInstanceType(System.Type instanceType);
 
 <a name='IdleOfTheAgesLib.DependencyInjection.IResolver.SetInstanceType(System.Type).instanceType'></a>
 
-`instanceType` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')
+`instanceType` [System\.Type](https://learn.microsoft.com/en-us/dotnet/api/system.type 'System\.Type')
 
-The type created instances should be.
+The type created instances should be\.

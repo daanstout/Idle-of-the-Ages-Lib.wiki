@@ -1,7 +1,7 @@
 #### [IdleOfTheAgesRuntime](index 'index')
 
-## IdleOfTheAgesRuntime.IO Namespace
+## IdleOfTheAgesRuntime\.IO Namespace
 
 | Classes | |
 | :--- | :--- |
-| [FileLoader](FileLoader 'IdleOfTheAgesRuntime.IO.FileLoader') | Allows for registering and loading files. |
+| [FileLoader](FileLoader 'IdleOfTheAgesRuntime\.IO\.FileLoader') | Allows for registering and loading files\. |

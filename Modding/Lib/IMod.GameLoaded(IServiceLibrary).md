@@ -1,9 +1,9 @@
 #### [IdleOfTheAgesLib](index 'index')
-### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IMod](IMod 'IdleOfTheAgesLib.IMod')
+### [IdleOfTheAgesLib](IdleOfTheAgesLib 'IdleOfTheAgesLib').[IMod](IMod 'IdleOfTheAgesLib\.IMod')
 
-## IMod.GameLoaded(IServiceLibrary) Method
+## IMod\.GameLoaded\(IServiceLibrary\) Method
 
-This function is called when the game has loaded, when the player has selected a save.
+This function is called when the game has loaded, when the player has selected a save\.
 
 ```csharp
 void GameLoaded(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibrary);
@@ -12,6 +12,6 @@ void GameLoaded(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary serviceLibr
 
 <a name='IdleOfTheAgesLib.IMod.GameLoaded(IdleOfTheAgesLib.DependencyInjection.IServiceLibrary).serviceLibrary'></a>
 
-`serviceLibrary` [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib.DependencyInjection.IServiceLibrary')
+`serviceLibrary` [IServiceLibrary](IServiceLibrary 'IdleOfTheAgesLib\.DependencyInjection\.IServiceLibrary')
 
-The service library for this mod.
+The service library for this mod\.
